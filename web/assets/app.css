@@ -357,7 +357,7 @@ a:hover { color: var(--ink-950); text-decoration-thickness: 2px; }
 .cell:hover, .cell:focus-visible { outline: 2px solid var(--ink-0); outline-offset: 1px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .st, .cell, .knot { transition: none !important; animation: none !important; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
 
 /* ---------------------------------------------------------------- results */

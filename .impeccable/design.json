@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T16:13:21+00:00",
+  "title": "Design System: Yojana Mitra",
+  "extensions": {
+    "colorMeta": {
+      "ink-950": {
+        "role": "primary",
+        "displayName": "Deepest Indigo",
+        "canonical": "oklch(0.19 0.055 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-900": {
+        "role": "primary",
+        "displayName": "Ilkal Body Indigo",
+        "canonical": "oklch(0.25 0.075 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-850": {
+        "role": "primary",
+        "displayName": "Bubble Indigo",
+        "canonical": "oklch(0.29 0.08 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-800": {
+        "role": "primary",
+        "displayName": "Hover Indigo",
+        "canonical": "oklch(0.33 0.085 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-700": {
+        "role": "neutral",
+        "displayName": "Quiet Text Deep",
+        "canonical": "oklch(0.42 0.08 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-600": {
+        "role": "neutral",
+        "displayName": "Quiet Text",
+        "canonical": "oklch(0.5 0.065 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-500": {
+        "role": "neutral",
+        "displayName": "Cell Edge",
+        "canonical": "oklch(0.6 0.05 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-400": {
+        "role": "neutral",
+        "displayName": "Muted on Indigo",
+        "canonical": "oklch(0.71 0.035 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-300": {
+        "role": "neutral",
+        "displayName": "Control Edge",
+        "canonical": "oklch(0.83 0.022 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-200": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(0.905 0.014 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-100": {
+        "role": "neutral",
+        "displayName": "Shaded Cotton",
+        "canonical": "oklch(0.945 0.009 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-50": {
+        "role": "neutral",
+        "displayName": "Cotton Ground",
+        "canonical": "oklch(0.972 0.006 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "ink-0": {
+        "role": "neutral",
+        "displayName": "Undyed Card",
+        "canonical": "oklch(0.993 0.003 266)",
+        "tonalRamp": [
+          "oklch(0.19 0.055 266)",
+          "oklch(0.25 0.075 266)",
+          "oklch(0.33 0.085 266)",
+          "oklch(0.42 0.08 266)",
+          "oklch(0.6 0.05 266)",
+          "oklch(0.83 0.022 266)",
+          "oklch(0.905 0.014 266)",
+          "oklch(0.972 0.006 266)"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Parrot Green",
+        "canonical": "oklch(0.6 0.16 148)",
+        "tonalRamp": [
+          "oklch(0.18 0.072 148)",
+          "oklch(0.28 0.112 148)",
+          "oklch(0.38 0.144 148)",
+          "oklch(0.5 0.16 148)",
+          "oklch(0.62 0.16 148)",
+          "oklch(0.74 0.128 148)",
+          "oklch(0.86 0.072 148)",
+          "oklch(0.95 0.032 148)"
+        ]
+      },
+      "green-ink": {
+        "role": "secondary",
+        "displayName": "Parrot Green (text and icons on cotton)",
+        "canonical": "oklch(0.45 0.12 150)",
+        "tonalRamp": [
+          "oklch(0.18 0.072 148)",
+          "oklch(0.28 0.112 148)",
+          "oklch(0.38 0.144 148)",
+          "oklch(0.5 0.16 148)",
+          "oklch(0.62 0.16 148)",
+          "oklch(0.74 0.128 148)",
+          "oklch(0.86 0.072 148)",
+          "oklch(0.95 0.032 148)"
+        ]
+      },
+      "green-bright": {
+        "role": "secondary",
+        "displayName": "Parrot Green (fill on indigo)",
+        "canonical": "oklch(0.76 0.17 148)",
+        "tonalRamp": [
+          "oklch(0.18 0.072 148)",
+          "oklch(0.28 0.112 148)",
+          "oklch(0.38 0.144 148)",
+          "oklch(0.5 0.16 148)",
+          "oklch(0.62 0.16 148)",
+          "oklch(0.74 0.128 148)",
+          "oklch(0.86 0.072 148)",
+          "oklch(0.95 0.032 148)"
+        ]
+      },
+      "green-tint": {
+        "role": "secondary",
+        "displayName": "Parrot Green (panel tint)",
+        "canonical": "oklch(0.95 0.035 150)",
+        "tonalRamp": [
+          "oklch(0.18 0.072 148)",
+          "oklch(0.28 0.112 148)",
+          "oklch(0.38 0.144 148)",
+          "oklch(0.5 0.16 148)",
+          "oklch(0.62 0.16 148)",
+          "oklch(0.74 0.128 148)",
+          "oklch(0.86 0.072 148)",
+          "oklch(0.95 0.032 148)"
+        ]
+      },
+      "turmeric": {
+        "role": "secondary",
+        "displayName": "Turmeric",
+        "canonical": "oklch(0.8 0.16 80)",
+        "tonalRamp": [
+          "oklch(0.18 0.072 80)",
+          "oklch(0.28 0.112 80)",
+          "oklch(0.38 0.144 80)",
+          "oklch(0.5 0.16 80)",
+          "oklch(0.62 0.16 80)",
+          "oklch(0.74 0.128 80)",
+          "oklch(0.86 0.072 80)",
+          "oklch(0.95 0.032 80)"
+        ]
+      },
+      "turmeric-ink": {
+        "role": "secondary",
+        "displayName": "Turmeric (text and icons on cotton)",
+        "canonical": "oklch(0.49 0.105 70)",
+        "tonalRamp": [
+          "oklch(0.18 0.072 80)",
+          "oklch(0.28 0.112 80)",
+          "oklch(0.38 0.144 80)",
+          "oklch(0.5 0.16 80)",
+          "oklch(0.62 0.16 80)",
+          "oklch(0.74 0.128 80)",
+          "oklch(0.86 0.072 80)",
+          "oklch(0.95 0.032 80)"
+        ]
+      },
+      "turmeric-tint": {
+        "role": "secondary",
+        "displayName": "Turmeric (panel tint)",
+        "canonical": "oklch(0.96 0.045 88)",
+        "tonalRamp": [
+          "oklch(0.18 0.072 80)",
+          "oklch(0.28 0.112 80)",
+          "oklch(0.38 0.144 80)",
+          "oklch(0.5 0.16 80)",
+          "oklch(0.62 0.16 80)",
+          "oklch(0.74 0.128 80)",
+          "oklch(0.86 0.072 80)",
+          "oklch(0.95 0.032 80)"
+        ]
+      },
+      "kumkum": {
+        "role": "secondary",
+        "displayName": "Kumkum Red",
+        "canonical": "oklch(0.6 0.19 28)",
+        "tonalRamp": [
+          "oklch(0.18 0.086 28)",
+          "oklch(0.28 0.133 28)",
+          "oklch(0.38 0.171 28)",
+          "oklch(0.5 0.19 28)",
+          "oklch(0.62 0.19 28)",
+          "oklch(0.74 0.152 28)",
+          "oklch(0.86 0.086 28)",
+          "oklch(0.95 0.038 28)"
+        ]
+      },
+      "kumkum-ink": {
+        "role": "secondary",
+        "displayName": "Kumkum Red (text and icons on cotton)",
+        "canonical": "oklch(0.5 0.17 27)",
+        "tonalRamp": [
+          "oklch(0.18 0.086 28)",
+          "oklch(0.28 0.133 28)",
+          "oklch(0.38 0.171 28)",
+          "oklch(0.5 0.19 28)",
+          "oklch(0.62 0.19 28)",
+          "oklch(0.74 0.152 28)",
+          "oklch(0.86 0.086 28)",
+          "oklch(0.95 0.038 28)"
+        ]
+      },
+      "kumkum-bright": {
+        "role": "secondary",
+        "displayName": "Kumkum Red (fill on indigo)",
+        "canonical": "oklch(0.7 0.18 30)",
+        "tonalRamp": [
+          "oklch(0.18 0.086 28)",
+          "oklch(0.28 0.133 28)",
+          "oklch(0.38 0.171 28)",
+          "oklch(0.5 0.19 28)",
+          "oklch(0.62 0.19 28)",
+          "oklch(0.74 0.152 28)",
+          "oklch(0.86 0.086 28)",
+          "oklch(0.95 0.038 28)"
+        ]
+      },
+      "kumkum-tint": {
+        "role": "secondary",
+        "displayName": "Kumkum Red (panel tint)",
+        "canonical": "oklch(0.955 0.022 25)",
+        "tonalRamp": [
+          "oklch(0.18 0.086 28)",
+          "oklch(0.28 0.133 28)",
+          "oklch(0.38 0.171 28)",
+          "oklch(0.5 0.19 28)",
+          "oklch(0.62 0.19 28)",
+          "oklch(0.74 0.152 28)",
+          "oklch(0.86 0.086 28)",
+          "oklch(0.95 0.038 28)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Greeting title in the conversation."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Results panel headings; Kannada wordmark."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Scheme names and group headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Conversation text; Kannada line height 1.65."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Card summaries, quoted rules, document instructions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Chips, buttons, tabs, question legends."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Latin small print; steps up to 13-14px in Kannada."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-lift",
+        "value": "0 1px 2px oklch(0.25 0.075 266 / 0.06), 0 6px 16px -6px oklch(0.25 0.075 266 / 0.1)",
+        "purpose": "Scheme cards only."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px oklch(0.25 0.075 266 / 0.16)",
+        "purpose": "Text inputs on focus, with an ink-900 border."
+      },
+      {
+        "name": "jump-flash",
+        "value": "0 0 0 3px var(--turmeric)",
+        "purpose": "Scheme card reached from a sampler cell; fades over 1600ms."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing for every state change."
+      },
+      {
+        "name": "control",
+        "value": "140-160ms",
+        "purpose": "Chip, button, tab and language-switch colour changes."
+      },
+      {
+        "name": "chevron-knot",
+        "value": "200ms",
+        "purpose": "Fold chevrons and knot state fills."
+      },
+      {
+        "name": "cell-in",
+        "value": "220ms",
+        "purpose": "Loom cells scale in from 0.4 with their verdict fill."
+      },
+      {
+        "name": "stitch-wipe",
+        "value": "260ms",
+        "purpose": "Running stitches revealed by clip-path as events arrive."
+      },
+      {
+        "name": "event-pace",
+        "value": "26ms (10ms when >30 queued)",
+        "purpose": "Delay between replayed loom events."
+      },
+      {
+        "name": "fold-delay",
+        "value": "600ms",
+        "purpose": "Loom folds to its one-line summary after the run."
+      },
+      {
+        "name": "knot-pulse",
+        "value": "900ms infinite",
+        "purpose": "Running agent ring."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "No stitch, cell or knot transitions or pulse; no event delay; fold at once; jump scrolling."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "phone",
+        "value": "560px"
+      },
+      {
+        "name": "small-phone",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Send and Continue; indigo, never a thread colour.",
+      "html": "<button class=\"ds-btn-primary\">Send <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2.5 8h10M8.5 3.5 13 8l-4.5 4.5\"/></svg></button>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-btn-primary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--ink-900);color:var(--ink-0);font:600 14px/1 inherit;font-family:inherit;cursor:pointer;transition:background-color 160ms var(--ease),transform 160ms var(--ease)}.ds-btn-primary:hover{background:var(--ink-800)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:2px solid var(--ink-900);outline-offset:2px}.ds-btn-primary:disabled{background:var(--ink-200);color:var(--ink-600);cursor:not-allowed}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary actions and official portal links on cards.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\">Official page</a>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-btn-line{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--ink-300);border-radius:6px;background:var(--ink-0);color:var(--ink-900);font-family:inherit;font-size:14px;font-weight:600;text-decoration:none;transition:border-color 160ms var(--ease),background-color 160ms var(--ease)}.ds-btn-line:hover{border-color:var(--ink-700);background:var(--ink-100);color:var(--ink-950)}.ds-btn-line:focus-visible{outline:2px solid var(--ink-900);outline-offset:2px}"
+    },
+    {
+      "name": "Answer Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Tappable answers; selected inverts to indigo with a tick.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\">2nd PUC</button><button class=\"ds-chip\" aria-pressed=\"true\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8.5l3 3 7-7\"/></svg>Category 2A</button></div>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-chips{display:flex;flex-wrap:wrap;gap:8px}.ds-chip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--ink-300);border-radius:6px;background:var(--ink-0);color:var(--ink-900);font-family:inherit;font-size:14px;font-weight:500;cursor:pointer;transition:background-color 140ms var(--ease),border-color 140ms var(--ease)}.ds-chip:hover{border-color:var(--ink-600);background:var(--ink-100)}.ds-chip[aria-pressed=true]{background:var(--ink-900);border-color:var(--ink-900);color:var(--ink-0)}.ds-chip:focus-visible{outline:2px solid var(--ink-900);outline-offset:2px}"
+    },
+    {
+      "name": "Composer",
+      "kind": "input",
+      "refersTo": "input-composer",
+      "description": "Pinned message box with the primary Send.",
+      "html": "<form class=\"ds-composer\"><textarea rows=\"1\" placeholder=\"e.g. 2nd PUC, Category 2A, income ₹1.5 lakh\"></textarea><button type=\"button\" class=\"ds-send\">Send <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2.5 8h10M8.5 3.5 13 8l-4.5 4.5\"/></svg></button></form>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-composer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;padding:12px;background:oklch(0.972 0.006 266);border-top:1px solid var(--ink-200)}.ds-composer textarea{min-height:44px;padding:10px 12px;border:1px solid var(--ink-300);border-radius:6px;background:var(--ink-0);font:400 17px/1.45 inherit;font-family:inherit;resize:none;transition:border-color 160ms var(--ease),box-shadow 160ms var(--ease)}.ds-composer textarea::placeholder{color:var(--ink-600)}.ds-composer textarea:focus{outline:none;border-color:var(--ink-900);box-shadow:0 0 0 3px oklch(0.25 0.075 266 / 0.16)}.ds-send{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--ink-900);color:var(--ink-0);font-family:inherit;font-size:14px;font-weight:600}.ds-send:hover{background:var(--ink-800)}"
+    },
+    {
+      "name": "Header Band",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Indigo shell with the turmeric running stitch, wordmark, unofficial tag and language switch.",
+      "html": "<header class=\"ds-bar\"><span class=\"ds-wm\"><span class=\"ds-kn\" lang=\"kn\">ಯೋಜನಾ ಮಿತ್ರ</span><span class=\"ds-en\">Yojana Mitra</span></span><span class=\"ds-tag\">Unofficial guide · not a government website</span><span class=\"ds-lang\"><button aria-pressed=\"true\">English</button><button lang=\"kn\">ಕನ್ನಡ</button></span></header>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-bar{position:relative;display:flex;align-items:center;gap:16px;min-height:60px;padding:8px 20px 10px;background:var(--ink-900);color:var(--ink-100)}.ds-bar::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:repeating-linear-gradient(90deg,var(--turmeric) 0 8px,transparent 8px 16px);opacity:.85}.ds-wm{display:flex;flex-direction:column;line-height:1.15}.ds-kn{font-size:20px;font-weight:650;color:var(--ink-0)}.ds-en{font-size:12px;font-weight:500;color:var(--ink-300);letter-spacing:.04em}.ds-tag{padding:4px 10px 3px;border:1px solid var(--ink-600);border-radius:4px;font-size:12px;color:var(--ink-200)}.ds-lang{margin-left:auto;display:inline-flex;padding:3px;gap:2px;border-radius:8px;background:var(--ink-950)}.ds-lang button{min-height:34px;padding:0 12px;border:0;border-radius:5px;background:transparent;color:var(--ink-300);font-family:inherit;font-size:14px;font-weight:500;transition:background-color 160ms var(--ease),color 160ms var(--ease)}.ds-lang button:hover{color:var(--ink-0)}.ds-lang button[aria-pressed=true]{background:var(--ink-100);color:var(--ink-950);font-weight:600}.ds-lang button:focus-visible{outline:2px solid var(--turmeric);outline-offset:2px}"
+    },
+    {
+      "name": "Results Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Schemes / Documents / Your details with count pills.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Schemes <span class=\"ds-n\">12</span></button><button role=\"tab\">Documents <span class=\"ds-n\">6</span></button><button role=\"tab\">Your details</button></div>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-tabs{display:flex;gap:4px;padding:0 24px;border-bottom:1px solid var(--ink-200);background:var(--ink-100)}.ds-tabs button{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 12px;border:0;background:transparent;color:var(--ink-600);font-family:inherit;font-size:14px;font-weight:500}.ds-tabs button:hover{color:var(--ink-900)}.ds-tabs button[aria-selected=true]{color:var(--ink-950);font-weight:650}.ds-tabs button[aria-selected=true]::after{content:'';position:absolute;left:8px;right:8px;bottom:-1px;height:3px;border-radius:2px 2px 0 0;background:var(--ink-900)}.ds-tabs button:focus-visible{outline:2px solid var(--ink-900);outline-offset:2px}.ds-n{min-width:22px;padding:0 6px;border-radius:10px;background:var(--ink-200);color:var(--ink-800);font-size:12px;font-weight:600;line-height:20px;text-align:center;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Scheme Card",
+      "kind": "card",
+      "refersTo": "card-scheme",
+      "description": "A verdict with its deadline, unverified notice and quoted rules.",
+      "html": "<article class=\"ds-card\"><header class=\"ds-head\"><div><h4>Post-matric scholarship</h4><p class=\"ds-dept\">Backward Classes Welfare</p></div><div class=\"ds-dl\">Last date<time>31 Jan 2027</time><span class=\"ds-soon\">12 days left</span></div></header><p class=\"ds-unv\">Read by software, not checked by a person. Confirm on the SSP portal.</p><ul class=\"ds-rules\"><li data-s=\"pass\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8.5l3 3 7-7\"/></svg><span><q>Family income should not exceed ₹2.5 lakh</q></span></li><li data-s=\"unknown\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8.5l3 3 7-7\"/></svg><span><q>Must be a resident of Karnataka</q><small>Still need to know</small></span></li></ul></article>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-card{display:flex;flex-direction:column;gap:14px;padding:18px 20px;border-radius:10px;background:var(--ink-0);border:1px solid var(--ink-200);box-shadow:0 1px 2px oklch(0.25 0.075 266 / 0.06),0 6px 16px -6px oklch(0.25 0.075 266 / 0.1)}.ds-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px}.ds-card h4{margin:0;font-size:17px;font-weight:650;line-height:1.3}.ds-dept{margin:4px 0 0;font-size:14px;color:var(--ink-700)}.ds-dl{text-align:right;font-size:12px;color:var(--ink-600);font-variant-numeric:tabular-nums}.ds-dl time{display:block;font-size:14px;font-weight:600;color:var(--ink-900)}.ds-soon{color:var(--turmeric-ink);font-weight:600}.ds-unv{margin:0;font-size:14px;color:var(--ink-700)}.ds-rules{margin:0;padding:4px 0;list-style:none;border-top:1px solid var(--ink-200);border-bottom:1px solid var(--ink-200)}.ds-rules li{display:grid;grid-template-columns:20px 1fr;gap:8px;padding:5px 0;font-size:14px}.ds-rules li[data-s=pass] svg{color:var(--green-ink)}.ds-rules li[data-s=unknown] svg{color:var(--turmeric-ink)}.ds-rules small{display:block;font-size:12px;color:var(--turmeric-ink);font-weight:600}"
+    },
+    {
+      "name": "Sampler",
+      "kind": "custom",
+      "refersTo": "sampler-cell",
+      "description": "Every scheme as one counted cell, filled with its verdict thread.",
+      "html": "<div class=\"ds-sampler\"><div class=\"ds-row\"><span>Caste &amp; community welfare</span><span class=\"ds-cells\"><button class=\"ds-cell\" data-v=\"eligible\" title=\"Eligible\"></button><button class=\"ds-cell\" data-v=\"needs_info\" title=\"Need to know\"></button><button class=\"ds-cell\" data-v=\"not_eligible\" title=\"Not eligible\"></button><span class=\"ds-cell\" data-v=\"ruled_out\"></span><span class=\"ds-cell\"></span></span></div></div>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-sampler{padding:16px;border-radius:10px;background:var(--ink-0);border:1px solid var(--ink-200)}.ds-row{display:grid;grid-template-columns:13em 1fr;gap:12px;align-items:center;font-size:14px;color:var(--ink-700)}.ds-cells{display:flex;flex-wrap:wrap;gap:4px}.ds-cell{width:16px;height:16px;padding:0;border:1.5px solid var(--ink-500);border-radius:2px;background:transparent}.ds-cell[data-v=eligible]{background:var(--green);border-color:var(--green)}.ds-cell[data-v=needs_info]{background:var(--turmeric);border-color:var(--turmeric)}.ds-cell[data-v=not_eligible]{background:var(--kumkum);border-color:var(--kumkum)}.ds-cell[data-v=ruled_out]{background:repeating-linear-gradient(135deg,var(--ink-500) 0 1.5px,transparent 1.5px 4px)}button.ds-cell{cursor:pointer}.ds-cell:hover,.ds-cell:focus-visible{outline:2px solid var(--ink-900);outline-offset:1px}"
+    },
+    {
+      "name": "Loom",
+      "kind": "custom",
+      "refersTo": "loom-strip",
+      "description": "One turn's agents stitched on the 8px weave; folds to one line after the run.",
+      "html": "<div class=\"ds-work\"><div class=\"ds-toggle\"><strong>How this answer was worked out</strong> <span>9 agents · 1.4 s · no model calls</span></div><div class=\"ds-loom\"><span class=\"ds-node\" data-s=\"done\"><i></i>Intake</span><i class=\"ds-st\"></i><span class=\"ds-node\" data-s=\"running\"><i></i>Planner</span><i class=\"ds-st\"></i><span class=\"ds-node\"><i></i>Judge</span><span class=\"ds-cells\"><b data-v=\"eligible\"></b><b data-v=\"needs_info\"></b><b data-v=\"not_eligible\"></b><b></b></span></div></div>",
+      "css": ":host{--ink-950:oklch(0.19 0.055 266);--ink-900:oklch(0.25 0.075 266);--ink-850:oklch(0.29 0.08 266);--ink-800:oklch(0.33 0.085 266);--ink-700:oklch(0.42 0.08 266);--ink-600:oklch(0.5 0.065 266);--ink-500:oklch(0.6 0.05 266);--ink-400:oklch(0.71 0.035 266);--ink-300:oklch(0.83 0.022 266);--ink-200:oklch(0.905 0.014 266);--ink-100:oklch(0.945 0.009 266);--ink-0:oklch(0.993 0.003 266);--green:oklch(0.6 0.16 148);--green-bright:oklch(0.76 0.17 148);--green-ink:oklch(0.45 0.12 150);--turmeric:oklch(0.8 0.16 80);--turmeric-ink:oklch(0.49 0.105 70);--turmeric-tint:oklch(0.96 0.045 88);--kumkum:oklch(0.6 0.19 28);--kumkum-bright:oklch(0.7 0.18 30);--kumkum-ink:oklch(0.5 0.17 27);--ease:cubic-bezier(0.16,1,0.3,1);font-family:'Anek Kannada','Noto Sans Kannada',system-ui,sans-serif;color:var(--ink-900)} .ds-work{border-radius:10px;background:var(--ink-900);color:var(--ink-200);overflow:hidden;font-size:12px}.ds-toggle{padding:8px 14px}.ds-toggle strong{color:var(--ink-0);font-size:14px;font-weight:600}.ds-toggle span{color:var(--ink-400);font-variant-numeric:tabular-nums}.ds-loom{display:flex;align-items:center;gap:8px;padding:12px 14px 14px;background-image:radial-gradient(circle at 1px 1px,oklch(0.36 0.07 266) 0.9px,transparent 1.1px);background-size:8px 8px;background-position:3px 3px}.ds-node{display:inline-flex;flex-direction:column;align-items:center;gap:6px}.ds-node i{width:10px;height:10px;transform:rotate(45deg);border:1.5px solid var(--ink-500);background:var(--ink-900)}.ds-node[data-s=done] i{background:var(--ink-100);border-color:var(--ink-100)}.ds-node[data-s=running] i{background:var(--turmeric);border-color:var(--turmeric)}.ds-st{flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--ink-300) 0 4px,transparent 4px 8px)}.ds-cells{display:flex;gap:3px;margin-left:12px}.ds-cells b{width:10px;height:10px;border:1.5px solid var(--ink-500);border-radius:1px}.ds-cells b[data-v=eligible]{background:var(--green-bright);border-color:var(--green-bright)}.ds-cells b[data-v=needs_info]{background:var(--turmeric);border-color:var(--turmeric)}.ds-cells b[data-v=not_eligible]{background:var(--kumkum-bright);border-color:var(--kumkum-bright)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Counted Thread on Ilkal Cloth",
+    "overview": "**Creative North Star: \"Counted Thread on Ilkal Cloth\"**\n\nKasuti is counted-thread embroidery: every stitch sits on the weave, and the back of the cloth matches the front. Yojana Mitra borrows that discipline for a working screen. Every verdict sits on a counted grid and traces back to its quoted official rule. The Ilkal saree supplies the materials: a deep indigo body cloth for the shell (the header and the agent strip), cool undyed cotton for the work ground, and three threads (parrot green, turmeric, kumkum red) that carry state and nothing else.\n\nThis is an Operate surface: dense, calm, and read under daylight on a low-end phone or at a cyber-café desktop. Decoration is limited to things that are also structure. The header border is one running stitch in turmeric (8px on, 8px off). The agent graph is laid on an 8px dot weave with gavanti double-running stitches routed along grid axes. Every scheme in the catalog is one cross-stitch cell. There is no imagery, no illustration and no gradient wash; the thread work is the only ornament.\n\nIt is visibly not a government site. It carries no emblem, seal, tricolour or portal blue, and it says \"Unofficial\" in the header at every width. It also refuses the category default for chat, a white chatbot with purple bubbles.",
+    "keyCharacteristics": [
+      "One indigo ramp (hue 266) is the only neutral system; every grey, border and surface comes from it.",
+      "Three thread colours mean qualify, need-to-know and not eligible. They are never used for actions or decoration.",
+      "One face, Anek Kannada, sets Kannada and Latin at matched weights.",
+      "Counted geometry: 8px weave, 4px stitches, square cells, tabular figures.",
+      "Two panes on desktop (conversation and results), switched by tabs on phones."
+    ],
+    "rules": [
+      {
+        "name": "The One Ramp Rule",
+        "body": "Every neutral comes from the ink ramp at hue 266. No grey, slate or zinc from outside it, and no pure black or white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Thread Means State Rule",
+        "body": "Green, turmeric and kumkum appear only when they carry a verdict or a run state (turmeric also marks focus and highlight on indigo). Actions are indigo. Red is never a button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bright-on-Indigo Rule",
+        "body": "On the indigo shell use the `-bright` thread variants and turmeric; on cotton use the base fill for cells and the `-ink` variant for text and icons.",
+        "section": "colors"
+      },
+      {
+        "name": "The Kannada Floor Rule",
+        "body": "Kannada text is never smaller than 13px (0.8125rem) and never set below a 1.5 line height. Its body leading is 1.65. Anything that is 12px in English (loom labels, legends, rule heads, deadline captions, document meta, unverified notes) steps up to 13px in the loom or 14px elsewhere when the page is in Kannada.",
+        "section": "typography"
+      },
+      {
+        "name": "The Matched Weight Rule",
+        "body": "A bilingual pair (wordmark, scheme name with its alternate name) uses the same family; the secondary language drops size and colour, never family.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Counts, days left, deadlines, income bands and agent timings use tabular figures, and deadlines are right-aligned on cards.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tinted Shadow Rule",
+        "body": "Shadows are tinted with the shell indigo, never neutral black, and stay soft. No hard offset shadows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** take every neutral from the ink ramp (hue 266), from ink-0 to ink-950.",
+      "**Do** keep green, turmeric and kumkum for verdicts and run state; use the `-bright` variants on indigo and the `-ink` variants for text on cotton.",
+      "**Do** make primary actions indigo (ink-900) so red never reads as an action.",
+      "**Do** say \"Unofficial\" in the header at every width, and show the unverified notice before the rules on every card whose rules are not human-checked.",
+      "**Do** quote the official rule text beside every tick, question mark or cross, and point to the official SSP portal for applying.",
+      "**Do** set both scripts in Anek Kannada; give Kannada at least 13px and a 1.5 line height (1.65 for body).",
+      "**Do** count in 8px with 4px halves, route stitches only along grid axes, and use tabular figures for numbers.",
+      "**Do** keep answer chips and the primary button at least 44px tall.",
+      "**Do** fold the loom once the run is done so the answer leads."
+    ],
+    "donts": [
+      "**Don't** look like a government site: no emblem, seal, Ashoka lion, tricolour, portal blue, or \"Government of Karnataka\" styling.",
+      "**Don't** build the generic chatbot: no white canvas with purple or blue gradient bubbles, no avatar robot.",
+      "**Don't** bring in greys, slates or blacks from outside the indigo ramp.",
+      "**Don't** use a thread colour for buttons, links or decoration; never a red button.",
+      "**Don't** route stitches diagonally or with curves; they run on the weave.",
+      "**Don't** add a second typeface, light or black weights, or set Kannada below 13px.",
+      "**Don't** use hard offset shadows or neutral black shadows; the only lift is the indigo-tinted card lift.",
+      "**Don't** add pictures, illustrations or gradient washes; the thread work is the only ornament.",
+      "**Don't** invent counts, testimonials or accuracy figures to fill the layout."
+    ]
+  }
+}
