@@ -910,7 +910,12 @@ function setTab(name) {
 }
 function reveal(el) {
   if (!el) return;
-  el.scrollIntoView({ block: "start", behavior: reducedMotion.matches ? "auto" : "smooth" });
+  // scroll only the pane that holds it; the app shell itself never scrolls
+  const box = el.closest(".panel, .log");
+  if (box) {
+    const top = el.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - 16;
+    box.scrollTo({ top, behavior: reducedMotion.matches ? "auto" : "smooth" });
+  }
   el.classList.remove("flash");
   void el.offsetWidth;
   el.classList.add("flash");
@@ -921,7 +926,7 @@ function showGroup(v) {
   setTab("schemes");
   const g = document.getElementById(`g-${v}`);
   if (g && g.tagName === "DETAILS") g.open = true;
-  requestAnimationFrame(() => reveal(g));
+  reveal(g);
 }
 function jumpTo(id) {
   setPane("results");
@@ -929,7 +934,7 @@ function jumpTo(id) {
   const el = document.getElementById(`s-${id}`);
   const det = el?.closest("details");
   if (det) det.open = true;
-  requestAnimationFrame(() => reveal(el));
+  reveal(el);
 }
 
 async function restart() {

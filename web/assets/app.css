@@ -47,7 +47,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-html, body { height: 100%; }
+html, body { height: 100%; overflow: hidden; }
 body {
   margin: 0;
   display: grid;
@@ -111,7 +111,7 @@ a:hover { color: var(--ink-950); text-decoration-thickness: 2px; }
 .brand-kn { white-space: nowrap; font-size: var(--t-lg); font-weight: 650; color: var(--ink-0); letter-spacing: 0.005em; }
 .brand-en { font-size: var(--t-xs); font-weight: 500; color: var(--ink-300); letter-spacing: 0.04em; }
 .tag {
-  margin-left: 4px; padding: 2px 8px 1px;
+  margin-left: 4px; padding: 4px 10px 3px;
   border: 1px solid var(--ink-600); border-radius: 4px;
   font-size: var(--t-xs); color: var(--ink-200); white-space: nowrap;
 }
