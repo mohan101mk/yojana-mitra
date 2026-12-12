@@ -1,0 +1,52 @@
+{
+  "name": "Ph.D Stipend Scheme",
+  "summary": "Provides a stipend to Scheduled Caste students pursuing a full-time Ph.D course in government university main campuses and constituent colleges.",
+  "summary_kn": "ಸರ್ಕಾರಿ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ ಮುಖ್ಯ ಆವರಣ ಮತ್ತು ಘಟಕ ಕಾಲೇಜುಗಳಲ್ಲಿ ಪೂರ್ಣಾವಧಿ ಪಿಎಚ್‌ಡಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಟೈಫಂಡ್ ಒದಗಿಸುತ್ತದೆ.",
+  "benefit": "Stipend",
+  "benefit_kn": "ಸ್ಟೈಫಂಡ್",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "sc",
+      "source_text": "Caste: Scheduled Caste"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 1000000,
+      "source_text": "Family annual income: <= Rs. 10 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "phd",
+      "source_text": "Course Type: Students studying PhD course"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "College Seat Type: Govt seat in Govt college/ Constituent college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must be studying in a university main campus or constituent college only.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಮುಖ್ಯ ಆವರಣ ಅಥವಾ ಘಟಕ ಕಾಲೇಜುಗಳಲ್ಲಿ ಮಾತ್ರ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+      "source_text": "College Type: Main campus and Constituent colleges only"
+    },
+    {
+      "description": "Student must be pursuing a full-time Ph.D course.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೂರ್ಣಕಾಲಿಕ Ph.D ಕೋರ್ಸ್ ಅನ್ನು ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+      "source_text": "Any other condition: Student must be pursuing full time Ph.D course"
+    }
+  ]
+}

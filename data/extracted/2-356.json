@@ -1,0 +1,56 @@
+{
+  "name": "Hosteller Maintenance Scheme",
+  "summary": "Hostel maintenance allowance for SC students enrolled in technical and medical courses and staying in college- or university-run hostels.",
+  "summary_kn": "ಕಾಲೇಜು ಅಥವಾ ವಿಶ್ವವಿದ್ಯಾಲಯ ನಿರ್ವಹಿಸುವ ವಸತಿ ನಿಲಯಗಳಲ್ಲಿ ಉಳಿದುಕೊಂಡು ತಾಂತ್ರಿಕ ಮತ್ತು ವೈದ್ಯಕೀಯ ಕೋರ್ಸ್‌ಗಳನ್ನು ಕಲಿಯುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹಾಸ್ಟೆಲ್ ನಿರ್ವಹಣಾ ವೆಚ್ಚ ನೀಡಲಾಗುತ್ತದೆ.",
+  "benefit": "Hostel maintenance cost",
+  "benefit_kn": "ಹಾಸ್ಟೆಲ್ ನಿರ್ವಹಣಾ ವೆಚ್ಚ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "sc",
+      "source_text": "Scheduled Caste"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "<= Rs. 2.5 lakhs"
+    },
+    {
+      "field": "course_stream",
+      "op": "in",
+      "value": [
+        "engineering",
+        "medical"
+      ],
+      "source_text": "Students admitted to technical and medical courses only"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Detained/ discontinued are not eligible"
+    },
+    {
+      "field": "residence",
+      "op": "eq",
+      "value": "hosteller",
+      "source_text": "Hosteller staying in College/ University run hostels"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must be added in SSP HMIS by hostel warden.",
+      "description_kn": "SSP HMIS ತಂತ್ರಾಂಶದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಹಾಸ್ಟೆಲ್ ವಾರ್ಡೆನ್ ಸೇರಿಸಿರಬೇಕು.",
+      "source_text": "Student must be added in SSP HMIS by hostel warden"
+    }
+  ]
+}

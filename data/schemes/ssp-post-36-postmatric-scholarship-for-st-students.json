@@ -1,0 +1,141 @@
+{
+  "id": "ssp-post-36-postmatric-scholarship-for-st-students",
+  "name": "Postmatric Scholarship for ST Students",
+  "name_kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ, 2.5 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ, ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "description_kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ, 2.5 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ, ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Tribal Welfare Department",
+  "department_kn": "ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Fee reimbursement for Scheduled Tribe students studying in Class 11 and above with an annual family income of up to Rs. 2.5 lakhs.",
+  "summary_kn": "2.5 ಲಕ್ಷ ರೂ.ವರೆಗಿನ ವಾರ್ಷಿಕ ಆದಾಯವಿರುವ, 11ನೇ ತರಗತಿ ಮತ್ತು ಮೇಲ್ಪಟ್ಟ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "Caste: Scheduled Tribe"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "Family annual income: <= Rs. 2.5 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Course Type: Class 11 and above"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Year repeater (Detained/Discontinued): Detained/ discontinued are not eligible"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "nsp_otr",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Scheduled Tribe",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಪರಿಶಿಷ್ಟ ಪಂಗಡ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<= Rs. 2.5 lakhs",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<= Rs. 2.5 lakhs"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Class 11 and above",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "11 ನೇ ತರಗತಿ ಮತ್ತು ಮೇಲ್ಪಟ್ಟ ಎಲ್ಲ ಕೋರ್ಸ್ ಗಳು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to current year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Year repeater (Detained/Discontinued)",
+      "description_en": "Detained/ discontinued are not eligible",
+      "name_kn": "ವರ್ಷದಲ್ಲಿ ಪುನರಾವರ್ತನೆ/ ವ್ಯಾಸಂಗದಲ್ಲಿ ತಡಕು",
+      "description_kn": "ಕೋರ್ಸ್ ನಲ್ಲಿ detain/ ಕೋರ್ಸ್ ಅನ್ನು discontinue ಮಾಡಿದ್ದಲ್ಲಿ ಅರ್ಹತೆ ಇಲ್ಲ"
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "All",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Fresh/ Renewal",
+      "description_en": "All",
+      "name_kn": "ಹೊಸ/ ನವೀಕರಣ ಅರ್ಜಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Entry of OTR Number",
+      "description_en": "Mandatory",
+      "name_kn": "OTR ಸಂಖ್ಯೆಯ ನಮೂದನೆ",
+      "description_kn": "ಕಡ್ಡಾಯವಾಗಿರುತ್ತದೆ"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=36&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-36",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

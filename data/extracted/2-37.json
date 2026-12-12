@@ -1,0 +1,53 @@
+{
+  "name": "Management & NRI Tuition Fee Reimbursement",
+  "summary": "Tuition fee reimbursement for Scheduled Tribe students studying professional courses in private colleges under management, NRI, or private quotas.",
+  "summary_kn": "ಖಾಸಗಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್, ಎನ್‌ಆರ್‌ಐ ಅಥವಾ ಖಾಸಗಿ ಕೋಟಾದಡಿ ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳನ್ನು ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Tuition fee reimbursement",
+  "benefit_kn": "ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "Scheduled Tribe"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 1000000,
+      "source_text": "<= Rs. 10 lakhs"
+    },
+    {
+      "field": "course_stream",
+      "op": "ne",
+      "value": "general",
+      "source_text": "Students admitted to professional courses"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "private_unaided",
+      "source_text": "Private colleges"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Detained/ discontinued are not eligible"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be admitted under Management quota, NRI quota, or Private Seat in Private College quota for select courses",
+      "description_kn": "ಆಯ್ಕೆಮಾಡಿದ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಮೇನೇಜ್‌ಮೆಂಟ್, NRI ಅಥವಾ ಖಾಸಗಿ ಕಾಲೇಜಿನ ಖಾಸಗಿ ಸೀಟು ಕೋಟಾದಡಿ ಪ್ರವೇಶ ಪಡೆದಿರಬೇಕು.",
+      "source_text": "Management quota, NRI quota, Private Seat in Private College seat types of select courses"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "ssp-post-357-ph-d-stipend-scheme",
+  "name": "Ph.D Stipend Scheme",
+  "name_kn": "ಸರ್ಕಾರಿ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳಲ್ಲಿ ಪಿ ಎಚ್ ಡಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಟೇಫಂಡ್",
+  "description_kn": "ಸರ್ಕಾರಿ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳಲ್ಲಿ ಪಿ ಎಚ್ ಡಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಟೇಫಂಡ್",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Social Welfare Department",
+  "department_kn": "ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Provides a stipend to Scheduled Caste students pursuing a full-time Ph.D course in government university main campuses and constituent colleges.",
+  "summary_kn": "ಸರ್ಕಾರಿ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ ಮುಖ್ಯ ಆವರಣ ಮತ್ತು ಘಟಕ ಕಾಲೇಜುಗಳಲ್ಲಿ ಪೂರ್ಣಾವಧಿ ಪಿಎಚ್‌ಡಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಟೈಫಂಡ್ ಒದಗಿಸುತ್ತದೆ.",
+  "benefit": "Stipend",
+  "benefit_kn": "ಸ್ಟೈಫಂಡ್",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "sc",
+      "source_text": "Caste: Scheduled Caste"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 1000000,
+      "source_text": "Family annual income: <= Rs. 10 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "phd",
+      "source_text": "Course Type: Students studying PhD course"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "College Seat Type: Govt seat in Govt college/ Constituent college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must be studying in a university main campus or constituent college only.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಮುಖ್ಯ ಆವರಣ ಅಥವಾ ಘಟಕ ಕಾಲೇಜುಗಳಲ್ಲಿ ಮಾತ್ರ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+      "source_text": "College Type: Main campus and Constituent colleges only"
+    },
+    {
+      "description": "Student must be pursuing a full-time Ph.D course.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೂರ್ಣಕಾಲಿಕ Ph.D ಕೋರ್ಸ್ ಅನ್ನು ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+      "source_text": "Any other condition: Student must be pursuing full time Ph.D course"
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Scheduled Caste",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಪರಿಶಿಷ್ಟ ಜಾತಿ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<= Rs. 10 lakhs",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<= Rs. 10 lakhs"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Students studying PhD course",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "PhD ಕೋರ್ಸ್ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Main campus and Constituent colleges only",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಘಟಕ ಕಾಲೇಜುಗಳು ಮಾತ್ರ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "Govt seat in Govt college/ Constituent college",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಘಟಕ ಕಾಲೇಜಿಗೆ ಪ್ರವೇಶಾತಿ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Student must be pursuing full time Ph.D course",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೂರ್ಣಕಾಲಿಕ Ph.D ಕೋರ್ಸ್ ಅನ್ನು ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=357&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-357",
+  "academic_year": "2026-27",
+  "deadline": "2027-01-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Post-Matric Scholarship for OBC Students (PM YASASVI)",
+  "summary": "Centrally sponsored post-matric scholarship for OBC students in Karnataka studying in post-matric courses.",
+  "summary_kn": "ಪಿಎಂ ಯಶಸ್ವಿ ಯೋಜನೆಯಡಿ ಮೆಟ್ರಿಕ್ ನಂತರದ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಹಿಂದುಳಿದ ವರ್ಗಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೀಡಲಾಗುವ ಕೇಂದ್ರ ಪುರಸ್ಕೃತ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Post-matric scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "Excluding students admitted through Management, ComedK & Pvt seat in Pvt college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Must be passed in all subjects of previous year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Year repeater (Detained/Discontinued): Not eligible"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "karnataka_category",
+        "op": "eq",
+        "value": "cat_1",
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students"
+      },
+      {
+        "field": "annual_family_income",
+        "op": "lte",
+        "value": 250000,
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 50.0,
+        "source_text": "50% for Category 1"
+      }
+    ],
+    [
+      {
+        "field": "karnataka_category",
+        "op": "in",
+        "value": [
+          "cat_2a",
+          "cat_2b",
+          "cat_3a",
+          "cat_3b"
+        ],
+        "source_text": "<=1 lakhs for other OBC categories"
+      },
+      {
+        "field": "annual_family_income",
+        "op": "lte",
+        "value": 100000,
+        "source_text": "<=1 lakhs for other OBC categories"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 60.0,
+        "source_text": "60% for other categories"
+      }
+    ]
+  ],
+  "fuzzy_criteria": [
+    {
+      "description": "Only up to 2 boy children per family are eligible (no limit for girl children).",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಗರಿಷ್ಠ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳಿಗೆ ಮಾತ್ರ ಈ ವಿದ್ಯಾರ್ಥಿವೇತನ ಲಭ್ಯವಿರುತ್ತದೆ (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಯಾವುದೇ ಮಿತಿಯಿಲ್ಲ).",
+      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)"
+    }
+  ]
+}

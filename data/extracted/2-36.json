@@ -1,0 +1,49 @@
+{
+  "name": "Postmatric Scholarship for ST Students",
+  "summary": "Fee reimbursement for Scheduled Tribe students studying in Class 11 and above with an annual family income of up to Rs. 2.5 lakhs.",
+  "summary_kn": "2.5 ಲಕ್ಷ ರೂ.ವರೆಗಿನ ವಾರ್ಷಿಕ ಆದಾಯವಿರುವ, 11ನೇ ತರಗತಿ ಮತ್ತು ಮೇಲ್ಪಟ್ಟ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "Caste: Scheduled Tribe"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "Family annual income: <= Rs. 2.5 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Course Type: Class 11 and above"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Year repeater (Detained/Discontinued): Detained/ discontinued are not eligible"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": []
+}
