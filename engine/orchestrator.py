@@ -281,7 +281,10 @@ class Orchestrator:
         )
         with bus.agent_span("writer", parent="orchestrator") as o:
             names = [n for s in self.catalog.schemes for n in (s.name, s.name_kn) if n]
-            reply, problems, used_template = await write_reply(self.llm, facts, names)
+            # Button answers get the template reply: free-tier quota is scarce,
+            # and the cards carry the results anyway.
+            writer_llm = self.llm if (message and message.strip()) else None
+            reply, problems, used_template = await write_reply(writer_llm, facts, names)
             o.update(template=used_template)
         with bus.agent_span("verifier", parent="writer") as o:
             o.update(problems=problems, passed=not problems or used_template)

@@ -11,6 +11,7 @@ from core.events import EventBus, EventType
 from core.llm import (
     DEFAULT_GEMINI_MODELS,
     LLM,
+    FallbackProvider,
     GeminiProvider,
     LLMError,
     OllamaProvider,
@@ -166,7 +167,53 @@ def test_from_env_picks_model_per_tier(gemini_env):
 def test_from_env_tier_defaults(gemini_env, monkeypatch):
     monkeypatch.delenv("GEMINI_MODEL_FAST")
     monkeypatch.setattr("dotenv.load_dotenv", lambda *a, **k: False)
-    assert from_env(tier=Tier.FAST).provider.model == DEFAULT_GEMINI_MODELS[Tier.FAST]
+    provider = from_env(tier=Tier.FAST).provider
+    assert isinstance(provider, FallbackProvider)
+    assert [p.model for p in provider.providers] == DEFAULT_GEMINI_MODELS[Tier.FAST].split(",")
+
+
+def quota_429(retry: str) -> httpx.Response:
+    return httpx.Response(429, json={"error": {"status": "RESOURCE_EXHAUSTED", "details": [{"retryDelay": retry}]}})
+
+
+def test_fallback_skips_exhausted_model_and_remembers():
+    calls = []
+
+    def handler(request):
+        model = request.url.path.split("/models/")[1].split(":")[0]
+        calls.append(model)
+        if model == "a":
+            return quota_429("58859s")
+        return httpx.Response(200, json=gemini_reply(f"from {model}"))
+
+    client = httpx.AsyncClient(transport=httpx.MockTransport(handler))
+    chain = FallbackProvider([GeminiProvider("k", "a", client), GeminiProvider("k", "b", client)])
+    llm = LLM(chain, retry_base_delay=0)
+    assert asyncio.run(llm.text("hi")) == "from b"
+    assert asyncio.run(llm.text("hi")) == "from b"
+    assert calls == ["a", "b", "b"]  # "a" not retried once known exhausted
+
+
+def test_short_rate_limit_waits_and_retries_same_model():
+    queue = [quota_429("0s"), httpx.Response(200, json=gemini_reply("ok"))]
+    client = httpx.AsyncClient(transport=httpx.MockTransport(lambda r: queue.pop(0)))
+    assert asyncio.run(LLM(GeminiProvider("k", "a", client), retry_base_delay=0).text("hi")) == "ok"
+
+
+def test_long_quota_wait_on_single_model_fails_fast():
+    client = httpx.AsyncClient(transport=httpx.MockTransport(lambda r: quota_429("3600s")))
+    with pytest.raises(LLMError, match="quota used up"):
+        asyncio.run(LLM(GeminiProvider("k", "a", client), retry_base_delay=0).text("hi"))
+
+
+def test_all_models_exhausted():
+    client = httpx.AsyncClient(transport=httpx.MockTransport(lambda r: quota_429("3600s")))
+    chain = FallbackProvider([GeminiProvider("k", "a", client), GeminiProvider("k", "b", client)])
+    llm = LLM(chain, retry_base_delay=0)
+    with pytest.raises(LLMError):
+        asyncio.run(llm.text("hi"))
+    with pytest.raises(LLMError, match="every configured model"):
+        asyncio.run(llm.text("hi"))
 
 
 def test_from_env_rejects_unknown_tier(gemini_env):
