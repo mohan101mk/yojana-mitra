@@ -1,0 +1,23 @@
+{
+  "id": "test-post-matric-example",
+  "name": "TEST FIXTURE - not a real scheme",
+  "level": "state",
+  "administering_body": "Test Department",
+  "states": ["Karnataka"],
+  "summary": "Synthetic scheme used only by the test suite.",
+  "benefit": "Test benefit",
+  "benefit_amount_max_inr": 10000,
+  "criteria": [
+    {"field": "state_of_domicile", "op": "eq", "value": "karnataka", "source_text": "Applicant must be a resident of Karnataka."},
+    {"field": "education_level", "op": "in", "value": ["puc_1", "puc_2", "ug", "pg"], "source_text": "Open to students in post-matric courses."},
+    {"field": "annual_family_income", "op": "lte", "value": 250000, "source_text": "Family income must not exceed Rs 2.5 lakh."}
+  ],
+  "fuzzy_criteria": [
+    {"description": "Must not hold another state scholarship for the same course", "source_text": "Students availing other scholarships are not eligible."}
+  ],
+  "documents": ["income_certificate", "caste_certificate", "marks_card"],
+  "apply_url": "https://ssp.postmatric.karnataka.gov.in/",
+  "source_urls": ["https://ssp.postmatric.karnataka.gov.in/"],
+  "academic_year": "2026-27",
+  "last_verified": "2026-12-12"
+}
