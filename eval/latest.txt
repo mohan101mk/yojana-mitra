@@ -1,0 +1,7 @@
+58 labels across 32 students
+  wrong 'eligible':     0  (0% of eligible answers)
+  wrongly ruled out:    0
+  exact:                58  (100%)
+  asked instead of yes: 0   (safe: the student is still shown the scheme)
+  unsure instead of no: 0   (safe: shown as 'needs an answer')
+  missing-fact flips:   0 of 1198 one-fact-removed checks
