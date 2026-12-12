@@ -1,0 +1,7 @@
+{
+  "url": "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=555&lang=en-US&MetricType=1",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "fetched_at": "2026-12-12T15:25:00+00:00",
+  "sha256": "63aa2e815c76caa3d081dbf468589412c2f19cc2a3950eecdadb0ce74918ecdc"
+}

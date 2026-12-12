@@ -9,6 +9,9 @@ Design rules:
 - Every Criterion carries the quoted source text it came from, so any verdict
   can show the user the exact rule.
 - Scheme data must come from official government domains only.
+- A scheme's rules are `criteria` (all must pass) plus optional
+  `alternatives` (at least one group must pass entirely). That covers rules
+  like "income <= 2.5L for Category-1, <= 1L for other categories".
 """
 
 from __future__ import annotations
@@ -48,7 +51,7 @@ class Gender(str, Enum):
 
 
 class SocialCategory(str, Enum):
-    """Central government categories."""
+    """Central government categories. Derived from KarnatakaCategory when not given."""
 
     GENERAL = "general"
     EWS = "ews"
@@ -58,7 +61,7 @@ class SocialCategory(str, Enum):
 
 
 class KarnatakaCategory(str, Enum):
-    """Karnataka's state reservation categories, used by state schemes."""
+    """Karnataka's reservation categories: the main category field."""
 
     GENERAL = "general"
     CAT_1 = "cat_1"
@@ -70,6 +73,22 @@ class KarnatakaCategory(str, Enum):
     ST = "st"
 
 
+OBC_CATEGORIES = [
+    KarnatakaCategory.CAT_1,
+    KarnatakaCategory.CAT_2A,
+    KarnatakaCategory.CAT_2B,
+    KarnatakaCategory.CAT_3A,
+    KarnatakaCategory.CAT_3B,
+]
+
+_CENTRAL_FROM_KARNATAKA = {
+    KarnatakaCategory.GENERAL: SocialCategory.GENERAL,
+    KarnatakaCategory.SC: SocialCategory.SC,
+    KarnatakaCategory.ST: SocialCategory.ST,
+    **{c: SocialCategory.OBC for c in OBC_CATEGORIES},
+}
+
+
 class Religion(str, Enum):
     HINDU = "hindu"
     MUSLIM = "muslim"
@@ -78,6 +97,24 @@ class Religion(str, Enum):
     BUDDHIST = "buddhist"
     JAIN = "jain"
     PARSI = "parsi"
+    OTHER = "other"
+
+
+MINORITY_RELIGIONS = [
+    Religion.MUSLIM,
+    Religion.CHRISTIAN,
+    Religion.SIKH,
+    Religion.BUDDHIST,
+    Religion.JAIN,
+    Religion.PARSI,
+]
+
+
+class Community(str, Enum):
+    """Specific communities that have their own development-board schemes."""
+
+    ARYA_VYSYA = "arya_vysya"
+    BRAHMIN = "brahmin"
     OTHER = "other"
 
 
@@ -116,13 +153,25 @@ POST_MATRIC_LEVELS = [
 
 
 class CourseStream(str, Enum):
-    ARTS = "arts"
-    SCIENCE = "science"
-    COMMERCE = "commerce"
+    GENERAL = "general"  # arts, science, commerce, school education
     ENGINEERING = "engineering"
-    MEDICAL = "medical"
+    MEDICAL = "medical"  # MBBS, BDS, nursing, paramedical
+    AYUSH = "ayush"
+    AGRICULTURE = "agriculture"
     LAW = "law"
-    OTHER = "other"
+    MBA_MCA = "mba_mca"
+    OTHER_PROFESSIONAL = "other_professional"
+
+
+PROFESSIONAL_STREAMS = [
+    CourseStream.ENGINEERING,
+    CourseStream.MEDICAL,
+    CourseStream.AYUSH,
+    CourseStream.AGRICULTURE,
+    CourseStream.LAW,
+    CourseStream.MBA_MCA,
+    CourseStream.OTHER_PROFESSIONAL,
+]
 
 
 class InstitutionType(str, Enum):
@@ -131,9 +180,35 @@ class InstitutionType(str, Enum):
     PRIVATE_UNAIDED = "private_unaided"
 
 
+class AdmissionQuota(str, Enum):
+    """How the student got their seat (post-matric)."""
+
+    GOVERNMENT = "government"  # merit / CET / KEA government seat
+    MANAGEMENT = "management"
+    COMEDK = "comedk"
+    NRI = "nri"
+
+
 class Residence(str, Enum):
     HOSTELLER = "hosteller"
     DAY_SCHOLAR = "day_scholar"
+
+
+class ApplicationType(str, Enum):
+    FRESH = "fresh"
+    RENEWAL = "renewal"
+
+
+class ParentOccupation(str, Enum):
+    FARMER = "farmer"
+    AGRICULTURAL_LABOURER = "agricultural_labourer"
+    REGISTERED_CONSTRUCTION_WORKER = "registered_construction_worker"
+    WEAVER = "weaver"
+    FISHERMAN = "fisherman"
+    TAXI_DRIVER = "taxi_driver"
+    UNCLEAN_OCCUPATION = "unclean_occupation"  # manual scavenging, waste collection, tanning, flaying
+    DEFENCE = "defence"  # serving or ex-servicemen
+    OTHER = "other"
 
 
 class IncomeRange(BaseModel):
@@ -167,25 +242,39 @@ class Profile(BaseModel):
 
     for_whom: str | None = Field(default=None, description='"self" or "other" (a helper typing for someone)')
 
-    state_of_domicile: str | None = None
+    # who
+    state_of_domicile: str | None = Field(default=None, description="State of permanent residence")
     district: str | None = None
     age: int | None = Field(default=None, ge=0, le=120)
     gender: Gender | None = None
-    social_category: SocialCategory | None = None
-    karnataka_category: KarnatakaCategory | None = None
+    karnataka_category: KarnatakaCategory | None = Field(default=None, description="Karnataka caste category")
+    social_category: SocialCategory | None = Field(default=None, description="Central category; derived if not given")
+    is_nt_snt: bool | None = Field(default=None, description="Belongs to a nomadic / semi-nomadic tribe")
     religion: Religion | None = None
+    community: Community | None = None
     annual_family_income: IncomeRange | None = None
+    parent_occupation: ParentOccupation | None = None
 
+    # studies
     education_level: EducationLevel | None = None
     course_stream: CourseStream | None = None
     institution_type: InstitutionType | None = None
+    admission_quota: AdmissionQuota | None = None
+    is_evening_or_distance_course: bool | None = Field(default=None, description="Evening college or KSOU/distance")
     residence: Residence | None = None
-    marks_percentage: float | None = Field(default=None, ge=0, le=100, description="Marks in the last qualifying exam")
+    in_government_hostel: bool | None = Field(
+        default=None, description="Has a seat in a government SC/ST/OBC/Minority welfare hostel"
+    )
+    application_type: ApplicationType | None = None
+    marks_percentage: float | None = Field(default=None, ge=0, le=100, description="Marks in the last exam")
+    passed_previous_year: bool | None = Field(
+        default=None, description="Passed all subjects last year and promoted to the present year"
+    )
+    is_year_repeater: bool | None = Field(default=None, description="Detained, discontinued or repeating a year")
 
+    # other
     has_disability: bool | None = None
     disability_percentage: int | None = Field(default=None, ge=0, le=100)
-    parent_is_farmer: bool | None = None
-    parent_is_registered_construction_worker: bool | None = None
     receives_other_scholarship: bool | None = None
 
     @field_validator("for_whom")
@@ -195,16 +284,32 @@ class Profile(BaseModel):
             raise ValueError('for_whom must be "self" or "other"')
         return v
 
-    @field_validator("state_of_domicile")
+    @field_validator("state_of_domicile", "district")
     @classmethod
-    def _normalize_state(cls, v: str | None) -> str | None:
+    def _normalize_place(cls, v: str | None) -> str | None:
         return v.strip().lower() if v else v
+
+    @model_validator(mode="after")
+    def _derive(self) -> Profile:
+        if self.social_category is None and self.karnataka_category is not None:
+            self.social_category = _CENTRAL_FROM_KARNATAKA[self.karnataka_category]
+        if self.has_disability is None and self.disability_percentage is not None:
+            self.has_disability = self.disability_percentage > 0
+        return self
 
     def known_fields(self) -> set[str]:
         return {name for name, value in self if value is not None}
 
     def missing(self, fields: set[str]) -> set[str]:
         return {f for f in fields if getattr(self, f) is None}
+
+    def merged(self, update: Profile) -> Profile:
+        """New profile with every known field of `update` applied on top."""
+        data = self.model_dump(exclude_none=True)
+        data.update(update.model_dump(exclude_none=True))
+        if update.karnataka_category is not None and update.social_category is None:
+            data.pop("social_category", None)  # re-derive from the new category
+        return Profile.model_validate(data)
 
 
 PROFILE_FIELDS: frozenset[str] = frozenset(Profile.model_fields)
@@ -273,7 +378,20 @@ class Criterion(BaseModel):
             raise ValueError(f"{op.value} needs a value")
         if self.field in RANGE_FIELDS and op not in NUMERIC_OPS | {Op.BETWEEN}:
             raise ValueError(f"{self.field} only supports numeric comparisons")
+        self._check_enum_values()
         return self
+
+    def _check_enum_values(self) -> None:
+        """Reject values an enum field can never take (catches extraction typos)."""
+        annotation = Profile.model_fields[self.field].annotation
+        enum_cls = next((a for a in getattr(annotation, "__args__", ()) if isinstance(a, type) and issubclass(a, Enum)), None)
+        if enum_cls is None or self.op in (Op.IS_TRUE, Op.IS_FALSE):
+            return
+        allowed = {m.value for m in enum_cls}
+        values = self.value if isinstance(self.value, list) else [self.value]
+        bad = [v for v in values if (v.value if isinstance(v, Enum) else v) not in allowed]
+        if bad:
+            raise ValueError(f"{self.field} cannot be {bad}; allowed: {sorted(allowed)}")
 
 
 def _is_number(x: Any) -> bool:
@@ -281,12 +399,23 @@ def _is_number(x: Any) -> bool:
 
 
 class FuzzyCriterion(BaseModel):
-    """A rule that can't be reduced to a field check; an LLM judges it."""
+    """A rule that can't be reduced to a field check. Shown to the user as a
+    condition to confirm; an LLM marks it failed only on clear evidence."""
 
     model_config = ConfigDict(extra="forbid")
 
     description: str = Field(min_length=1)
+    description_kn: str | None = None
     source_text: str = Field(min_length=1)
+
+
+class SourceRow(BaseModel):
+    """One row of the official eligibility table, in both languages."""
+
+    name_en: str
+    description_en: str
+    name_kn: str | None = None
+    description_kn: str | None = None
 
 
 class SchemeLevel(str, Enum):
@@ -298,28 +427,43 @@ class SchemeCategory(str, Enum):
     SCHOLARSHIP = "scholarship"
 
 
+class StudyLevel(str, Enum):
+    PRE_MATRIC = "pre_matric"
+    POST_MATRIC = "post_matric"
+
+
 class Scheme(BaseModel):
-    """One scheme, extracted from official pages and checked by a human."""
+    """One scheme, extracted from official pages."""
 
     model_config = ConfigDict(extra="forbid")
 
     id: str = Field(pattern=r"^[a-z0-9]+(-[a-z0-9]+)*$")
     name: str = Field(min_length=1)
     name_kn: str | None = Field(default=None, description="Name in Kannada")
+    description_kn: str | None = None
     level: SchemeLevel
-    administering_body: str = Field(min_length=1)
+    study_level: StudyLevel | None = None
+    department: str = Field(min_length=1)
+    department_kn: str | None = None
     states: list[str] = Field(min_length=1, description='"all" for central schemes')
     category: SchemeCategory = SchemeCategory.SCHOLARSHIP
     summary: str = Field(min_length=1)
+    summary_kn: str | None = None
     benefit: str = Field(min_length=1)
+    benefit_kn: str | None = None
     benefit_amount_max_inr: int | None = Field(default=None, ge=0)
 
     criteria: list[Criterion] = Field(default_factory=list)
+    alternatives: list[list[Criterion]] = Field(
+        default_factory=list, description="At least one group must pass entirely (empty = no alternatives)"
+    )
     fuzzy_criteria: list[FuzzyCriterion] = Field(default_factory=list)
-    documents: list[str] = Field(default_factory=list)
+    documents: list[str] = Field(default_factory=list, description="Document codes, see core/documents.py")
+    source_rows: list[SourceRow] = Field(default_factory=list)
 
     apply_url: str
     source_urls: list[str] = Field(min_length=1)
+    ssp_scheme_id: str | None = None
     academic_year: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}$")
     deadline: date | None = None
     last_verified: date
@@ -345,8 +489,18 @@ class Scheme(BaseModel):
             raise ValueError(f"source URLs must be official government URLs: {bad}")
         return v
 
+    @field_validator("alternatives")
+    @classmethod
+    def _no_empty_groups(cls, v: list[list[Criterion]]) -> list[list[Criterion]]:
+        if any(not group for group in v):
+            raise ValueError("alternative groups must not be empty")
+        return v
+
+    def all_criteria(self) -> list[Criterion]:
+        return [*self.criteria, *(c for group in self.alternatives for c in group)]
+
     def fields_used(self) -> set[str]:
-        return {c.field for c in self.criteria}
+        return {c.field for c in self.all_criteria()}
 
 
 # --------------------------------------------------------------------------
@@ -379,15 +533,36 @@ class EligibilityStatus(str, Enum):
     NEEDS_INFO = "needs_info"
 
 
+def _group_status(results: list[CriterionResult]) -> CriterionStatus:
+    statuses = {r.status for r in results}
+    if CriterionStatus.FAIL in statuses:
+        return CriterionStatus.FAIL
+    if CriterionStatus.UNKNOWN in statuses:
+        return CriterionStatus.UNKNOWN
+    return CriterionStatus.PASS
+
+
 class SchemeVerdict(BaseModel):
     scheme_id: str
     status: EligibilityStatus
     results: list[CriterionResult] = Field(default_factory=list)
+    alternative_results: list[list[CriterionResult]] = Field(default_factory=list)
     fuzzy_results: list[FuzzyResult] = Field(default_factory=list)
 
     @property
     def missing_fields(self) -> set[str]:
-        return {r.criterion.field for r in self.results if r.status == CriterionStatus.UNKNOWN}
+        """Fields that, if answered, could change the verdict."""
+        if self.status == EligibilityStatus.NOT_ELIGIBLE:
+            return set()
+        missing = {r.criterion.field for r in self.results if r.status == CriterionStatus.UNKNOWN}
+        for group in self.alternative_results:
+            if _group_status(group) == CriterionStatus.UNKNOWN:
+                missing |= {r.criterion.field for r in group if r.status == CriterionStatus.UNKNOWN}
+        return missing
+
+    @property
+    def conditions_to_confirm(self) -> list[FuzzyCriterion]:
+        return [r.criterion for r in self.fuzzy_results if r.status != CriterionStatus.FAIL]
 
     @classmethod
     def from_results(
@@ -395,15 +570,41 @@ class SchemeVerdict(BaseModel):
         scheme_id: str,
         results: list[CriterionResult],
         fuzzy_results: list[FuzzyResult] | None = None,
+        alternative_results: list[list[CriterionResult]] | None = None,
     ) -> SchemeVerdict:
-        """Any failed rule means not eligible; otherwise any unknown means we
-        need more info; only all-pass is eligible. We never guess "eligible"."""
+        """Combine rule results into one verdict. We never guess "eligible":
+
+        - any failed required rule, or every alternative group failed,
+          or a fuzzy rule clearly failed      -> not_eligible
+        - otherwise anything unknown          -> needs_info
+        - otherwise                           -> eligible (fuzzy rules not
+          clearly failed are listed as conditions to confirm)
+        """
         fuzzy_results = fuzzy_results or []
-        statuses = [r.status for r in results] + [r.status for r in fuzzy_results]
-        if CriterionStatus.FAIL in statuses:
+        alternative_results = alternative_results or []
+
+        parts = [_group_status(results)]
+        if alternative_results:
+            alt = {_group_status(g) for g in alternative_results}
+            if CriterionStatus.PASS in alt:
+                parts.append(CriterionStatus.PASS)
+            elif CriterionStatus.UNKNOWN in alt:
+                parts.append(CriterionStatus.UNKNOWN)
+            else:
+                parts.append(CriterionStatus.FAIL)
+        if any(r.status == CriterionStatus.FAIL for r in fuzzy_results):
+            parts.append(CriterionStatus.FAIL)
+
+        if CriterionStatus.FAIL in parts:
             status = EligibilityStatus.NOT_ELIGIBLE
-        elif CriterionStatus.UNKNOWN in statuses:
+        elif CriterionStatus.UNKNOWN in parts:
             status = EligibilityStatus.NEEDS_INFO
         else:
             status = EligibilityStatus.ELIGIBLE
-        return cls(scheme_id=scheme_id, status=status, results=results, fuzzy_results=fuzzy_results)
+        return cls(
+            scheme_id=scheme_id,
+            status=status,
+            results=results,
+            alternative_results=alternative_results,
+            fuzzy_results=fuzzy_results,
+        )

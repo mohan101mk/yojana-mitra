@@ -1,0 +1,380 @@
+[
+  {
+    "scheme_id": "354",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "SC Post Matric Scholarship(GoI)",
+    "department": "Social Welfare Department"
+  },
+  {
+    "scheme_id": "355",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Management & NRI Tuition Fee Reimbursement",
+    "department": "Social Welfare Department"
+  },
+  {
+    "scheme_id": "356",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Hosteller Maintenance Scheme",
+    "department": "Social Welfare Department"
+  },
+  {
+    "scheme_id": "357",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Ph.D Stipend Scheme",
+    "department": "Social Welfare Department"
+  },
+  {
+    "scheme_id": "358",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Fee Reimbursement Scheme (Income >2.5 Lakhs to <10 Lakhs)",
+    "department": "Social Welfare Department"
+  },
+  {
+    "scheme_id": "36",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Postmatric Scholarship for ST Students",
+    "department": "Tribal Welfare Department"
+  },
+  {
+    "scheme_id": "37",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Management & NRI Tuition Fee Reimbursement",
+    "department": "Tribal Welfare Department"
+  },
+  {
+    "scheme_id": "38",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Hosteller Maintenance Scheme",
+    "department": "Tribal Welfare Department"
+  },
+  {
+    "scheme_id": "29",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Vidyasiri Food and Accommodation Scheme",
+    "department": "Backward Classes Welfare Department"
+  },
+  {
+    "scheme_id": "30",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "PostMatric for OBC Students Central/PM Yasasvi",
+    "department": "Backward Classes Welfare Department"
+  },
+  {
+    "scheme_id": "32",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "POST MATRIC SCHOLARSHIP FOR NTSNT STUDENTS",
+    "department": "Backward Classes Welfare Department"
+  },
+  {
+    "scheme_id": "131",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "BCWD Fee Reimbursement",
+    "department": "Backward Classes Welfare Department"
+  },
+  {
+    "scheme_id": "287",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Vidyasiri scheme for minorities",
+    "department": "Department of Minority welfare"
+  },
+  {
+    "scheme_id": "411",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Fee Reimbursement scheme for Minorities",
+    "department": "Department of Minority welfare"
+  },
+  {
+    "scheme_id": "34",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Postmatric scholarship for SCST Students DTE",
+    "department": "Department of Technical Education"
+  },
+  {
+    "scheme_id": "35",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Postmatric scholarships for Defense students",
+    "department": "Department of Technical Education"
+  },
+  {
+    "scheme_id": "101",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "PrathibhaPuraskara (Free Fee) Scheme",
+    "department": "Department of Technical Education"
+  },
+  {
+    "scheme_id": "104",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Sch for Special Category students",
+    "department": "Department of Technical Education"
+  },
+  {
+    "scheme_id": "43",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Postmatric Scholarhsip for SCST Students DME",
+    "department": "Department of Medical Education"
+  },
+  {
+    "scheme_id": "353",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Scholarship and incentives Medical",
+    "department": "Department of Medical Education"
+  },
+  {
+    "scheme_id": "108",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "AYUSH SC ST Postmatric Scholarship",
+    "department": "AYUSH"
+  },
+  {
+    "scheme_id": "586",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "AYUSH Stipend-Incentive",
+    "department": "AYUSH"
+  },
+  {
+    "scheme_id": "98",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Sandeepani Shishya Vetana",
+    "department": "Karnataka State Brahmin Development Board"
+  },
+  {
+    "scheme_id": "135",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Scholarship for Disable students",
+    "department": "Department of Disability Welfare"
+  },
+  {
+    "scheme_id": "136",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Reimbursement for Disable students for Higher and Technical Education",
+    "department": "Department of Disability Welfare"
+  },
+  {
+    "scheme_id": "210",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "MBA MCA Fee Reiumbursment for SCST Students",
+    "department": "Department of Collegiate Education"
+  },
+  {
+    "scheme_id": "332",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Sanchi Honnamma Scholarship",
+    "department": "Department of Collegiate Education"
+  },
+  {
+    "scheme_id": "333",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "C V Raman Scholarship",
+    "department": "Department of Collegiate Education"
+  },
+  {
+    "scheme_id": "334",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Kittur Rani Chennamma Puraskara",
+    "department": "Department of Collegiate Education"
+  },
+  {
+    "scheme_id": "335",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "HIV/Leprasy Scholarship",
+    "department": "Department of Collegiate Education"
+  },
+  {
+    "scheme_id": "339",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Girls Fee Reimbursment",
+    "department": "Department of Collegiate Education"
+  },
+  {
+    "scheme_id": "187",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Education Assistance for registered construction workers children",
+    "department": "Karnataka building and other constructions workers"
+  },
+  {
+    "scheme_id": "168",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Mukhya Mantri Raitha Vidhya Nidhi",
+    "department": "Department of Agriculture(KSDA)"
+  },
+  {
+    "scheme_id": "309",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "MMRVN for Agri Labour children",
+    "department": "Department of Agriculture(KSDA)"
+  },
+  {
+    "scheme_id": "320",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Fee Reimbursement for Arya Vysya Community",
+    "department": "Karnataka Arya Vysya Community Development Corporation"
+  },
+  {
+    "scheme_id": "272",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Scholarship to weavers children",
+    "department": "Department of Handlooms and Textiles"
+  },
+  {
+    "scheme_id": "286",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Scholarship for Children of Taxi Drivers",
+    "department": "Transport Department"
+  },
+  {
+    "scheme_id": "319",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Chief Minister Meenugarara Vidhyanidhi",
+    "department": "Department of Fisheries"
+  },
+  {
+    "scheme_id": "352",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Scholarship for students of Sainik schools",
+    "department": "Sainik School"
+  },
+  {
+    "scheme_id": "564",
+    "metric_type": "2",
+    "level": "post_matric",
+    "name": "Cash Award to Students",
+    "department": "Department of School Education and Literacy"
+  },
+  {
+    "scheme_id": "10",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-Matric Scholarship for children studying in classes 1 to 10 whose parent/s is/are engaged in unclean occupation",
+    "department": "Social Welfare Department"
+  },
+  {
+    "scheme_id": "315",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-Matric Scholarship for Scheduled Caste students studying in classes 1 to 8 & whose family income is less than 6 lakhs",
+    "department": "Social Welfare Department"
+  },
+  {
+    "scheme_id": "317",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-Matric Scholarship for Scheduled Caste students studying in classes 9 & 10 & whose family income is below 2.5 lakhs",
+    "department": "Social Welfare Department"
+  },
+  {
+    "scheme_id": "6",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-Matric Scholarship for Scheduled Tribe students studying in classes 1 to 8 & whose family income is less than 6 lakhs",
+    "department": "Tribal Welfare Department"
+  },
+  {
+    "scheme_id": "7",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-Matric Scholarship for Scheduled Tribe students studying in classes 9 & 10 & whose family income is below 2.5 lakhs",
+    "department": "Tribal Welfare Department"
+  },
+  {
+    "scheme_id": "5",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-Matric Scholarship under the ''Pradhan Mantri Yashasvi scheme, merit students belonging to OBC (excluding Category-1) studying in Government Schools in Classes 9 and 10, with a family income less than ?2.5 lakhs.",
+    "department": "Backward Classes Welfare Department"
+  },
+  {
+    "scheme_id": "12",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-Matric Scholarship for NT/SNT students studying in classes 1 to 10 with family income below 2.5 lakhs",
+    "department": "Backward Classes Welfare Department"
+  },
+  {
+    "scheme_id": "402",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-matric scholarship for minority students studying in classes 1 to 8 with family income less than one lakh",
+    "department": "Department of Minority welfare"
+  },
+  {
+    "scheme_id": "102",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Fee reimbursement to students studying in Junior Technical Schools",
+    "department": "Department of Technical Education"
+  },
+  {
+    "scheme_id": "135",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Pre-Matric Scholarship for differently-abled students studying in classes 1 to 10 (without any caste & income limit)",
+    "department": "Department of Disability Welfare"
+  },
+  {
+    "scheme_id": "187",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Educational assistance for children of registered construction workers pursuing pre-matric courses, without any caste or income limit - payment will be made to the parent’s Aadhaar-linked account.",
+    "department": "Karnataka building and other constructions workers"
+  },
+  {
+    "scheme_id": "352",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Maintenance allowance for students studying in Classes 6 to 10 in Sainik Schools.",
+    "department": "Sainik School"
+  },
+  {
+    "scheme_id": "555",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Incentive allowance for girl students under Inclusive Education / Escort allowance under Inclusive Education / Transport allowance under Inclusive Education / Home-based education allowance under Inclusive Education / Reader allowance under Inclusive Education / Transport/Escort arrangements for students residing in remote areas /Incentive allowance for girl students in Kasturba Gandhi Balika Vidyalayas /Quiz competition under the National Innovation Campaign / Art Festival",
+    "department": "Samagra Shikhana Karnataka"
+  },
+  {
+    "scheme_id": "571",
+    "metric_type": "1",
+    "level": "pre_matric",
+    "name": "Scholarship for students of Class 9 & 10 studying in Government and Aided Schools pursuing Sankrit Studies under the Quality Assurance and Student Motivation Initiative",
+    "department": "Department of School Education and Literacy"
+  }
+]

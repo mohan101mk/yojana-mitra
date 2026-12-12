@@ -66,7 +66,7 @@ def test_source_registry_is_official():
 def test_fixture_scheme_loads():
     scheme = Scheme.model_validate(load_fixture())
     assert scheme.states == ["karnataka"]
-    assert scheme.fields_used() == {"state_of_domicile", "education_level", "annual_family_income"}
+    assert scheme.fields_used() == {"state_of_domicile", "education_level", "annual_family_income", "karnataka_category"}
     assert scheme.verified_by_human is False
 
 
