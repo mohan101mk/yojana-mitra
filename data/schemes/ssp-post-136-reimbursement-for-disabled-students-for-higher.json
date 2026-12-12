@@ -1,0 +1,145 @@
+{
+  "id": "ssp-post-136-reimbursement-for-disabled-students-for-higher",
+  "name": "Reimbursement for Disabled Students for Higher and Technical Education",
+  "name_kn": "ತಾಂತ್ರಿಕ ಮತ್ತು ಉನ್ನತ ಶಿಕ್ಷಣ ಪಡೆಯುತ್ತಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "description_kn": "ತಾಂತ್ರಿಕ ಮತ್ತು ಉನ್ನತ ಶಿಕ್ಷಣ ಪಡೆಯುತ್ತಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Disability Welfare",
+  "department_kn": "ವಿಕಲಚೇತನರ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Provides fee reimbursement for disabled students pursuing higher and technical education.",
+  "summary_kn": "ಉನ್ನತ ಮತ್ತು ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ಪಡೆಯುತ್ತಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿಯನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Listed on SSP under Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "has_disability",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Disable students"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "udid"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Pass in All Subjects in previous year",
+      "description_en": "",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಎಲ್ಲಾ ವಿಷಯಗಳಲ್ಲಿ ತೇರ್ಗಡೆ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Year repeater (Detained/Discontinued)",
+      "description_en": "",
+      "name_kn": "ವರ್ಷದಲ್ಲಿ ಪುನರಾವರ್ತನೆ/ ವ್ಯಾಸಂಗದಲ್ಲಿ ತಡಕು",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Fresh/ Renewal",
+      "description_en": "",
+      "name_kn": "ಹೊಸ/ ನವೀಕರಣ ಅರ್ಜಿ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Sibling criteria",
+      "description_en": "",
+      "name_kn": "ಒಡಹುಟ್ಟಿದವರ ಮಾನದಂಡ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Previous year percentage",
+      "description_en": "",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶೇಕಡ ಅಂಕ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Parent's occupation",
+      "description_en": "",
+      "name_kn": "ಪೋಷಕರ ಉದ್ಯೋಗ",
+      "description_kn": ""
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": ""
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=136&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-136",
+  "academic_year": "2026-27",
+  "deadline": "2026-11-30",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

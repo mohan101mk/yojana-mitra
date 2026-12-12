@@ -1,0 +1,116 @@
+{
+  "id": "ssp-post-135-scholarship-for-disable-students",
+  "name": "Scholarship for Disable students",
+  "name_kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್ ಗಳನ್ನು ಓದುತ್ತಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "description_kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್ ಗಳನ್ನು ಓದುತ್ತಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Disability Welfare",
+  "department_kn": "ವಿಕಲಚೇತನರ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Provides fee reimbursement for post-matric students with disabilities who have been promoted to the present year and possess a valid UDID number.",
+  "summary_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ಮತ್ತು ಮಾನ್ಯವಾದ UDID ಸಂಖ್ಯೆಯನ್ನು ಹೊಂದಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ ನೀಡಲಾಗುತ್ತದೆ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Listed on SSP under Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "has_disability",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Scholarship for Disable students"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must have a valid UDID number.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಮಾನ್ಯವಾದ UDID ಸಂಖ್ಯೆಯನ್ನು ಹೊಂದಿರಬೇಕು",
+      "source_text": "Student must have valid UDID number",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "udid"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "All",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "All",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "All",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Student must have valid UDID number",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಮಾನ್ಯವಾದ UDID ಸಂಖ್ಯೆಯನ್ನು ಹೊಂದಿರಬೇಕು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=135&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-135",
+  "academic_year": "2026-27",
+  "deadline": "2026-11-30",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

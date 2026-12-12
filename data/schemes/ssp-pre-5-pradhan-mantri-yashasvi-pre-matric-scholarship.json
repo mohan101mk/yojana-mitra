@@ -1,0 +1,159 @@
+{
+  "id": "ssp-pre-5-pradhan-mantri-yashasvi-pre-matric-scholarship",
+  "name": "Pradhan Mantri Yashasvi Pre-Matric Scholarship for OBC Students",
+  "name_kn": "2.5 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ, ಇತರೆ ಹಿಂದುಳಿದ ವರ್ಗಗಳಿಗೆ ಸೇರಿದ (ಪ್ರವರ್ಗ -1 ಹೊರತುಪಡಿಸಿ ) 9 & 10 ನೇ ತರಗತಿ ಓದುತ್ತಿರುವ ಸರ್ಕಾರಿ ಶಾಲೆಯ ಮೆರಿಟ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ “ಪ್ರಧಾನ ಮಂತ್ರಿ ಯಶಸ್ವಿ” ಯೋಜನೆಯಡಿ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "description_kn": "2.5 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ, ಇತರೆ ಹಿಂದುಳಿದ ವರ್ಗಗಳಿಗೆ ಸೇರಿದ (ಪ್ರವರ್ಗ -1 ಹೊರತುಪಡಿಸಿ ) 9 & 10 ನೇ ತರಗತಿ ಓದುತ್ತಿರುವ ಸರ್ಕಾರಿ ಶಾಲೆಯ ಮೆರಿಟ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ “ಪ್ರಧಾನ ಮಂತ್ರಿ ಯಶಸ್ವಿ” ಯೋಜನೆಯಡಿ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "level": "central",
+  "study_level": "pre_matric",
+  "department": "Backward Classes Welfare Department",
+  "department_kn": "ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Scholarship for merit students from OBC categories (2A, 3A, 3B, and Cat-1 excluding NTSNT) studying in classes 9 and 10 in government schools with a family income up to ₹2.5 lakhs.",
+  "summary_kn": "2.5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ಆದಾಯವಿರುವ, ಸರ್ಕಾರಿ ಶಾಲೆಗಳಲ್ಲಿ 9 ಮತ್ತು 10ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ಹಿಂದುಳಿದ ವರ್ಗಗಳ (2A, 3A, 3B ಮತ್ತು ಪ್ರವರ್ಗ-1) ಮೆರಿಟ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೀಡಲಾಗುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "in",
+      "value": [
+        "cat_1",
+        "cat_2a",
+        "cat_3a",
+        "cat_3b"
+      ],
+      "source_text": "2A, 3A, 3B & CAT-1"
+    },
+    {
+      "field": "is_nt_snt",
+      "op": "is_false",
+      "value": null,
+      "source_text": "excluding NTSNT"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "<=2.5 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_9",
+        "class_10"
+      ],
+      "source_text": "Class 9 & 10"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Students studying in Government Schools"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    },
+    {
+      "field": "residence",
+      "op": "eq",
+      "value": "day_scholar",
+      "source_text": "Dayscholar"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have obtained A+, A, B+, B, C+, or C grade in the previous year.",
+      "description_kn": "ಹಿಂದಿನ ವರ್ಷದಲ್ಲಿ A+, A, B+, B, C+ ಅಥವಾ C ಶ್ರೇಣಿಯನ್ನು ಪಡೆದಿರಬೇಕು.",
+      "source_text": "Students who obtained A+, A, B+, B, C+ & C grades",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste/Category",
+      "description_en": "2A, 3A, 3B & CAT-1 (excluding NTSNT)",
+      "name_kn": "ಜಾತಿ/ವರ್ಗ",
+      "description_kn": "2A, 3A, 3B ಮತ್ತು ಪ್ರವರ್ಗ-1 (NTSNT ಹೊರತುಪಡಿಸಿ)"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<=2.5 lakhs",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<=2.5 ಲಕ್ಷಗಳು "
+    },
+    {
+      "name_en": "Class",
+      "description_en": "Class 9 & 10",
+      "name_kn": "ತರಗತಿ",
+      "description_kn": " 9 ಮತ್ತು 10ನೇ ತರಗತಿ"
+    },
+    {
+      "name_en": "Grade of previous year",
+      "description_en": "Students who obtained A+, A, B+, B, C+ & C grades",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶ್ರೇಣಿ",
+      "description_kn": "A+, A, B+, B, C+ & C ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "School Type",
+      "description_en": "Students studying in Government Schools",
+      "name_kn": "ಶಾಲೆಯ ಪ್ರಕಾರ",
+      "description_kn": "ಸರ್ಕಾರಿ ಶಾಲೆಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಮಾತ್ರ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Yes",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಹೌದು"
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "Dayscholar ",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": "ಡೇಸ್ಕಾಲರ್"
+    },
+    {
+      "name_en": "Fresher/ Renewal",
+      "description_en": "All",
+      "name_kn": "ಹೊಸ/ ನವೀಕರಣ ಅರ್ಜಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "NA",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ"
+    },
+    {
+      "name_en": "Entry of OTR Number",
+      "description_en": "Yes",
+      "name_kn": "OTR ಸಂಖ್ಯೆಯ ನಮೂದನೆ",
+      "description_kn": "ಹೌದು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=5&lang=en-US&MetricType=1",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "1-5",
+  "academic_year": "2026-27",
+  "deadline": "2026-09-30",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

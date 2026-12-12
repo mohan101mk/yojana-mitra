@@ -1,0 +1,49 @@
+{
+  "name": "AYUSH Stipend-Incentive",
+  "summary": "Provides stipend to students pursuing 5th year UG or PG AYUSH courses in government colleges under government seats.",
+  "summary_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಸರ್ಕಾರಿ ಕೋಟಾ ಸೀಟುಗಳ ಅಡಿಯಲ್ಲಿ 5 ನೇ ವರ್ಷದ ಯುಜಿ ಅಥವಾ ಯಾವುದೇ ವರ್ಷದ ಪಿಜಿ ಆಯುಷ್ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಟೈಪೆಂಡ್ ಒದಗಿಸಲಾಗುತ್ತದೆ.",
+  "benefit": "Stipend paid for 365 days per course year",
+  "benefit_kn": "ಕೋರ್ಸ್ ವರ್ಷಕ್ಕೆ 365 ದಿನಗಳಿಗೆ ಸ್ಟೇಫಂಡ್ ನೀಡಲಾಗುವುದು",
+  "criteria": [
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "ayush",
+      "source_text": "Students studying UG courses 5th year or any year of PG Ayush courses (including UNANI, Homeopathy)"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "ug",
+        "pg"
+      ],
+      "source_text": "Students studying UG courses 5th year or any year of PG Ayush courses (including UNANI, Homeopathy)"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government Colleges only"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government seats only"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be studying in the 5th year of UG AYUSH course or any year of PG AYUSH course.",
+      "description_kn": "ಯುಜಿ 5 ನೇ ವರ್ಷ ಅಥವಾ ಪಿಜಿ ಆಯುಷ್ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಮಾತ್ರ ಅರ್ಹರು.",
+      "source_text": "Students studying UG courses 5th year or any year of PG Ayush courses (including UNANI, Homeopathy)"
+    },
+    {
+      "description": "Stipend is paid only for a maximum of 365 days per course year.",
+      "description_kn": "ಕೋರ್ಸ್ ವರ್ಷಕ್ಕೆ 365 ದಿನಗಳಿಗೆ ಮಾತ್ರ ಸ್ಟೇಫಂಡ್ ನೀಡಲಾಗುವುದು",
+      "source_text": "Stipend paid only for 365 days per course year"
+    }
+  ]
+}

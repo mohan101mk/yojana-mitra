@@ -1,0 +1,204 @@
+{
+  "id": "ssp-post-32-post-matric-scholarship-for-nt-snt",
+  "name": "Post Matric Scholarship for NT-SNT Students",
+  "name_kn": "ಅಲೆಮಾರಿ-ಅರೆ ಅಲೆಮಾರಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "description_kn": "ಅಲೆಮಾರಿ-ಅರೆ ಅಲೆಮಾರಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Backward Classes Welfare Department",
+  "department_kn": "ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Post-matric scholarship provided by the Backward Classes Welfare Department for NT-SNT category students in Karnataka.",
+  "summary_kn": "ಕರ್ನಾಟಕದ ಅಲೆಮಾರಿ ಮತ್ತು ಅರೆ-ಅಲೆಮಾರಿ (NT-SNT) ವರ್ಗದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆಯಿಂದ ನೀಡಲಾಗುವ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Post-matric scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Listed on SSP under Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "is_nt_snt",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Students belonging to NT-SNT category only"
+    },
+    {
+      "field": "is_evening_or_distance_course",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Except KSOU and Evening colleges"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "Excluding students admitted through Management, ComedK, Pvt seat in Pvt college, Students in KSOU and Evening colleges"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Must be passed in all subjects of previous year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Year repeater (Detained/Discontinued): Not eligible"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "karnataka_category",
+        "op": "eq",
+        "value": "cat_1",
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories"
+      },
+      {
+        "field": "annual_family_income",
+        "op": "lte",
+        "value": 250000,
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories"
+      }
+    ],
+    [
+      {
+        "field": "karnataka_category",
+        "op": "ne",
+        "value": "cat_1",
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories"
+      },
+      {
+        "field": "annual_family_income",
+        "op": "lte",
+        "value": 100000,
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories"
+      }
+    ]
+  ],
+  "fuzzy_criteria": [
+    {
+      "description": "Only up to 2 male children per family are eligible (no limit on female children).",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಗರಿಷ್ಠ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳಿಗೆ ಮಾತ್ರ ಅರ್ಹತೆ ಇರುತ್ತದೆ (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಮಿತಿಯಿಲ್ಲ).",
+      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "nsp_otr",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Students belonging to NT-SNT category only",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಅಲೆಮಾರಿ - ಅರೆ ಅಲೆಮಾರಿ ವರ್ಗದ ವಿದ್ಯಾರ್ಥಿಗಳು ಮಾತ್ರ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<= Rs. 2.5 lakhs"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "All",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Except KSOU and Evening colleges",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "KSOU ಮತ್ತು ಸಂಜೆ ಕಾಲೇಜುಗಳನ್ನು ಹೊರತುಪಡಿಸಿ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "Excluding students admitted through Management, ComedK, Pvt seat in Pvt college, Students in KSOU and Evening colleges",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಮೇನೇಜ್ಮೆಂಟ್, ComedK, ಪ್ರೈವೇಟ್ ಕಾಲೇಜಿನಲ್ಲಿ ಪ್ರೈವೇಟ್ ಸೀಟ್ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು, KSOU ಮತ್ತು ಸಂಜೆ ಕಾಲೇಜಿನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to current year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Pass in All Subjects in previous year",
+      "description_en": "Must be passed in all subjects of previous year",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಎಲ್ಲಾ ವಿಷಯಗಳಲ್ಲಿ ತೇರ್ಗಡೆ",
+      "description_kn": "ಹಿಂದಿನ ವರ್ಷದ ಎಲ್ಲಾ ವಿಷಯಗಳಲ್ಲಿ ಪಾಸ್ ಆಗಿರಬೇಕು"
+    },
+    {
+      "name_en": "Year repeater (Detained/Discontinued)",
+      "description_en": "Not eligible",
+      "name_kn": "ವರ್ಷದಲ್ಲಿ ಪುನರಾವರ್ತನೆ/ ವ್ಯಾಸಂಗದಲ್ಲಿ ತಡಕು",
+      "description_kn": "ಅರ್ಹತೆ ಇಲ್ಲ"
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "All",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Fresh/ Renewal",
+      "description_en": "All",
+      "name_kn": "ಹೊಸ/ ನವೀಕರಣ ಅರ್ಜಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Sibling criteria",
+      "description_en": "Only 2 boy children per family are eligible (no limit on girl child)",
+      "name_kn": "ಒಡಹುಟ್ಟಿದವರ ಮಾನದಂಡ",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಮಿತಿಯಿಲ್ಲ)"
+    },
+    {
+      "name_en": "Previous year percentage",
+      "description_en": "Not applicable",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶೇಕಡ ಅಂಕ",
+      "description_kn": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ"
+    },
+    {
+      "name_en": "Entry of OTR Number",
+      "description_en": "Mandatory",
+      "name_kn": "OTR ಸಂಖ್ಯೆಯ ನಮೂದನೆ",
+      "description_kn": "ಕಡ್ಡಾಯವಾರಿರುತ್ತದೆ"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=32&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-32",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

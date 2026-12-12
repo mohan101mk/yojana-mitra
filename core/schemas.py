@@ -407,6 +407,10 @@ class FuzzyCriterion(BaseModel):
     description: str = Field(min_length=1)
     description_kn: str | None = None
     source_text: str = Field(min_length=1)
+    # A membership condition (e.g. "child of HIV-affected parents") that no
+    # profile field can check. Until it is confirmed the verdict stays
+    # needs_info, never eligible.
+    blocking: bool = False
 
 
 class SourceRow(BaseModel):
@@ -576,7 +580,8 @@ class SchemeVerdict(BaseModel):
 
         - any failed required rule, or every alternative group failed,
           or a fuzzy rule clearly failed      -> not_eligible
-        - otherwise anything unknown          -> needs_info
+        - otherwise anything unknown, or a blocking
+          condition not yet confirmed         -> needs_info
         - otherwise                           -> eligible (fuzzy rules not
           clearly failed are listed as conditions to confirm)
         """
@@ -594,6 +599,8 @@ class SchemeVerdict(BaseModel):
                 parts.append(CriterionStatus.FAIL)
         if any(r.status == CriterionStatus.FAIL for r in fuzzy_results):
             parts.append(CriterionStatus.FAIL)
+        if any(r.criterion.blocking and r.status == CriterionStatus.UNKNOWN for r in fuzzy_results):
+            parts.append(CriterionStatus.UNKNOWN)
 
         if CriterionStatus.FAIL in parts:
             status = EligibilityStatus.NOT_ELIGIBLE

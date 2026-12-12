@@ -76,7 +76,8 @@
     {
       "description": "Student must be added in SSP HMIS by hostel warden.",
       "description_kn": "SSP HMIS ತಂತ್ರಾಂಶದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಹಾಸ್ಟೆಲ್ ವಾರ್ಡೆನ್ ಸೇರಿಸಿರಬೇಕು.",
-      "source_text": "Student must be added in SSP HMIS by hostel warden"
+      "source_text": "Student must be added in SSP HMIS by hostel warden",
+      "blocking": false
     }
   ],
   "documents": [

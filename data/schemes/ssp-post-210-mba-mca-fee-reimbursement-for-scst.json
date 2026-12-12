@@ -1,0 +1,138 @@
+{
+  "id": "ssp-post-210-mba-mca-fee-reimbursement-for-scst",
+  "name": "MBA MCA Fee Reimbursement for SCST Students",
+  "name_kn": "2.5 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು – 10 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ, MBA/ MCA ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "description_kn": "2.5 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು – 10 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ, MBA/ MCA ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Collegiate Education",
+  "department_kn": "ಕಾಲೇಜು ಶಿಕ್ಷಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Fee reimbursement for ST students studying MBA or MCA with an annual family income between Rs. 2.5 lakhs and Rs. 10 lakhs.",
+  "summary_kn": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ರೂ. 2.5 ಲಕ್ಷದಿಂದ 10 ಲಕ್ಷದೊಳಗಿರುವ, MBA ಅಥವಾ MCA ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ST ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Listed on SSP under Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "ST students"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "between",
+      "value": [
+        250000,
+        1000000
+      ],
+      "source_text": ">= Rs. 2.5 lakhs to <=Rs. 10 lakhs"
+    },
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "mba_mca",
+      "source_text": "Students studying MBA & MCA"
+    },
+    {
+      "field": "admission_quota",
+      "op": "ne",
+      "value": "management",
+      "source_text": "All excluding Management quota"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must upload parent's salary certificate",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೋಷಕರ ವೇತನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು",
+      "source_text": "Student must upload parent's salary certificate",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "ST students",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಪರಿಶಿಷ್ಟ ಪಂಗಡಕ್ಕೆ ಸೇರಿದೆ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": ">= Rs. 2.5 lakhs to <=Rs. 10 lakhs",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ರೂ. 2.5 ಲಕ್ಷಗಳು ಮತ್ತು ರೂ. 10 ಲಕ್ಷದ ಆದಾಯ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Students studying MBA & MCA",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "MBA ಮತ್ತು MCA ಕೋರ್ಸ್ ಗಳು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All excluding Management quota",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಮೇನೇಜ್ಮೆಂಟ್ ಮೂಲಕ ಪ್ರವೇಶಾತಿ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Student must upload parent's salary certificate",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೋಷಕರ ವೇತನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=210&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-210",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

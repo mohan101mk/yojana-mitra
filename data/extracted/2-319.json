@@ -1,0 +1,43 @@
+{
+  "name": "Chief Minister Meenugarara Vidhyanidhi",
+  "summary": "A scholarship for children of fishermen who are studying in Class 11 or above and have been promoted to the current academic year.",
+  "summary_kn": "11ನೇ ತರಗತಿ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ತರಗತಿಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಹಾಗೂ ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ಮೀನುಗಾರರ ಮಕ್ಕಳಿಗೆ ನೀಡಲಾಗುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "fisherman",
+      "source_text": "Either of the parent must be involved in any of the fishing occupations"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "The parent involved in fishing occupation must have FRUITS ID without land, data available in KUTUMBA database and marked as fisherman.",
+      "description_kn": "ಮೀನುಗಾರಿಕೆ ವೃತ್ತಿಯಲ್ಲಿ ತೊಡಗಿರುವ ಪೋಷಕರು ಕೃಷಿ ಜಮೀನಿಲ್ಲದ FRUITS ID ಹೊಂದಿರಬೇಕು, ಅವರ ವಿವರಗಳು ಕುಟುಂಬ ದತ್ತಾಂಶದಲ್ಲಿ ಲಭ್ಯವಿರಬೇಕು ಮತ್ತು ಮೀನುಗಾರಿಕೆ ವೃತ್ತಿಯೆಂದು ಗುರುತಿಸಿರಬೇಕು.",
+      "source_text": "The parent involved in fishing occupation must have FRUITS ID without land, data available in KUTUMBA database and marked as fisherman."
+    }
+  ]
+}

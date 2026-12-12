@@ -1,0 +1,133 @@
+{
+  "id": "ssp-post-187-education-assistance-for-registered-construction-workers",
+  "name": "Education Assistance for Registered Construction Workers' Children",
+  "name_kn": "ನೋಂದಾಯಿತ ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಮಕ್ಕಳಿಗೆ ಶೈಕ್ಷಣಿಕ ನೆರವು",
+  "description_kn": "ನೋಂದಾಯಿತ ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಮಕ್ಕಳಿಗೆ ಶೈಕ್ಷಣಿಕ ನೆರವು",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Karnataka building and other constructions workers",
+  "department_kn": "ಕರ್ನಾಟಕ ಕಟ್ಟಡ ಮತ್ತು ಇತರೆ ನಿರ್ಮಾಣ ಕಾರ್ಮಿಕರ ಕಲ್ಯಾಣ ಮಂಡಳಿ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Educational assistance for children of registered construction workers in Karnataka who have been promoted to the current academic year.",
+  "summary_kn": "ಕರ್ನಾಟಕದ ನೋಂದಾಯಿತ ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಮಕ್ಕಳಿಗೆ ಶೈಕ್ಷಣಿಕ ನೆರವು, ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಲಭ್ಯವಿದೆ.",
+  "benefit": "Educational Assistance",
+  "benefit_kn": "ಶೈಕ್ಷಣಿಕ ನೆರವು",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "registered_construction_worker",
+      "source_text": "Parent must be a registered construction worker in Karnataka Building And Other Construction Workers Welfare Board"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Postmatric (Class 11 and above)"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Only 2 children per family are eligible (both prematric and postmatric courses combined)",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಕೇವಲ 2 ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು (ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ಮತ್ತು ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್ ಗಳು ಸೇರಿ)",
+      "source_text": "Only 2 children per family are eligible (both prematric and postmatric courses combined)",
+      "blocking": false
+    },
+    {
+      "description": "Top-up scheme: Students are eligible even if eligible under other scholarship schemes",
+      "description_kn": "ಟಾಪ್-ಅಪ್ ಯೋಜನೆ: ವಿದ್ಯಾರ್ಥಿಗಳು ಇತರೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆಗಳ ಅಡಿಯಲ್ಲಿ ಅರ್ಹರಾಗಿದ್ದರೂ ಸಹ ಅರ್ಹರು",
+      "source_text": "Top-up scheme: Students are eligible even if eligible under other scholarship schemes",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "All",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "All",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "All",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to current year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Sibling criteria",
+      "description_en": "Only 2 children per family are eligible (both prematric and postmatric courses combined)",
+      "name_kn": "ಒಡಹುಟ್ಟಿದವರ ಮಾನದಂಡ",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಕೇವಲ 2 ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು (ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ಮತ್ತು ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್ ಗಳು ಸೇರಿ)"
+    },
+    {
+      "name_en": "Parent's occupation",
+      "description_en": "Parent must be a registered construction worker in Karnataka Building And Other Construction Workers Welfare Board",
+      "name_kn": "ಪೋಷಕರ ಉದ್ಯೋಗ",
+      "description_kn": "ಪೋಷಕರು ಕರ್ನಾಟಕ ಕಟ್ಟಡ ಮತ್ತು ಇತರೆ ನಿರ್ಮಾಣ ಕಾರ್ಮಿಕರ ಕಲ್ಯಾಣ ಮಂಡಳಿಯಲ್ಲಿ ನೋಂದಾಯಿತ ನಿರ್ಮಾಣ ಕಾರ್ಮಿಕರಾಗಿರಬೇಕು"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Top-up scheme: Students are eligible even if eligible under other scholarship schemes",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ಟಾಪ್-ಅಪ್ ಯೋಜನೆ: ವಿದ್ಯಾರ್ಥಿಗಳು ಇತರೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆಗಳ ಅಡಿಯಲ್ಲಿ ಅರ್ಹರಾಗಿದ್ದರೂ ಸಹ ಅರ್ಹರು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=187&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-187",
+  "academic_year": "2026-27",
+  "deadline": null,
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

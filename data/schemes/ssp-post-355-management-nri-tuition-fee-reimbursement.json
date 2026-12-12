@@ -1,0 +1,157 @@
+{
+  "id": "ssp-post-355-management-nri-tuition-fee-reimbursement",
+  "name": "Management & NRI Tuition Fee Reimbursement",
+  "name_kn": "ವೃತ್ತಿಪರ ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ಆಡಳಿತ ಕೋಟಾ ಮತ್ತು ಖಾಸಗಿ ಕೋಟಾ ಅಡಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "description_kn": "ವೃತ್ತಿಪರ ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ಆಡಳಿತ ಕೋಟಾ ಮತ್ತು ಖಾಸಗಿ ಕೋಟಾ ಅಡಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Social Welfare Department",
+  "department_kn": "ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Provides tuition fee reimbursement for Scheduled Caste (SC) students pursuing professional courses in private colleges under management, NRI, or private quotas with an annual family income of up to Rs. 10 lakhs.",
+  "summary_kn": "ಖಾಸಗಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಮೇನೇಜ್ಮೆಂಟ್, NRI ಅಥವಾ ಖಾಸಗಿ ಕೋಟಾದಡಿ ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ, ವಾರ್ಷಿಕ ಆದಾಯ ರೂ. 10 ಲಕ್ಷದೊಳಗಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ (SC) ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ ನೀಡಲಾಗುತ್ತದೆ.",
+  "benefit": "Tuition Fee Reimbursement",
+  "benefit_kn": "ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Listed on SSP under Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "sc",
+      "source_text": "Scheduled Caste"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 1000000,
+      "source_text": "<= Rs. 10 lakhs"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "private_unaided",
+      "source_text": "Private colleges"
+    },
+    {
+      "field": "admission_quota",
+      "op": "in",
+      "value": [
+        "management",
+        "comedk",
+        "nri"
+      ],
+      "source_text": "Management quota, NRI quota, Private Seat in Private College seat types of select courses"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Detained/ discontinued students are not eligible"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be admitted to a professional course.",
+      "description_kn": "ವೃತ್ತಿಪರ ಕೋರ್ಸ್ ಗಳಿಗೆ ಪ್ರವೇಶಾತಿ ಪಡೆದಿರಬೇಕು.",
+      "source_text": "Students admitted to professional courses",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Scheduled Caste",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಪರಿಶಿಷ್ಟ ಜಾತಿ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<= Rs. 10 lakhs",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<= Rs. 10 lakhs"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Students admitted to professional courses",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ವೃತ್ತಿಪರ ಕೋರ್ಸ್ ಗಳಿಗೆ ಪ್ರವೇಶಾತಿ ಪಡೆದಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Private colleges",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಖಾಸಗಿ ಕಾಲೇಜು"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "Management quota, NRI quota, Private Seat in Private College seat types of select courses",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಮೇನೇಜ್ಮೆಂಟ್, NRI ಮತ್ತು Private Seat in Private College ಸೀಟ್ ಗಳಿಗೆ ಪ್ರವೇಶಾತಿ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to current year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Year repeater (Detained/Discontinued)",
+      "description_en": "Detained/ discontinued students are not eligible",
+      "name_kn": "ವರ್ಷದಲ್ಲಿ ಪುನರಾವರ್ತನೆ/ ವ್ಯಾಸಂಗದಲ್ಲಿ ತಡಕು",
+      "description_kn": "ಕೋರ್ಸ್ ನಲ್ಲಿ detain/ ಕೋರ್ಸ್ ಅನ್ನು discontinue ಮಾಡಿದ್ದಲ್ಲಿ ಅರ್ಹತೆ ಇಲ್ಲ"
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "All",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Fresh/ Renewal",
+      "description_en": "All",
+      "name_kn": "ಹೊಸ/ ನವೀಕರಣ ಅರ್ಜಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=355&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-355",
+  "academic_year": "2026-27",
+  "deadline": "2027-01-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

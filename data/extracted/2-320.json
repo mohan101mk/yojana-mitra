@@ -1,0 +1,99 @@
+{
+  "name": "Fee Reimbursement for Arya Vysya Community",
+  "summary": "Fee reimbursement for students from the Arya Vysya community with a family income up to Rs. 1 lakh who are pursuing post-matric courses and have secured minimum required marks.",
+  "summary_kn": "ವಾರ್ಷಿಕ ಆದಾಯ 1 ಲಕ್ಷ ರೂ. ಒಳಗಿರುವ ಆರ್ಯ ವೈಶ್ಯ ಸಮುದಾಯದ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ ಸೌಲಭ್ಯ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "community",
+      "op": "eq",
+      "value": "arya_vysya",
+      "source_text": "Students belonging to Arya Vysya community"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 100000,
+      "source_text": "Family annual income: <= Rs. 1 lakhs"
+    },
+    {
+      "field": "is_evening_or_distance_course",
+      "op": "is_false",
+      "value": null,
+      "source_text": "All except evening college and KSOU admitted students"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "Excluding students admitted through Management, ComedK, Pvt seat in Pvt college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Year repeater (Detained/Discontinued): Not eligible"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Postmatric (Class 11 and above)"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "has_disability",
+        "op": "is_true",
+        "value": null,
+        "source_text": "50% & above for Specially abled students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 50,
+        "source_text": "50% & above for Specially abled students"
+      }
+    ],
+    [
+      {
+        "field": "has_disability",
+        "op": "is_false",
+        "value": null,
+        "source_text": "60% and above for other students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 60,
+        "source_text": "60% and above for other students"
+      }
+    ]
+  ],
+  "fuzzy_criteria": [
+    {
+      "description": "Only 2 boy children per family are eligible (no limit on girl child)",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಮಿತಿಯಿಲ್ಲ)",
+      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)"
+    }
+  ]
+}

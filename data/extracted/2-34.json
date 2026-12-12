@@ -1,0 +1,54 @@
+{
+  "name": "Postmatric scholarship for SCST Students DTE",
+  "summary": "Post-matric scholarship provided by the Department of Technical Education for Scheduled Tribe (ST) students pursuing technical courses with an annual family income between Rs. 2.5 lakhs and Rs. 10 lakhs.",
+  "summary_kn": "2.5 ಲಕ್ಷದಿಂದ 10 ಲಕ್ಷ ರೂಪಾಯಿ ವಾರ್ಷಿಕ ಕುಟುಂಬದ ಆದಾಯ ಹೊಂದಿದ್ದು, ತಾಂತ್ರಿಕ ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ (ST) ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೀಡಲಾಗುವ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Postmatric scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "Students belonging to ST community"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "between",
+      "value": [
+        250000,
+        1000000
+      ],
+      "source_text": ">= Rs. 2.5 lakhs to <=Rs. 10 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "diploma",
+        "ug",
+        "pg"
+      ],
+      "source_text": "Students studying Diploma in Polytechnic, BE, B.Tech, BArch, M.Tech and MArch"
+    },
+    {
+      "field": "admission_quota",
+      "op": "ne",
+      "value": "management",
+      "source_text": "All excluding Management quota"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be studying in specific technical courses: Diploma in Polytechnic, BE, B.Tech, BArch, M.Tech, or MArch.",
+      "description_kn": "ಡಿಪ್ಲೋಮಾ ಪಾಲಿಟೆಕ್ನಿಕ್, BE, B.Tech, BArch, M.Tech ಮತ್ತು M.Arch ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+      "source_text": "Students studying Diploma in Polytechnic, BE, B.Tech, BArch, M.Tech and MArch"
+    }
+  ]
+}

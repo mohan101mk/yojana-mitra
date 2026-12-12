@@ -73,7 +73,8 @@
     {
       "description": "Must be admitted under Management quota, NRI quota, or Private Seat in Private College quota for select courses",
       "description_kn": "ಆಯ್ಕೆಮಾಡಿದ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಮೇನೇಜ್‌ಮೆಂಟ್, NRI ಅಥವಾ ಖಾಸಗಿ ಕಾಲೇಜಿನ ಖಾಸಗಿ ಸೀಟು ಕೋಟಾದಡಿ ಪ್ರವೇಶ ಪಡೆದಿರಬೇಕು.",
-      "source_text": "Management quota, NRI quota, Private Seat in Private College seat types of select courses"
+      "source_text": "Management quota, NRI quota, Private Seat in Private College seat types of select courses",
+      "blocking": false
     }
   ],
   "documents": [

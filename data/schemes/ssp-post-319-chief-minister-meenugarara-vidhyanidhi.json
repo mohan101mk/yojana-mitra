@@ -1,0 +1,121 @@
+{
+  "id": "ssp-post-319-chief-minister-meenugarara-vidhyanidhi",
+  "name": "Chief Minister Meenugarara Vidhyanidhi",
+  "name_kn": "ಮುಖ್ಯಮಂತ್ರಿ ಮೀನುಗಾರರ ವಿದ್ಯಾನಿಧಿ",
+  "description_kn": "ಮುಖ್ಯಮಂತ್ರಿ ಮೀನುಗಾರರ ವಿದ್ಯಾನಿಧಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Fisheries",
+  "department_kn": "ಮೀನುಗಾರಿಕೆ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "A scholarship for children of fishermen who are studying in Class 11 or above and have been promoted to the current academic year.",
+  "summary_kn": "11ನೇ ತರಗತಿ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ತರಗತಿಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಹಾಗೂ ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ಮೀನುಗಾರರ ಮಕ್ಕಳಿಗೆ ನೀಡಲಾಗುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "fisherman",
+      "source_text": "Either of the parent must be involved in any of the fishing occupations"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "The parent involved in fishing occupation must have FRUITS ID without land, data available in KUTUMBA database and marked as fisherman.",
+      "description_kn": "ಮೀನುಗಾರಿಕೆ ವೃತ್ತಿಯಲ್ಲಿ ತೊಡಗಿರುವ ಪೋಷಕರು ಕೃಷಿ ಜಮೀನಿಲ್ಲದ FRUITS ID ಹೊಂದಿರಬೇಕು, ಅವರ ವಿವರಗಳು ಕುಟುಂಬ ದತ್ತಾಂಶದಲ್ಲಿ ಲಭ್ಯವಿರಬೇಕು ಮತ್ತು ಮೀನುಗಾರಿಕೆ ವೃತ್ತಿಯೆಂದು ಗುರುತಿಸಿರಬೇಕು.",
+      "source_text": "The parent involved in fishing occupation must have FRUITS ID without land, data available in KUTUMBA database and marked as fisherman.",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "All",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "All",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "All",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Parent's occupation",
+      "description_en": "Either of the parent must be involved in any of the fishing occupations",
+      "name_kn": "ಪೋಷಕರ ಉದ್ಯೋಗ",
+      "description_kn": "ಪೋಷಕರಲ್ಲಿ ಯಾರಾದರೂ ಒಬ್ಬರು ಮೀನುಗಾರಿಕೆ ವೃತ್ತಿಯಲ್ಲಿ ತೊಡಗಿಸಿಕೊಂಡಿರಬೇಕು"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "The parent involved in fishing occupation must have FRUITS ID without land, data available in KUTUMBA database and marked as fisherman.",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ಮೀನುಗಾರಿಕೆ ವೃತ್ತಿಯಲ್ಲಿ ತೊಡಗಿರುವ ಪೋಷಕರು ಕೃಷಿ ಜಮೀನಿಲ್ಲದ FRUITS ID ಹೊಂದಿರಬೇಕು, ಅವರ ವಿವರಗಳು ಕುಟುಂಬ ದತ್ತಾಂಶದಲ್ಲಿ ಲಭ್ಯವಿರಬೇಕು ಮತ್ತು ಮೀನುಗಾರಿಕೆ ವೃತ್ತಿಯೆಂದು ಗುರುತಿಸಿರಬೇಕು."
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=319&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-319",
+  "academic_year": "2026-27",
+  "deadline": null,
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

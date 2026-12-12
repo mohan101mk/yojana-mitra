@@ -1,0 +1,50 @@
+{
+  "name": "MBA MCA Fee Reimbursement for SCST Students",
+  "summary": "Fee reimbursement for ST students studying MBA or MCA with an annual family income between Rs. 2.5 lakhs and Rs. 10 lakhs.",
+  "summary_kn": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ರೂ. 2.5 ಲಕ್ಷದಿಂದ 10 ಲಕ್ಷದೊಳಗಿರುವ, MBA ಅಥವಾ MCA ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ST ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "ST students"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "between",
+      "value": [
+        250000,
+        1000000
+      ],
+      "source_text": ">= Rs. 2.5 lakhs to <=Rs. 10 lakhs"
+    },
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "mba_mca",
+      "source_text": "Students studying MBA & MCA"
+    },
+    {
+      "field": "admission_quota",
+      "op": "ne",
+      "value": "management",
+      "source_text": "All excluding Management quota"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must upload parent's salary certificate",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೋಷಕರ ವೇತನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು",
+      "source_text": "Student must upload parent's salary certificate"
+    }
+  ]
+}

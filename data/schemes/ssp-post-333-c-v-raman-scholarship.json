@@ -1,0 +1,161 @@
+{
+  "id": "ssp-post-333-c-v-raman-scholarship",
+  "name": "C V Raman Scholarship",
+  "name_kn": "ಸಿ ವಿ ರಾಮನ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "description_kn": "ಸಿ ವಿ ರಾಮನ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Collegiate Education",
+  "department_kn": "ಕಾಲೇಜು ಶಿಕ್ಷಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "A scholarship for BSc students in government colleges who have opted for specific science subjects and met the required marks in PUC.",
+  "summary_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ವಿಜ್ಞಾನ ವಿಷಯಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿರುವ ಮತ್ತು ಪಿಯುಸಿಯಲ್ಲಿ ನಿಗದಿತ ಅಂಕಗಳನ್ನು ಪಡೆದಿರುವ ಬಿಎಸ್‌ಸಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೀಡಲಾಗುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "ug",
+      "source_text": "Students studying BSc"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government colleges"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government seat in Government college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "karnataka_category",
+        "op": "in",
+        "value": [
+          "sc",
+          "st"
+        ],
+        "source_text": "Completed PUC with 60% marks by SC/ ST students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 60,
+        "source_text": "Completed PUC with 60% marks by SC/ ST students"
+      }
+    ],
+    [
+      {
+        "field": "karnataka_category",
+        "op": "not_in",
+        "value": [
+          "sc",
+          "st"
+        ],
+        "source_text": "65% by other category students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 65,
+        "source_text": "65% by other category students"
+      }
+    ]
+  ],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have opted for at least 2 subjects from Physics, Chemistry, Maths, Botany, Zoology, and Geology in BSc.",
+      "description_kn": "ಭೌತಶಾಸ್ತ್ರ, ರಸಾಯನಶಾಸ್ತ್ರ, ಗಣಿತ, ಸಸ್ಯಶಾಸ್ತ್ರ, ಪ್ರಾಣಿಶಾಸ್ತ್ರ ಮತ್ತು ಭೂವಿಜ್ಞಾನ ವಿಷಯಗಳ ಪೈಕಿ 2 ವಿಷಯಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿರುವ BSc ವಿದ್ಯಾರ್ಥಿಗಳು",
+      "source_text": "opted 2 subjects from Physics, Chemistry, Maths, Botany, Zoology, and Geology",
+      "blocking": false
+    },
+    {
+      "description": "Excluding university main campus colleges.",
+      "description_kn": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಕಾಲೇಜು ಹೊರತು ಪಡಿಸಿ",
+      "source_text": "excluding main campus",
+      "blocking": false
+    },
+    {
+      "description": "excluding ... KSOU",
+      "description_kn": null,
+      "source_text": "excluding ... KSOU",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "All",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "All",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Students studying BSc and have opted 2 subjects from Physics, Chemistry, Maths, Botany, Zoology, and Geology",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಭೌತಶಾಸ್ತ್ರ, ರಸಾಯನಶಾಸ್ತ್ರ, ಗಣಿತ, ಸಸ್ಯಶಾಸ್ತ್ರ, ಪ್ರಾಣಿಶಾಸ್ತ್ರ ಮತ್ತು ಭೂವಿಜ್ಞಾನ ವಿಷಯಗಳ ಪೈಕಿ 2 ವಿಷಯಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿರುವ BSc ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Government colleges excluding main campus and KSOU",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಕಾಲೇಜು ಮತ್ತು KSOU ಹೊರತು ಪಡಿಸಿ ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳು"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "Government seat in Government college",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜಿನಲ್ಲಿ ಸರ್ಕಾರಿ ಸೀಟ್ ನ ಪ್ರವೇಶಾತಿ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Previous year percentage",
+      "description_en": "Completed PUC with 60% marks by SC/ ST students and 65% by other category students",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶೇಕಡ ಅಂಕ",
+      "description_kn": "PUC ಕೋರ್ಸ್ ನಲ್ಲಿ SC/ ST ಕ್ಕೆ ಸೇರಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು 60% ಮತ್ತು ಇತರೆ ವರ್ಗಗಳ ವಿದ್ಯಾರ್ಥಿಗಳು 65% ಅಂಕಗಳನ್ನು ಗಳಿಸಿರಬೇಕು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=333&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-333",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

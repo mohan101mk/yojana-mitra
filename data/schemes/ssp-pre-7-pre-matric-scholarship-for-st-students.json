@@ -1,0 +1,129 @@
+{
+  "id": "ssp-pre-7-pre-matric-scholarship-for-st-students",
+  "name": "Pre-Matric Scholarship for ST Students (Classes 9-10)",
+  "name_kn": "2.5 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ 9 & 10 ನೇ ತರಗತಿಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "description_kn": "2.5 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ 9 & 10 ನೇ ತರಗತಿಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "level": "state",
+  "study_level": "pre_matric",
+  "department": "Tribal Welfare Department",
+  "department_kn": "ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Scholarship for Scheduled Tribe students in classes 9 and 10 with an annual family income up to ₹2.5 lakhs.",
+  "summary_kn": "2.5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಾರ್ಷಿಕ ಆದಾಯವಿರುವ 9 ಮತ್ತು 10 ನೇ ತರಗತಿಯ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "Caste/Category: Schedule Tribe"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "Family annual income: <=2.5 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_9",
+        "class_10"
+      ],
+      "source_text": "Class: Class 9 & 10 students"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste/Category",
+      "description_en": "Schedule Tribe",
+      "name_kn": "ಜಾತಿ/ವರ್ಗ",
+      "description_kn": "ಪರಿಶಿಷ್ಟ ಪಂಗಡ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<=2.5 lakhs",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<=2.5 ಲಕ್ಷಗಳು "
+    },
+    {
+      "name_en": "Class",
+      "description_en": "Class 9 & 10 students",
+      "name_kn": "ತರಗತಿ",
+      "description_kn": "9-10ನೇ ತರಗತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "Grade of previous year",
+      "description_en": "All",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶ್ರೇಣಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "School Type",
+      "description_en": "All",
+      "name_kn": "ಶಾಲೆಯ ಪ್ರಕಾರ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Yes",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಹೌದು"
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "All",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Fresher/ Renewal",
+      "description_en": "All",
+      "name_kn": "ಹೊಸ/ ನವೀಕರಣ ಅರ್ಜಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "NA",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ"
+    },
+    {
+      "name_en": "Entry of OTR Number",
+      "description_en": "Yes",
+      "name_kn": "OTR ಸಂಖ್ಯೆಯ ನಮೂದನೆ",
+      "description_kn": "ಹೌದು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=7&lang=en-US&MetricType=1",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "1-7",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

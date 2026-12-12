@@ -1,0 +1,168 @@
+{
+  "id": "ssp-post-332-sanchi-honnamma-scholarship",
+  "name": "Sanchi Honnamma Scholarship",
+  "name_kn": "ಸಂಚಿ ಹೊನ್ನಮ್ಮ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "description_kn": "ಸಂಚಿ ಹೊನ್ನಮ್ಮ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Collegiate Education",
+  "department_kn": "ಕಾಲೇಜು ಶಿಕ್ಷಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "A scholarship for girl students who have completed PUC and are enrolled in the first year of a general degree course in government colleges.",
+  "summary_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಪ್ರಥಮ ವರ್ಷದ ಸಾಮಾನ್ಯ ಪದವಿ ಕೋರ್ಸ್‌ಗಳಿಗೆ ಪ್ರವೇಶ ಪಡೆದ ಮತ್ತು ಪಿಯುಸಿಯಲ್ಲಿ ನಿಗದಿತ ಅಂಕಗಳನ್ನು ಗಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗಾಗಿ ಈ ವಿದ್ಯಾರ್ಥಿವೇತನವಿದೆ.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "gender",
+      "op": "eq",
+      "value": "female",
+      "source_text": "Only girl students are eligible"
+    },
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "ug",
+      "source_text": "Admitted to 1st year UG general degree courses"
+    },
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "general",
+      "source_text": "Admitted to 1st year UG general degree courses"
+    },
+    {
+      "field": "application_type",
+      "op": "eq",
+      "value": "fresh",
+      "source_text": "Admitted to 1st year UG general degree courses"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government colleges"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government seat in Government college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "karnataka_category",
+        "op": "in",
+        "value": [
+          "sc",
+          "st",
+          "cat_1"
+        ],
+        "source_text": "Completed PUC with 60% marks by SC/ ST/ Category 1 students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 60,
+        "source_text": "Completed PUC with 60% marks by SC/ ST/ Category 1 students"
+      }
+    ],
+    [
+      {
+        "field": "karnataka_category",
+        "op": "not_in",
+        "value": [
+          "sc",
+          "st",
+          "cat_1"
+        ],
+        "source_text": "75% by other students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 75,
+        "source_text": "75% by other students"
+      }
+    ]
+  ],
+  "fuzzy_criteria": [],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "All",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "All",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Admitted to 1st year UG general degree courses",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "1 ನೇ ವರ್ಷದ ಸಾಮಾನ್ಯ ಪದವಿ ಕೋರ್ಸ್ ಗೆ ಪ್ರವೇಶಾತಿ ಪಡೆದಿರಬೇಕು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Government colleges",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜು"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "Government seat in Government college",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜಿನಲ್ಲಿ ಸರ್ಕಾರಿ ಸೀಟ್ ನ ಪ್ರವೇಶಾತಿ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Previous year percentage",
+      "description_en": "Completed PUC with 60% marks by SC/ ST/ Category 1 students and 75% by other students",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶೇಕಡ ಅಂಕ",
+      "description_kn": "PUC ಕೋರ್ಸ್ ನಲ್ಲಿ SC/ ST/ ಪ್ರವರ್ಗ 1 ಕ್ಕೆ ಸೇರಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು 60% ಮತ್ತು ಇತರೆ ವರ್ಗಗಳ ವಿದ್ಯಾರ್ಥಿಗಳು 75% ಅಂಕಗಳನ್ನು ಗಳಿಸಿರಬೇಕು"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Only girl students are eligible",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ಹೆಣ್ಣು ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=332&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-332",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Fee Reimbursement Scheme (Income >2.5 Lakhs to <10 Lakhs)",
+  "summary": "Fee reimbursement for Scheduled Caste students pursuing technical, medical, diploma, or MBA/MCA courses with annual family income between Rs. 2.5 Lakhs and Rs. 10 Lakhs.",
+  "summary_kn": "ವಾರ್ಷಿಕ ಕುಟುಂಬ ಆದಾಯ 2.5 ಲಕ್ಷದಿಂದ 10 ಲಕ್ಷ ರೂಪಾಯಿಗಳಷ್ಟಿರುವ, ತಾಂತ್ರಿಕ, ವೈದ್ಯಕೀಯ, ಡಿಪ್ಲೋಮಾ ಅಥವಾ ಎಂಬಿಎ/ಎಂಸಿಎ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "sc",
+      "source_text": "Scheduled Caste"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "between",
+      "value": [
+        250000,
+        1000000
+      ],
+      "source_text": ">= Rs. 2.5 lakhs to <=Rs. 10 lakhs"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "nri"
+      ],
+      "source_text": "Except Private in Private, Management and NRI"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Detained/ discontinued are not eligible"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be pursuing Diploma in Polytechnic, Technical, Medical, or MBA/MCA course.",
+      "description_kn": "ಡಿಪ್ಲೋಮ (ಪಾಲಿಟೆಕ್ನಿಕ್ ), ತಾಂತ್ರಿಕ , ವೈದ್ಯಕೀಯ , ಎಂಬಿಎ / ಎಂಸಿಎ ಕೋರ್ಸ್‌ನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+      "source_text": "Diploma in Polytechnic, Technical, Medical, MBA/ MCA courses"
+    },
+    {
+      "description": "Student must upload parent's salary certificate.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೋಷಕರ ವೇತನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು.",
+      "source_text": "Student must upload parent's salary certificate"
+    }
+  ]
+}

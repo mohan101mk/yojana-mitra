@@ -1,0 +1,50 @@
+{
+  "name": "AYUSH SC ST Postmatric Scholarship",
+  "summary": "Post-matric scholarship for ST students pursuing AYUSH courses with annual family income between Rs. 2.5 lakhs and Rs. 10 lakhs.",
+  "summary_kn": "2.5 ಲಕ್ಷ ರೂ. ನಿಂದ 10 ಲಕ್ಷ ರೂ. ವರೆಗಿನ ಕುಟುಂಬ ಆದಾಯವಿರುವ ಹಾಗೂ ಆಯುಷ್ ಕೋರ್ಸ್ ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Post-matric scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "ST students"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "between",
+      "value": [
+        250000,
+        1000000
+      ],
+      "source_text": ">= Rs. 2.5 lakhs to <=Rs. 10 lakhs"
+    },
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "ayush",
+      "source_text": "Ayush courses (Ayurveda, Unani, Homoepathy & Naturopathy)"
+    },
+    {
+      "field": "admission_quota",
+      "op": "ne",
+      "value": "management",
+      "source_text": "All excluding Management quota"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must upload parent's salary certificate and Non-practising certificate (for PG students)",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೋಷಕರ ವೇತನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಮತ್ತು Non-practising certificate (ಪಿಜಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾತ್ರ) ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು",
+      "source_text": "Student must upload parent's salary certificate and Non-practising certificate (for PG students)"
+    }
+  ]
+}

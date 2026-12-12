@@ -1,0 +1,102 @@
+{
+  "name": "BCWD Fee Reimbursement",
+  "summary": "Provides fee reimbursement for post-matric OBC category students in Karnataka based on family annual income and previous year marks.",
+  "summary_kn": "ಕರ್ನಾಟಕದ ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಪೋಸ್ಟ್-ಮ್ಯಾಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಮತ್ತು ಅಂಕಗಳ ಆಧಾರದ ಮೇಲೆ ಶುಲ್ಕ ಮರುಪಾವತಿಯನ್ನು ಒದಗಿಸಲಾಗುತ್ತದೆ.",
+  "benefit": "Fee Reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "in",
+      "value": [
+        "cat_1",
+        "cat_2a",
+        "cat_2b",
+        "cat_3a",
+        "cat_3b"
+      ],
+      "source_text": "Students belonging to OBC category ONLY"
+    },
+    {
+      "field": "is_evening_or_distance_course",
+      "op": "is_false",
+      "value": null,
+      "source_text": "All except evening college and KSOU admitted students"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "Excluding students admitted through Management, ComedK, Pvt seat in Pvt college, Students in KSOU and Evening colleges"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Must be passed in all subjects of previous year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Year repeater (Detained/Discontinued): Not eligible"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "karnataka_category",
+        "op": "eq",
+        "value": "cat_1",
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories"
+      },
+      {
+        "field": "annual_family_income",
+        "op": "lte",
+        "value": 250000,
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 50.0,
+        "source_text": "50% for Category 1 and 60% for other categories"
+      }
+    ],
+    [
+      {
+        "field": "karnataka_category",
+        "op": "in",
+        "value": [
+          "cat_2a",
+          "cat_2b",
+          "cat_3a",
+          "cat_3b"
+        ],
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories"
+      },
+      {
+        "field": "annual_family_income",
+        "op": "lte",
+        "value": 100000,
+        "source_text": "<= Rs. 2.5 lakhs for Category 1 students and <=1 lakhs for other categories"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 60.0,
+        "source_text": "50% for Category 1 and 60% for other categories"
+      }
+    ]
+  ],
+  "fuzzy_criteria": [
+    {
+      "description": "Only up to 2 male children per family are eligible; there is no limit on female children.",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಮಿತಿಯಿಲ್ಲ)",
+      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Fee Reimbursement for Special Category Students",
+  "summary": "Provides fee reimbursement for diploma and undergraduate engineering/architecture students who are affected by HIV/Leprosy or are children of HIV/Leprosy affected parents.",
+  "summary_kn": "ಎಚ್‌ಐವಿ/ಕುಷ್ಠರೋಗದಿಂದ ಬಾಧಿತರಾದ ಅಥವಾ ಎಚ್‌ಐವಿ/ಕುಷ್ಠರೋಗ ಬಾಧಿತ ಪೋಷಕರ ಡಿಪ್ಲೊಮಾ ಮತ್ತು ಪದವಿ ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ ನೀಡಲಾಗುತ್ತದೆ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "diploma",
+        "ug"
+      ],
+      "source_text": "Diploma in Polytechnic, BE, BTech, BArch"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Applicant must be an HIV/Leprosy affected student or a child of HIV/Leprosy affected parents.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಎಚ್‌ಐವಿ/ಕುಷ್ಠರೋಗದಿಂದ ಬಾಧಿತರಾಗಿರಬೇಕು ಅಥವಾ ಎಚ್‌ಐವಿ/ಕುಷ್ಠರೋಗ ಬಾಧಿತ ಪೋಷಕರ ಮಗ/ಮಗಳಾಗಿರಬೇಕು.",
+      "source_text": "HIV/ Leprosy ಪೀಡಿತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ/ HIV/ Leprosy ಪೀಡಿತ ಪೋಷಕರ ಮಕ್ಕಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ"
+    }
+  ]
+}

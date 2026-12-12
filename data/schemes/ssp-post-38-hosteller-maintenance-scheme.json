@@ -1,0 +1,162 @@
+{
+  "id": "ssp-post-38-hosteller-maintenance-scheme",
+  "name": "Hosteller Maintenance Scheme",
+  "name_kn": "ತಾಂತ್ರಿಕ ಮತ್ತು ವೈದ್ಯಕೀಯ ಕೋರ್ಸ್ ಗಳನ್ನು ನಡೆಸುತ್ತಿರುವ ಕಾಲೇಜಗಳ ನಿರ್ವಹಿತ ವಸತಿ ನಿಲಯಗಳಲ್ಲಿ ವಾಸಿಸುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹಾಸ್ಟೆಲ್ ನಿರ್ವಹಣಾ ವೆಚ್ಚ",
+  "description_kn": "ತಾಂತ್ರಿಕ ಮತ್ತು ವೈದ್ಯಕೀಯ ಕೋರ್ಸ್ ಗಳನ್ನು ನಡೆಸುತ್ತಿರುವ ಕಾಲೇಜಗಳ ನಿರ್ವಹಿತ ವಸತಿ ನಿಲಯಗಳಲ್ಲಿ ವಾಸಿಸುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹಾಸ್ಟೆಲ್ ನಿರ್ವಹಣಾ ವೆಚ್ಚ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Tribal Welfare Department",
+  "department_kn": "ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Provides hostel maintenance allowance to Scheduled Tribe (ST) students pursuing technical and medical courses who reside in college or university run hostels.",
+  "summary_kn": "ತಾಂತ್ರಿಕ ಮತ್ತು ವೈದ್ಯಕೀಯ ಕೋರ್ಸ್‌ಗಳನ್ನು ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಾ ಕಾಲೇಜು ಅಥವಾ ವಿಶ್ವವಿದ್ಯಾಲಯದ ವಸತಿನಿಲಯಗಳಲ್ಲಿ ವಾಸಿಸುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ (ST) ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹಾಸ್ಟೆಲ್ ನಿರ್ವಹಣಾ ಭತ್ಯೆಯನ್ನು ನೀಡಲಾಗುತ್ತದೆ.",
+  "benefit": "Hostel maintenance charges",
+  "benefit_kn": "ಹಾಸ್ಟೆಲ್ ನಿರ್ವಹಣಾ ವೆಚ್ಚ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Listed on SSP under Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "Caste: Scheduled Tribe"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "Family annual income: <= Rs. 2.5 lakhs"
+    },
+    {
+      "field": "course_stream",
+      "op": "in",
+      "value": [
+        "engineering",
+        "medical"
+      ],
+      "source_text": "Course Type: Students admitted to technical and medical courses only"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Year repeater (Detained/Discontinued): Detained/ discontinued are not eligible"
+    },
+    {
+      "field": "residence",
+      "op": "eq",
+      "value": "hosteller",
+      "source_text": "Dayscholar / Hosteller: Hosteller staying in College/ University run hostels"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must be added in SSP HMIS by the hostel warden.",
+      "description_kn": "SSP HMIS ತಂತ್ರಾಂಶದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಹಾಸ್ಟೆಲ್ ವಾರ್ಡೆನ್ ಸೇರಿಸಿರಬೇಕು",
+      "source_text": "Student must be added in SSP HMIS by hostel warden",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Scheduled Tribe",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಪರಿಶಿಷ್ಟ ಪಂಗಡ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<= Rs. 2.5 lakhs",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<= Rs. 2.5 lakhs"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Students admitted to technical and medical courses only",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ತಾಂತ್ರಿಕ ಮತ್ತು ವೈದ್ಯಕೀಯ ಕೋರ್ಸ್ ಗಳಿಗೆ ಪ್ರವೇಶಾತಿ ಪಡೆದಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Colleges offering Technical and Medical courses",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ತಾಂತ್ರಿಕ ಮತ್ತು ವೈದ್ಯಕೀಯ ಕೋರ್ಸ್ ಗಳನ್ನು ನಡೆಸುತ್ತಿರುವ ಕಾಲೇಜುಗಳು ಮಾತ್ರ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to current year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Year repeater (Detained/Discontinued)",
+      "description_en": "Detained/ discontinued are not eligible",
+      "name_kn": "ವರ್ಷದಲ್ಲಿ ಪುನರಾವರ್ತನೆ/ ವ್ಯಾಸಂಗದಲ್ಲಿ ತಡಕು",
+      "description_kn": "ಕೋರ್ಸ್ ನಲ್ಲಿ detain/ ಕೋರ್ಸ್ ಅನ್ನು discontinue ಮಾಡಿದ್ದಲ್ಲಿ ಅರ್ಹತೆ ಇಲ್ಲ"
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "Hosteller staying in College/ University run hostels",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": "ಕಾಲೇಜು/ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು ನಿರ್ವಹಿಸುತ್ತಿರುವ ಹಾಸ್ಟೆಲ್ ಗಳಲ್ಲಿ ವಾಸವಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "Fresh/ Renewal",
+      "description_en": "All",
+      "name_kn": "ಹೊಸ/ ನವೀಕರಣ ಅರ್ಜಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Student must be added in SSP HMIS by hostel warden",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "SSP HMIS ತಂತ್ರಾಂಶದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯನ್ನು ಹಾಸ್ಟೆಲ್ ವಾರ್ಡೆನ್ ಸೇರಿಸಿರಬೇಕು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=38&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-38",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

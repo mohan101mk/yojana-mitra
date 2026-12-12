@@ -1,0 +1,32 @@
+{
+  "name": "Scholarship for students of Sainik schools",
+  "summary": "Scholarship providing maintenance allowance for students studying in Class 11 and 12 at specific Sainik Schools in Karnataka.",
+  "summary_kn": "ಕರ್ನಾಟಕದ ನಿರ್ದಿಷ್ಟ ಸೈನಿಕ ಶಾಲೆಗಳಲ್ಲಿ 11 ಮತ್ತು 12 ನೇ ತರಗತಿಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನಿರ್ವಹಣಾ ಭತ್ಯೆ ನೀಡುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Maintenance amount",
+  "benefit_kn": "ನಿರ್ವಹಣೆ ಮೊತ್ತ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2"
+      ],
+      "source_text": "Class 11 and 12 only"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be admitted to Sainik Schools in Kodagu, Vijayapura, or Kittur, Karnataka.",
+      "description_kn": "ಕರ್ನಾಟಕದ ಕೊಡಗು, ವಿಜಯಪುರ ಮತ್ತು ಕಿತ್ತೂರಿನ ಸೈನಿಕ್ ಶಾಲೆಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+      "source_text": "Only those students admitted to Sainik Schools in Kodagu, Vijayapura and Kittur, Karnataka."
+    }
+  ]
+}

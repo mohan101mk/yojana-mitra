@@ -1,0 +1,48 @@
+{
+  "name": "Education Assistance for Registered Construction Workers' Children",
+  "summary": "Educational assistance for children of registered construction workers in Karnataka who have been promoted to the current academic year.",
+  "summary_kn": "ಕರ್ನಾಟಕದ ನೋಂದಾಯಿತ ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಮಕ್ಕಳಿಗೆ ಶೈಕ್ಷಣಿಕ ನೆರವು, ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಲಭ್ಯವಿದೆ.",
+  "benefit": "Educational Assistance",
+  "benefit_kn": "ಶೈಕ್ಷಣಿಕ ನೆರವು",
+  "criteria": [
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "registered_construction_worker",
+      "source_text": "Parent must be a registered construction worker in Karnataka Building And Other Construction Workers Welfare Board"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Postmatric (Class 11 and above)"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Only 2 children per family are eligible (both prematric and postmatric courses combined)",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಕೇವಲ 2 ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು (ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ಮತ್ತು ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್ ಗಳು ಸೇರಿ)",
+      "source_text": "Only 2 children per family are eligible (both prematric and postmatric courses combined)"
+    },
+    {
+      "description": "Top-up scheme: Students are eligible even if eligible under other scholarship schemes",
+      "description_kn": "ಟಾಪ್-ಅಪ್ ಯೋಜನೆ: ವಿದ್ಯಾರ್ಥಿಗಳು ಇತರೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆಗಳ ಅಡಿಯಲ್ಲಿ ಅರ್ಹರಾಗಿದ್ದರೂ ಸಹ ಅರ್ಹರು",
+      "source_text": "Top-up scheme: Students are eligible even if eligible under other scholarship schemes"
+    }
+  ]
+}

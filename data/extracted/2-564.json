@@ -1,0 +1,29 @@
+{
+  "name": "Cash Award to Students",
+  "summary": "A cash award for students who are currently in Class 11 and were toppers in their taluk or district in the SSLC (Class 10) examinations in Karnataka.",
+  "summary_kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಪರೀಕ್ಷೆಯಲ್ಲಿ ತಾಲೂಕು ಅಥವಾ ಜಿಲ್ಲಾ ಮಟ್ಟದಲ್ಲಿ ಅಗ್ರಸ್ಥಾನ ಪಡೆದು ಪ್ರಸ್ತುತ 11ನೇ ತರಗತಿಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೀಡಲಾಗುವ ನಗದು ಬಹುಮಾನ.",
+  "benefit": "Cash Award",
+  "benefit_kn": "ನಗದು ಬಹುಮಾನ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "puc_1",
+      "source_text": "Presently studying in Class 11 only"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have completed SSLC in Karnataka and be a topper in the taluk or district.",
+      "description_kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ (SSLC) ಪೂರ್ಣಗೊಳಿಸಿರಬೇಕು ಮತ್ತು ತಾಲೂಕು ಅಥವಾ ಜಿಲ್ಲಾ ಮಟ್ಟದಲ್ಲಿ ಅಗ್ರಸ್ಥಾನವನ್ನು (ಟಾಪರ್) ಪಡೆದಿರಬೇಕು.",
+      "source_text": "Completed SSLC in Karnataka and must be a topper in the taluk/ district"
+    }
+  ]
+}

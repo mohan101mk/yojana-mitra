@@ -1,0 +1,119 @@
+{
+  "id": "ssp-post-101-prathibhapuraskara-free-fee-scheme",
+  "name": "PrathibhaPuraskara (Free Fee) Scheme",
+  "name_kn": "ಪ್ರತಿಭಾ ಪುರಸ್ಕಾರ ಯೋಜನೆ",
+  "description_kn": "ಪ್ರತಿಭಾ ಪುರಸ್ಕಾರ ಯೋಜನೆ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Technical Education",
+  "department_kn": "ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Provides free fee benefits for students pursuing B.E, B.Tech, or B.Arch through KEA quota who passed PUC from a government or aided college with at least 80% marks.",
+  "summary_kn": "ಸರ್ಕಾರಿ ಅಥವಾ ಅನುದಾನಿತ ಕಾಲೇಜಿನಲ್ಲಿ ಪಿಯುಸಿ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಕನಿಷ್ಠ 80% ಅಂಕ ಪಡೆದು KEA ಮೂಲಕ B.E, B.Tech ಅಥವಾ B.Arch ಕೋರ್ಸ್‌ಗೆ ಪ್ರವೇಶ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ಶುಲ್ಕ ಸೌಲಭ್ಯ.",
+  "benefit": "Free Fee",
+  "benefit_kn": "ಉಚಿತ ಶುಲ್ಕ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "ug",
+      "source_text": "B.E, B.Tech and B.Arch"
+    },
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "engineering",
+      "source_text": "B.E, B.Tech and B.Arch"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Admission through KEA only"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "marks_percentage",
+      "op": "gte",
+      "value": 80,
+      "source_text": "Completed PUC in Govt or Aided college with minimum marks of 80%"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have completed PUC in a Government or Aided college.",
+      "description_kn": "ಸರ್ಕಾರಿ ಅಥವಾ ಅನುದಾನಿತ ಕಾಲೇಜಿನಲ್ಲಿ PUC ಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿರಬೇಕು.",
+      "source_text": "Completed PUC in Govt or Aided college with minimum marks of 80%",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Any",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "Any",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "B.E, B.Tech and B.Arch",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "B.E, B.Tech ಮತ್ತು B.Arch"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Any",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "Admission through KEA only",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "KEA ಮೂಲಕ ಪ್ರವೇಶಾತಿ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು ಮಾತ್ರ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Previous year percentage",
+      "description_en": "Completed PUC in Govt or Aided college with minimum marks of 80%",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶೇಕಡ ಅಂಕ",
+      "description_kn": "ಸರ್ಕಾರಿ/ ಅನುದಾನಿತ ಕಾಲೇಜಿನಲ್ಲಿ PUC ಅನ್ನು 80% ಅಂಕ ಪಡೆದು ಮುಗಿಸಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=101&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-101",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

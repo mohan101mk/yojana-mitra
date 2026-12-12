@@ -1,0 +1,133 @@
+{
+  "id": "ssp-post-272-scholarship-to-weavers-children-nekar-vidyanidhi",
+  "name": "Scholarship to Weavers Children (Nekar Vidyanidhi)",
+  "name_kn": "ಮುಖ್ಯಮಂತ್ರಿ ನೇಕಾರ ವಿದ್ಯಾನಿಧಿ",
+  "description_kn": "ಮುಖ್ಯಮಂತ್ರಿ ನೇಕಾರ ವಿದ್ಯಾನಿಧಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Handlooms and Textiles",
+  "department_kn": "ಕೈಮಗ್ಗ ಮತ್ತು ಜವಳಿ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Financial assistance for children of weavers who are studying in Class 11 and above and have been promoted to the current academic year.",
+  "summary_kn": "11ನೇ ತರಗತಿ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ತರಗತಿಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಮತ್ತು ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ನೇಕಾರರ ಮಕ್ಕಳಿಗೆ ಆರ್ಥಿಕ ನೆರವು.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "weaver",
+      "source_text": "Parent's occupation: Must be a weaver"
+    },
+    {
+      "field": "receives_other_scholarship",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Students eligible under other schemes are not eligible"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Parent must have a Nekar Samman ID or Powerloom Worker ID.",
+      "description_kn": "ಪೋಷಕರು ನೇಕಾರ ಸಮ್ಮಾನ್ ಅಥವಾ ಪವರ್‌ಲೂಮ್ ವರ್ಕರ್ ಐಡಿಯನ್ನು ಹೊಂದಿರಬೇಕು.",
+      "source_text": "Parent must have Nekar Samman ID or Powerloom Worker ID",
+      "blocking": false
+    },
+    {
+      "description": "The student and parent details must be available in the KUTUMBA database.",
+      "description_kn": "ವಿವರಗಳು ಕುಟುಂಬ ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ ಲಭ್ಯವಿರಬೇಕು.",
+      "source_text": "details must be available in KUTUMBA database",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "All",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "All",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "All",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Parent's occupation",
+      "description_en": "Must be a weaver",
+      "name_kn": "ಪೋಷಕರ ಉದ್ಯೋಗ",
+      "description_kn": "ಪೋಷಕರು ನೇಕಾರರಾಗಿರಬೇಕು"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Parent must have Nekar Samman ID or Powerloom Worker ID and the details must be available in KUTUMBA database. Students eligible under other schemes are not eligible.",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ಪೋಷಕರು Nekar Samman or Powerloom Worker ಐಡಿ ಹೊಂದಿರಬೇಕು ಮತ್ತು ವಿವರಗಳು ಕುಟುಂಬ ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ ಲಭ್ಯವಿರಬೇಕು. ಇತರ ಯೋಜನೆಗಳ ಅಡಿಯಲ್ಲಿ ಅರ್ಹರಾಗಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಅರ್ಹರಲ್ಲ"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=272&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-272",
+  "academic_year": "2026-27",
+  "deadline": null,
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

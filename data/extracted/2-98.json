@@ -1,0 +1,44 @@
+{
+  "name": "Sandeepani Shishya Vetana",
+  "summary": "Post-matric scholarship for Brahmin students in Karnataka with family annual income below Rs. 8 lakhs.",
+  "summary_kn": "ರೂ. 8 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಾರ್ಷಿಕ ಆದಾಯ ಹೊಂದಿರುವ ಕರ್ನಾಟಕದ ಬ್ರಾಹ್ಮಣ ಸಮುದಾಯದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪೋಸ್ಟ್ ಮೆಟ್ರಿಕ್ ಶಿಷ್ಯವೇತನ.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ಶಿಷ್ಯವೇತನ",
+  "criteria": [
+    {
+      "field": "community",
+      "op": "eq",
+      "value": "brahmin",
+      "source_text": "Caste: Brahmin"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lt",
+      "value": 800000,
+      "source_text": "Family annual income: EWS Certificate with below Rs. 8 lakhs income"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "College Seat Type: All excluding Management quota and ComedK"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Promoted to current year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must possess an Economically Weaker Section (EWS) Certificate.",
+      "description_kn": "EWS (ಆರ್ಥಿಕವಾಗಿ ಹಿಂದುಳಿದ ವರ್ಗ) ಪ್ರಮಾಣಪತ್ರವನ್ನು ಹೊಂದಿರಬೇಕು.",
+      "source_text": "Family annual income: EWS Certificate with below Rs. 8 lakhs income"
+    }
+  ]
+}

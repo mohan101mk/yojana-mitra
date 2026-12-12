@@ -1,0 +1,101 @@
+{
+  "id": "ssp-post-353-scholarship-and-incentives-medical",
+  "name": "Scholarship and Incentives Medical",
+  "name_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಡಿಪ್ಲೋಮಾ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ಪ್ರೋತ್ಸಾಹಧನ",
+  "description_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಡಿಪ್ಲೋಮಾ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ಪ್ರೋತ್ಸಾಹಧನ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Medical Education",
+  "department_kn": "ವೈದ್ಯಕೀಯ ಶಿಕ್ಷಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Financial incentive for female students pursuing a Diploma in Nursing in colleges recognized by the Medical Education Department.",
+  "summary_kn": "ವೈದ್ಯಕೀಯ ಶಿಕ್ಷಣ ಇಲಾಖೆ ಸೂಚಿಸುವ ಕಾಲೇಜುಗಳಲ್ಲಿ ಡಿಪ್ಲೋಮಾ (ನರ್ಸಿಂಗ್) ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ನೀಡಲಾಗುವ ಪ್ರೋತ್ಸಾಹಧನ.",
+  "benefit": "Incentive",
+  "benefit_kn": "ಪ್ರೋತ್ಸಾಹಧನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "gender",
+      "op": "eq",
+      "value": "female",
+      "source_text": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಡಿಪ್ಲೋಮಾ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ಪ್ರೋತ್ಸಾಹಧನ"
+    },
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "diploma",
+      "source_text": "Students studying Diploma (Nursing)"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be studying in colleges defined by the Medical Education Department.",
+      "description_kn": "ವೈದ್ಯಕೀಯ ಶಿಕ್ಷಣ ಇಲಾಖೆ ಸೂಚಿಸುವ ಡಿಪ್ಲೋಮಾ ಕಾಲೇಜುಗಳು ಮಾತ್ರ",
+      "source_text": "Colleges defined by Medical Education Department",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Any",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "Any",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Students studying Diploma (Nursing)",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಡಿಪ್ಲೋಮಾ (ನರ್ಸಿಂಗ್) ನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಮಾತ್ರ"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Colleges defined by Medical Education Department",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ವೈದ್ಯಕೀಯ ಶಿಕ್ಷಣ ಇಲಾಖೆ ಸೂಚಿಸುವ ಡಿಪ್ಲೋಮಾ ಕಾಲೇಜುಗಳು ಮಾತ್ರ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "Any",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=353&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-353",
+  "academic_year": "2026-27",
+  "deadline": "2027-03-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Management & NRI Tuition Fee Reimbursement",
+  "summary": "Provides tuition fee reimbursement for Scheduled Caste (SC) students pursuing professional courses in private colleges under management, NRI, or private quotas with an annual family income of up to Rs. 10 lakhs.",
+  "summary_kn": "ಖಾಸಗಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಮೇನೇಜ್ಮೆಂಟ್, NRI ಅಥವಾ ಖಾಸಗಿ ಕೋಟಾದಡಿ ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ, ವಾರ್ಷಿಕ ಆದಾಯ ರೂ. 10 ಲಕ್ಷದೊಳಗಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ (SC) ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ ನೀಡಲಾಗುತ್ತದೆ.",
+  "benefit": "Tuition Fee Reimbursement",
+  "benefit_kn": "ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "sc",
+      "source_text": "Scheduled Caste"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 1000000,
+      "source_text": "<= Rs. 10 lakhs"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "private_unaided",
+      "source_text": "Private colleges"
+    },
+    {
+      "field": "admission_quota",
+      "op": "in",
+      "value": [
+        "management",
+        "comedk",
+        "nri"
+      ],
+      "source_text": "Management quota, NRI quota, Private Seat in Private College seat types of select courses"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Detained/ discontinued students are not eligible"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be admitted to a professional course.",
+      "description_kn": "ವೃತ್ತಿಪರ ಕೋರ್ಸ್ ಗಳಿಗೆ ಪ್ರವೇಶಾತಿ ಪಡೆದಿರಬೇಕು.",
+      "source_text": "Students admitted to professional courses"
+    }
+  ]
+}

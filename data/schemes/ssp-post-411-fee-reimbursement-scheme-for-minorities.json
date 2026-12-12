@@ -1,0 +1,147 @@
+{
+  "id": "ssp-post-411-fee-reimbursement-scheme-for-minorities",
+  "name": "Fee Reimbursement scheme for Minorities",
+  "name_kn": "ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "description_kn": "ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Minority welfare",
+  "department_kn": "ಅಲ್ಪಸಂಖ್ಯಾತರ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Provides fee reimbursement for minority students pursuing Postmatric or MCM courses who secured more than 50% marks in the previous year.",
+  "summary_kn": "ಹಿಂದಿನ ವರ್ಷದ ಪರೀಕ್ಷೆಯಲ್ಲಿ 50% ಕ್ಕಿಂತ ಹೆಚ್ಚು ಅಂಕ ಪಡೆದು ಪೋಸ್ಟ್‌ಮೆಟ್ರಿಕ್ ಅಥವಾ MCM ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ ಒದಗಿಸಲಾಗುತ್ತದೆ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Listed on SSP under Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "religion",
+      "op": "in",
+      "value": [
+        "muslim",
+        "christian",
+        "sikh",
+        "buddhist",
+        "jain",
+        "parsi"
+      ],
+      "source_text": "Minority students"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "marks_percentage",
+      "op": "gt",
+      "value": 50,
+      "source_text": "More than 50% in previous year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Family annual income must be <= Rs. 2.5 lakhs for students in MCM courses, and <= Rs. 2 lakhs for students in Postmatric Scholarship courses.",
+      "description_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ: MCM ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ 2.5 ಲಕ್ಷ ರೂ. ಮತ್ತು ಪೋಸ್ಟ್‌ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ 2 ಲಕ್ಷ ರೂ.",
+      "source_text": "<= 2.5 lakhs for students studying in MCM courses and <=Rs. 2 lakhs for students studying Postmatric Scholarship courses",
+      "blocking": false
+    },
+    {
+      "description": "Excludes internship courses.",
+      "description_kn": "internship ಕೋರ್ಸ್ ಗಳನ್ನು ಹೊರತುಪಡಿಸಿ ಎಲ್ಲಾ ಕೋರ್ಸ್ ಗಳು",
+      "source_text": "All excluding internship courses",
+      "blocking": false
+    },
+    {
+      "description": "Excludes students studying in KSOU and residential colleges.",
+      "description_kn": "KSOU ಮತ್ತು ವಸತಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ",
+      "source_text": "All except KSOU & residential colleges",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Minority students",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಅಲ್ಪಸಂಖ್ಯಾತರು"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<= 2.5 lakhs for students studying in MCM courses and <=Rs. 2 lakhs for students studying Postmatric Scholarship courses",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "MCM ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ 2.5 ಲಕ್ಷ ರೂ. ಮತ್ತು ಪೋಸ್ಟ್‌ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ 2 ಲಕ್ಷ ರೂ."
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "All excluding internship courses",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "internship ಕೋರ್ಸ್ ಗಳನ್ನು ಹೊರತುಪಡಿಸಿ ಎಲ್ಲಾ ಕೋರ್ಸ್ ಗಳು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All except KSOU & residential colleges",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "KSOU ಮತ್ತು ವಸತಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "Not applicable",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ"
+    },
+    {
+      "name_en": "Previous year percentage",
+      "description_en": "More than 50% in previous year",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶೇಕಡ ಅಂಕ",
+      "description_kn": "ಹಿಂದಿನ ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ 50% ಗೂ ಹೆಚ್ಚು ಅಂಕ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=411&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-411",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-30",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

@@ -1,0 +1,186 @@
+{
+  "id": "ssp-post-320-fee-reimbursement-for-arya-vysya-community",
+  "name": "Fee Reimbursement for Arya Vysya Community",
+  "name_kn": "ಆರ್ಯ ವೈಶ್ಯ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "description_kn": "ಆರ್ಯ ವೈಶ್ಯ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Karnataka Arya Vysya Community Development Corporation",
+  "department_kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಆರ್ಯ ವೈಶ್ಯ ಸಮುದಾಯ ಅಭಿವೃದ್ಧಿ ನಿಗಮ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Fee reimbursement for students from the Arya Vysya community with a family income up to Rs. 1 lakh who are pursuing post-matric courses and have secured minimum required marks.",
+  "summary_kn": "ವಾರ್ಷಿಕ ಆದಾಯ 1 ಲಕ್ಷ ರೂ. ಒಳಗಿರುವ ಆರ್ಯ ವೈಶ್ಯ ಸಮುದಾಯದ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ ಸೌಲಭ್ಯ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "community",
+      "op": "eq",
+      "value": "arya_vysya",
+      "source_text": "Students belonging to Arya Vysya community"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 100000,
+      "source_text": "Family annual income: <= Rs. 1 lakhs"
+    },
+    {
+      "field": "is_evening_or_distance_course",
+      "op": "is_false",
+      "value": null,
+      "source_text": "All except evening college and KSOU admitted students"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "Excluding students admitted through Management, ComedK, Pvt seat in Pvt college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to current year"
+    },
+    {
+      "field": "is_year_repeater",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Year repeater (Detained/Discontinued): Not eligible"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Postmatric (Class 11 and above)"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "has_disability",
+        "op": "is_true",
+        "value": null,
+        "source_text": "50% & above for Specially abled students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 50,
+        "source_text": "50% & above for Specially abled students"
+      }
+    ],
+    [
+      {
+        "field": "has_disability",
+        "op": "is_false",
+        "value": null,
+        "source_text": "60% and above for other students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 60,
+        "source_text": "60% and above for other students"
+      }
+    ]
+  ],
+  "fuzzy_criteria": [
+    {
+      "description": "Only 2 boy children per family are eligible (no limit on girl child)",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಮಿತಿಯಿಲ್ಲ)",
+      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate",
+    "udid"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Students belonging to Arya Vysya community",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಆರ್ಯ ವೈಶ್ಯ ವರ್ಗಕ್ಕೆ ಸೇರಿರುವ ಮಕ್ಕಳು"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<= Rs. 1 lakhs with EWS or Form-G Caste and income certificate",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<= Rs. 1 lakhs - EWS ಅಥವಾ ಫಾರಂ G ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಹೊಂದಿರಬೇಕು"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "All",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All except evening college and KSOU admitted students",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "KSOU ಮತ್ತು ಸಂಜೆ ಕಾಲೇಜಿನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "Excluding students admitted through Management, ComedK, Pvt seat in Pvt college, Students in KSOU and Evening colleges",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಮೇನೇಜ್ಮೆಂಟ್, ComedK, ಪ್ರೈವೇಟ್ ಕಾಲೇಜಿನಲ್ಲಿ ಪ್ರೈವೇಟ್ ಸೀಟ್ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು, KSOU ಮತ್ತು ಸಂಜೆ ಕಾಲೇಜಿನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to current year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Year repeater (Detained/Discontinued)",
+      "description_en": "Not eligible",
+      "name_kn": "ವರ್ಷದಲ್ಲಿ ಪುನರಾವರ್ತನೆ/ ವ್ಯಾಸಂಗದಲ್ಲಿ ತಡಕು",
+      "description_kn": "ಅರ್ಹತೆ ಇಲ್ಲ"
+    },
+    {
+      "name_en": "Sibling criteria",
+      "description_en": "Only 2 boy children per family are eligible (no limit on girl child)",
+      "name_kn": "ಒಡಹುಟ್ಟಿದವರ ಮಾನದಂಡ",
+      "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳು ಮಾತ್ರ ಅರ್ಹರು (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಮಿತಿಯಿಲ್ಲ)"
+    },
+    {
+      "name_en": "Previous year percentage",
+      "description_en": "50% & above for Specially abled students and 60% and above for other students",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶೇಕಡ ಅಂಕ",
+      "description_kn": "ವಿಶೇಷ ಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳು ಕನಿಷ್ಠ 50% ಪಡೆದಿರಬೇಕು ಹಾಗು ಇತರ ವಿದ್ಯಾರ್ಥಿಗಳು ಕನಿಷ್ಠ 60% ಪಡೆದಿರಬೇಕು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=320&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-320",
+  "academic_year": "2026-27",
+  "deadline": "2027-01-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

@@ -53,12 +53,14 @@
     {
       "description": "Student must be studying in a university main campus or constituent college only.",
       "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಮುಖ್ಯ ಆವರಣ ಅಥವಾ ಘಟಕ ಕಾಲೇಜುಗಳಲ್ಲಿ ಮಾತ್ರ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
-      "source_text": "College Type: Main campus and Constituent colleges only"
+      "source_text": "College Type: Main campus and Constituent colleges only",
+      "blocking": false
     },
     {
       "description": "Student must be pursuing a full-time Ph.D course.",
       "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೂರ್ಣಕಾಲಿಕ Ph.D ಕೋರ್ಸ್ ಅನ್ನು ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
-      "source_text": "Any other condition: Student must be pursuing full time Ph.D course"
+      "source_text": "Any other condition: Student must be pursuing full time Ph.D course",
+      "blocking": false
     }
   ],
   "documents": [

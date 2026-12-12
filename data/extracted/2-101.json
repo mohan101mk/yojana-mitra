@@ -1,0 +1,47 @@
+{
+  "name": "PrathibhaPuraskara (Free Fee) Scheme",
+  "summary": "Provides free fee benefits for students pursuing B.E, B.Tech, or B.Arch through KEA quota who passed PUC from a government or aided college with at least 80% marks.",
+  "summary_kn": "ಸರ್ಕಾರಿ ಅಥವಾ ಅನುದಾನಿತ ಕಾಲೇಜಿನಲ್ಲಿ ಪಿಯುಸಿ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಕನಿಷ್ಠ 80% ಅಂಕ ಪಡೆದು KEA ಮೂಲಕ B.E, B.Tech ಅಥವಾ B.Arch ಕೋರ್ಸ್‌ಗೆ ಪ್ರವೇಶ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ಶುಲ್ಕ ಸೌಲಭ್ಯ.",
+  "benefit": "Free Fee",
+  "benefit_kn": "ಉಚಿತ ಶುಲ್ಕ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "ug",
+      "source_text": "B.E, B.Tech and B.Arch"
+    },
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "engineering",
+      "source_text": "B.E, B.Tech and B.Arch"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Admission through KEA only"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "marks_percentage",
+      "op": "gte",
+      "value": 80,
+      "source_text": "Completed PUC in Govt or Aided college with minimum marks of 80%"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have completed PUC in a Government or Aided college.",
+      "description_kn": "ಸರ್ಕಾರಿ ಅಥವಾ ಅನುದಾನಿತ ಕಾಲೇಜಿನಲ್ಲಿ PUC ಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿರಬೇಕು.",
+      "source_text": "Completed PUC in Govt or Aided college with minimum marks of 80%"
+    }
+  ]
+}

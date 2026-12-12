@@ -1,0 +1,54 @@
+{
+  "name": "Scholarship to Weavers Children (Nekar Vidyanidhi)",
+  "summary": "Financial assistance for children of weavers who are studying in Class 11 and above and have been promoted to the current academic year.",
+  "summary_kn": "11ನೇ ತರಗತಿ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ತರಗತಿಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಮತ್ತು ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ನೇಕಾರರ ಮಕ್ಕಳಿಗೆ ಆರ್ಥಿಕ ನೆರವು.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "weaver",
+      "source_text": "Parent's occupation: Must be a weaver"
+    },
+    {
+      "field": "receives_other_scholarship",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Students eligible under other schemes are not eligible"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Parent must have a Nekar Samman ID or Powerloom Worker ID.",
+      "description_kn": "ಪೋಷಕರು ನೇಕಾರ ಸಮ್ಮಾನ್ ಅಥವಾ ಪವರ್‌ಲೂಮ್ ವರ್ಕರ್ ಐಡಿಯನ್ನು ಹೊಂದಿರಬೇಕು.",
+      "source_text": "Parent must have Nekar Samman ID or Powerloom Worker ID"
+    },
+    {
+      "description": "The student and parent details must be available in the KUTUMBA database.",
+      "description_kn": "ವಿವರಗಳು ಕುಟುಂಬ ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ ಲಭ್ಯವಿರಬೇಕು.",
+      "source_text": "details must be available in KUTUMBA database"
+    }
+  ]
+}

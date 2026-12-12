@@ -32,6 +32,8 @@ from core.schemas import (
     PRE_MATRIC_LEVELS,
     Criterion,
     FuzzyCriterion,
+    MINORITY_RELIGIONS,
+    OBC_CATEGORIES,
     Op,
     Profile,
     Scheme,
@@ -138,26 +140,106 @@ def build_prompt(s: SSPScheme, rows_en: list[dict], rows_kn: list[dict], descrip
     )
 
 
-def check_quotes(ex: Extraction, rows_en: list[dict]) -> tuple[Extraction, list[str]]:
-    """Drop rules whose source_text isn't in the official English rows."""
-    corpus = _norm_text(" ".join(f"{r['EligibilityName']}: {r['EligibilityDescription']}" for r in rows_en))
+def check_quotes(ex: Extraction, corpus_parts: list[str]) -> tuple[Extraction, list[str]]:
+    """Every rule must quote the official text (English or Kannada rows, or the
+    scheme's own name). A rule whose quote can't be found is not deleted:
+    deleting a rule makes a scheme easier to qualify for, so it becomes a
+    condition the student confirms instead. Validation only ever tightens."""
+    corpus = _norm_text(" ".join(corpus_parts))
     issues: list[str] = []
+    demoted: list[FuzzyCriterion] = []
 
-    def ok(c: Criterion | FuzzyCriterion) -> bool:
-        if _norm_text(c.source_text) in corpus:
-            return True
-        issues.append(f"dropped rule, quote not in source: {c.source_text!r}")
-        return False
+    def found(c: Criterion | FuzzyCriterion) -> bool:
+        return _norm_text(c.source_text) in corpus
 
-    groups = [[c for c in g if ok(c)] for g in ex.alternatives]
-    if any(len(g) != len(og) for g, og in zip(groups, ex.alternatives)):
-        issues.append("an alternative group lost rules; alternatives dropped entirely for safety")
+    def demote(c: Criterion) -> None:
+        issues.append(f"quote not in source, kept as a condition to confirm: {c.source_text!r}")
+        demoted.append(FuzzyCriterion(description=c.source_text, source_text=c.source_text))
+
+    criteria = []
+    for c in ex.criteria:
+        if found(c):
+            criteria.append(c)
+        else:
+            demote(c)
+    groups = ex.alternatives
+    if any(not found(c) for g in groups for c in g):
+        issues.append("an alternative group has an unquoted rule; all alternatives kept as one condition to confirm")
+        text = " OR ".join(" and ".join(c.source_text for c in g) for g in groups)
+        demoted.append(FuzzyCriterion(description=text, source_text=text))
         groups = []
-    return ex.model_copy(update={
-        "criteria": [c for c in ex.criteria if ok(c)],
-        "alternatives": groups,
-        "fuzzy_criteria": [f for f in ex.fuzzy_criteria if ok(f)],
-    }), issues
+    fuzzy = []
+    for f in ex.fuzzy_criteria:
+        if not found(f):
+            issues.append(f"fuzzy quote not in source (kept): {f.source_text!r}")
+        fuzzy.append(f)
+    return ex.model_copy(update={"criteria": criteria, "alternatives": groups, "fuzzy_criteria": [*fuzzy, *demoted]}), issues
+
+
+# A scheme named for a group must check membership of that group. If the
+# extraction has no rule on the matching fields, the guard adds one, quoting
+# the scheme's official name: a real field check where the profile has a field
+# for it (so the clarifier can ask), otherwise a condition to confirm. Either
+# way the scheme can never come back "eligible" for everyone.
+def _rule(field: str, op: Op, value=None) -> dict:
+    return {"field": field, "op": op, "value": value}
+
+
+TARGET_GROUPS: list[tuple[str, set[str], dict | None]] = [
+    (r"disab|differently[- ]abled|handicap", {"has_disability", "disability_percentage"}, _rule("has_disability", Op.IS_TRUE)),
+    (r"\bHIV\b|lepros|leprasy", set(), None),
+    (r"defen[cs]e|ex-?servicem", {"parent_occupation"}, _rule("parent_occupation", Op.EQ, "defence")),
+    (r"weaver|nekar", {"parent_occupation"}, _rule("parent_occupation", Op.EQ, "weaver")),
+    (r"fisher|meenugar", {"parent_occupation"}, _rule("parent_occupation", Op.EQ, "fisherman")),
+    (r"construction worker", {"parent_occupation"}, _rule("parent_occupation", Op.EQ, "registered_construction_worker")),
+    (r"taxi", {"parent_occupation"}, _rule("parent_occupation", Op.EQ, "taxi_driver")),
+    (r"agri(?:cultur\w*)? labour", {"parent_occupation"}, _rule("parent_occupation", Op.EQ, "agricultural_labourer")),
+    (r"raith|farmer", {"parent_occupation"}, _rule("parent_occupation", Op.IN, ["farmer", "agricultural_labourer"])),
+    (r"unclean", {"parent_occupation"}, _rule("parent_occupation", Op.EQ, "unclean_occupation")),
+    (r"minorit", {"religion"}, _rule("religion", Op.IN, [r.value for r in MINORITY_RELIGIONS])),
+    (r"scheduled caste", {"karnataka_category", "social_category"}, _rule("karnataka_category", Op.EQ, "sc")),
+    (r"scheduled tribe", {"karnataka_category", "social_category"}, _rule("karnataka_category", Op.EQ, "st")),
+    (r"SC ?/ ?ST|SCST", {"karnataka_category", "social_category"}, _rule("karnataka_category", Op.IN, ["sc", "st"])),
+    (r"\bOBC\b|backward|\bBCWD\b", {"karnataka_category", "social_category"},
+     _rule("karnataka_category", Op.IN, [c.value for c in OBC_CATEGORIES])),
+    (r"NT ?/ ?SNT|nomadic", {"is_nt_snt"}, _rule("is_nt_snt", Op.IS_TRUE)),
+    (r"\bgirls?\b|kasturba", {"gender"}, _rule("gender", Op.EQ, "female")),
+    (r"arya vysya", {"community"}, _rule("community", Op.EQ, "arya_vysya")),
+    (r"brahmin", {"community"}, _rule("community", Op.EQ, "brahmin")),
+    (r"sainik", set(), None),
+    (r"sanskrit|sankrit", set(), None),
+    (r"junior technical school", set(), None),
+    (r"\bEWS\b|economically weaker", set(), None),
+]
+
+
+def mark_blocking(fuzzy: list[FuzzyCriterion]) -> list[FuzzyCriterion]:
+    """A condition that states membership of a group no field can check
+    (HIV-affected, Sainik school, EWS...) blocks "eligible" until confirmed."""
+    no_field = [p for p, _, rule in TARGET_GROUPS if rule is None]
+    return [f.model_copy(update={"blocking": True}) if any(re.search(p, f.description, re.I) for p in no_field) else f
+            for f in fuzzy]
+
+
+def target_guard(name: str, name_kn: str | None, ex: Extraction) -> tuple[list[Criterion], list[FuzzyCriterion], list[str]]:
+    used = {c.field for c in [*ex.criteria, *(c for g in ex.alternatives for c in g)]}
+    fuzzy_text = " ".join(f.description + " " + f.source_text for f in ex.fuzzy_criteria)
+    for pattern, fields, rule in TARGET_GROUPS:
+        if not re.search(pattern, name, re.I):
+            continue
+        if fields & used:
+            return [], [], []
+        if rule is not None:
+            return [Criterion(**rule, source_text=name)], [], [f"no rule on {sorted(fields)} though named for that group; added {rule['field']} {rule['op'].value} {rule['value']}"]
+        if re.search(pattern, fuzzy_text, re.I):
+            return [], [], []  # an extracted condition names the group; mark_blocking makes it block
+        return [], [FuzzyCriterion(
+            description=f"This scheme is only for: {name}",
+            description_kn=f"ಈ ಯೋಜನೆ ಇವರಿಗೆ ಮಾತ್ರ: {name_kn}" if name_kn else None,
+            source_text=name,
+            blocking=True,
+        )], [f"named for a group with no field ({pattern}); added a condition to confirm"]
+    return [], [], []
 
 
 def level_rule(s: SSPScheme, ex: Extraction) -> list[Criterion]:
@@ -208,11 +290,16 @@ async def extract_one(llm: LLM, s: SSPScheme, kn: dict, deadlines: dict, force: 
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_text(ex.model_dump_json(indent=2), encoding="utf-8")
 
-    ex, issues = check_quotes(ex, rows_en)
+    listed = "Prematric (Class 1 to 10)" if s.level == "pre_matric" else "Postmatric (Class 11 and above)"
+    corpus = [s.name, listed, description_kn or "", *(f"{r['EligibilityName']}: {r['EligibilityDescription']}" for r in [*rows_en, *rows_kn])]
+    ex, issues = check_quotes(ex, corpus)
+    guard_rules, guard_fuzzy, guard_issues = target_guard(s.name, description_kn, ex)
+    issues += guard_issues
+    ex = ex.model_copy(update={"criteria": [*ex.criteria, *guard_rules],
+                               "fuzzy_criteria": mark_blocking([*ex.fuzzy_criteria, *guard_fuzzy])})
     criteria = [*level_rule(s, ex), *ex.criteria]
     rules = [*criteria, *(c for g in ex.alternatives for c in g)]
     deadline = deadlines.get((s.level, s.department))
-    by_name_kn = {r["EligibilityName"]: r for r in rows_kn}
     source_rows = [
         SourceRow(
             name_en=r["EligibilityName"],
@@ -222,7 +309,6 @@ async def extract_one(llm: LLM, s: SSPScheme, kn: dict, deadlines: dict, force: 
         )
         for i, r in enumerate(rows_en)
     ]
-    del by_name_kn
     scheme = Scheme(
         id=f"ssp-{'pre' if s.level == 'pre_matric' else 'post'}-{s.scheme_id}-{slugify(ex.name)}",
         name=ex.name,

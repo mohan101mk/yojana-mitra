@@ -1,0 +1,125 @@
+{
+  "id": "ssp-post-35-postmatric-scholarships-for-defense-students",
+  "name": "Postmatric scholarships for Defense students",
+  "name_kn": "ರಕ್ಷಣಾ ಸಿಬ್ಬಂದಿಯ ಮಕ್ಕಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "description_kn": "ರಕ್ಷಣಾ ಸಿಬ್ಬಂದಿಯ ಮಕ್ಕಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of Technical Education",
+  "department_kn": "ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Fee reimbursement for children of commissioned defense officers pursuing Polytechnic Diploma, BE, BTech, or BArch courses.",
+  "summary_kn": "ರಕ್ಷಣಾ ಪಡೆಯಲ್ಲಿ ನಿಯೋಜಿತ ಅಧಿಕಾರಿಯಾಗಿರುವ ಪೋಷಕರ ಡಿಪ್ಲೋಮಾ, BE, BTech, BArch ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ಮಕ್ಕಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "diploma",
+        "ug"
+      ],
+      "source_text": "Diploma in Polytechnic, BE, BTech, BArch"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "All excluding Management quota and ComedK"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "defence",
+      "source_text": "Commissioned officers in defense"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must upload parent's defense certificate",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೋಷಕರ ರಕ್ಷಣಾ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು",
+      "source_text": "Student must upload parent's defense certificate",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Any",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "Any",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Diploma in Polytechnic, BE, BTech, BArch",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಡಿಪ್ಲೋಮಾ ಪಾಲಿಟೆಕ್ನಿಕ್, BE, B.Tech, BArch, ಕೋರ್ಸ್ ಗಳು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "Any",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಯಾವುದಾದರೂ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All excluding Management quota and ComedK",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಮೇನೇಜ್ಮೆಂಟ್ ಮತ್ತು ComedK ಮೂಲಕ ಪ್ರವೇಶಾತಿ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Parent's occupation",
+      "description_en": "Commissioned officers in defense",
+      "name_kn": "ಪೋಷಕರ ಉದ್ಯೋಗ",
+      "description_kn": "ರಕ್ಷಣಾ ವಿಭಾಗದಲ್ಲಿ ನಿಯೋಜಿತ ಅಧಿಕಾರಿಗಳು"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Student must upload parent's defense certificate",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೋಷಕರ ರಕ್ಷಣಾ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=35&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-35",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

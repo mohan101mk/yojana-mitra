@@ -1,0 +1,67 @@
+{
+  "name": "Pradhan Mantri Yashasvi Pre-Matric Scholarship for OBC Students",
+  "summary": "Scholarship for merit students from OBC categories (2A, 3A, 3B, and Cat-1 excluding NTSNT) studying in classes 9 and 10 in government schools with a family income up to ₹2.5 lakhs.",
+  "summary_kn": "2.5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ಆದಾಯವಿರುವ, ಸರ್ಕಾರಿ ಶಾಲೆಗಳಲ್ಲಿ 9 ಮತ್ತು 10ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ಹಿಂದುಳಿದ ವರ್ಗಗಳ (2A, 3A, 3B ಮತ್ತು ಪ್ರವರ್ಗ-1) ಮೆರಿಟ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೀಡಲಾಗುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "in",
+      "value": [
+        "cat_1",
+        "cat_2a",
+        "cat_3a",
+        "cat_3b"
+      ],
+      "source_text": "2A, 3A, 3B & CAT-1"
+    },
+    {
+      "field": "is_nt_snt",
+      "op": "is_false",
+      "value": null,
+      "source_text": "excluding NTSNT"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "<=2.5 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_9",
+        "class_10"
+      ],
+      "source_text": "Class 9 & 10"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Students studying in Government Schools"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    },
+    {
+      "field": "residence",
+      "op": "eq",
+      "value": "day_scholar",
+      "source_text": "Dayscholar"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have obtained A+, A, B+, B, C+, or C grade in the previous year.",
+      "description_kn": "ಹಿಂದಿನ ವರ್ಷದಲ್ಲಿ A+, A, B+, B, C+ ಅಥವಾ C ಶ್ರೇಣಿಯನ್ನು ಪಡೆದಿರಬೇಕು.",
+      "source_text": "Students who obtained A+, A, B+, B, C+ & C grades"
+    }
+  ]
+}

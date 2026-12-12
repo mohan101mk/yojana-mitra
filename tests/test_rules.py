@@ -143,3 +143,14 @@ def test_fetcher_waits_between_requests_to_same_host():
     f.get("https://ssp.karnataka.gov.in/a")
     f.get("https://ssp.karnataka.gov.in/b")
     assert len(waits) == 1 and waits[0] > 4
+
+
+def test_blocking_condition_keeps_needs_info_until_confirmed():
+    from core.schemas import CriterionStatus, FuzzyCriterion, FuzzyResult, SchemeVerdict
+    cond = FuzzyCriterion(description="Child of HIV-affected parents", source_text="x", blocking=True)
+    unknown = SchemeVerdict.from_results("s", [], [FuzzyResult(criterion=cond, status=CriterionStatus.UNKNOWN)])
+    assert unknown.status.value == "needs_info"
+    confirmed = SchemeVerdict.from_results("s", [], [FuzzyResult(criterion=cond, status=CriterionStatus.PASS)])
+    assert confirmed.status.value == "eligible"
+    soft = FuzzyCriterion(description="Must have a FRUITS ID", source_text="y")
+    assert SchemeVerdict.from_results("s", [], [FuzzyResult(criterion=soft, status=CriterionStatus.UNKNOWN)]).status.value == "eligible"

@@ -1,0 +1,87 @@
+{
+  "name": "C V Raman Scholarship",
+  "summary": "A scholarship for BSc students in government colleges who have opted for specific science subjects and met the required marks in PUC.",
+  "summary_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ವಿಜ್ಞಾನ ವಿಷಯಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿರುವ ಮತ್ತು ಪಿಯುಸಿಯಲ್ಲಿ ನಿಗದಿತ ಅಂಕಗಳನ್ನು ಪಡೆದಿರುವ ಬಿಎಸ್‌ಸಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೀಡಲಾಗುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "ug",
+      "source_text": "Students studying BSc"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government colleges"
+    },
+    {
+      "field": "is_evening_or_distance_course",
+      "op": "is_false",
+      "value": null,
+      "source_text": "excluding ... KSOU"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government seat in Government college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "karnataka_category",
+        "op": "in",
+        "value": [
+          "sc",
+          "st"
+        ],
+        "source_text": "Completed PUC with 60% marks by SC/ ST students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 60,
+        "source_text": "Completed PUC with 60% marks by SC/ ST students"
+      }
+    ],
+    [
+      {
+        "field": "karnataka_category",
+        "op": "not_in",
+        "value": [
+          "sc",
+          "st"
+        ],
+        "source_text": "65% by other category students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 65,
+        "source_text": "65% by other category students"
+      }
+    ]
+  ],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have opted for at least 2 subjects from Physics, Chemistry, Maths, Botany, Zoology, and Geology in BSc.",
+      "description_kn": "ಭೌತಶಾಸ್ತ್ರ, ರಸಾಯನಶಾಸ್ತ್ರ, ಗಣಿತ, ಸಸ್ಯಶಾಸ್ತ್ರ, ಪ್ರಾಣಿಶಾಸ್ತ್ರ ಮತ್ತು ಭೂವಿಜ್ಞಾನ ವಿಷಯಗಳ ಪೈಕಿ 2 ವಿಷಯಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿರುವ BSc ವಿದ್ಯಾರ್ಥಿಗಳು",
+      "source_text": "opted 2 subjects from Physics, Chemistry, Maths, Botany, Zoology, and Geology"
+    },
+    {
+      "description": "Excluding university main campus colleges.",
+      "description_kn": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಕಾಲೇಜು ಹೊರತು ಪಡಿಸಿ",
+      "source_text": "excluding main campus"
+    }
+  ]
+}

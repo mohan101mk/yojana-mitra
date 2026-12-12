@@ -1,0 +1,44 @@
+{
+  "name": "Pre-Matric Scholarship for ST Students (Classes 1-8)",
+  "summary": "A scholarship for Scheduled Tribe students in classes 1 to 8 with a family income up to ₹6 lakhs who have been promoted to the current year.",
+  "summary_kn": "6 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಾರ್ಷಿಕ ಆದಾಯ ಹೊಂದಿರುವ ಮತ್ತು ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ 1 ರಿಂದ 8 ನೇ ತರಗತಿಯ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "st",
+      "source_text": "Caste/Category: Schedule Tribe"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 600000,
+      "source_text": "Family annual income: <=6 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_1",
+        "class_2",
+        "class_3",
+        "class_4",
+        "class_5",
+        "class_6",
+        "class_7",
+        "class_8"
+      ],
+      "source_text": "Class: Class 1-8 students"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": []
+}

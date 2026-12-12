@@ -1,0 +1,35 @@
+{
+  "name": "Scholarship and Incentives Medical",
+  "summary": "Financial incentive for female students pursuing a Diploma in Nursing in colleges recognized by the Medical Education Department.",
+  "summary_kn": "ವೈದ್ಯಕೀಯ ಶಿಕ್ಷಣ ಇಲಾಖೆ ಸೂಚಿಸುವ ಕಾಲೇಜುಗಳಲ್ಲಿ ಡಿಪ್ಲೋಮಾ (ನರ್ಸಿಂಗ್) ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ನೀಡಲಾಗುವ ಪ್ರೋತ್ಸಾಹಧನ.",
+  "benefit": "Incentive",
+  "benefit_kn": "ಪ್ರೋತ್ಸಾಹಧನ",
+  "criteria": [
+    {
+      "field": "gender",
+      "op": "eq",
+      "value": "female",
+      "source_text": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಡಿಪ್ಲೋಮಾ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ಪ್ರೋತ್ಸಾಹಧನ"
+    },
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "diploma",
+      "source_text": "Students studying Diploma (Nursing)"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must be studying in colleges defined by the Medical Education Department.",
+      "description_kn": "ವೈದ್ಯಕೀಯ ಶಿಕ್ಷಣ ಇಲಾಖೆ ಸೂಚಿಸುವ ಡಿಪ್ಲೋಮಾ ಕಾಲೇಜುಗಳು ಮಾತ್ರ",
+      "source_text": "Colleges defined by Medical Education Department"
+    }
+  ]
+}

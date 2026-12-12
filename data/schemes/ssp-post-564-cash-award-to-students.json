@@ -1,0 +1,107 @@
+{
+  "id": "ssp-post-564-cash-award-to-students",
+  "name": "Cash Award to Students",
+  "name_kn": "10 ನೇ ತರಗತಿಯಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಅಂಕ ಪಡೆದವರಿಗೆ ನಗದು ಬಹುಮಾನ",
+  "description_kn": "10 ನೇ ತರಗತಿಯಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಅಂಕ ಪಡೆದವರಿಗೆ ನಗದು ಬಹುಮಾನ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Department of School Education and Literacy",
+  "department_kn": "ಶಾಲಾ ಶಿಕ್ಷಣ ಮತ್ತು ಸಾಕ್ಷರತೆ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "A cash award for students who are currently in Class 11 and were toppers in their taluk or district in the SSLC (Class 10) examinations in Karnataka.",
+  "summary_kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಪರೀಕ್ಷೆಯಲ್ಲಿ ತಾಲೂಕು ಅಥವಾ ಜಿಲ್ಲಾ ಮಟ್ಟದಲ್ಲಿ ಅಗ್ರಸ್ಥಾನ ಪಡೆದು ಪ್ರಸ್ತುತ 11ನೇ ತರಗತಿಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೀಡಲಾಗುವ ನಗದು ಬಹುಮಾನ.",
+  "benefit": "Cash Award",
+  "benefit_kn": "ನಗದು ಬಹುಮಾನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "puc_1",
+      "source_text": "Presently studying in Class 11 only"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have completed SSLC in Karnataka and be a topper in the taluk or district.",
+      "description_kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ (SSLC) ಪೂರ್ಣಗೊಳಿಸಿರಬೇಕು ಮತ್ತು ತಾಲೂಕು ಅಥವಾ ಜಿಲ್ಲಾ ಮಟ್ಟದಲ್ಲಿ ಅಗ್ರಸ್ಥಾನವನ್ನು (ಟಾಪರ್) ಪಡೆದಿರಬೇಕು.",
+      "source_text": "Completed SSLC in Karnataka and must be a topper in the taluk/ district",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "All",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "All",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "Presently studying in Class 11 only",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷದಲ್ಲಿ 11 ನೇ ತರಗತಿಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to present year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    },
+    {
+      "name_en": "Previous year percentage",
+      "description_en": "Completed SSLC in Karnataka and must be a topper in the taluk/ district",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶೇಕಡ ಅಂಕ",
+      "description_kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ (SSLC) ಪೂರ್ಣಗೊಳಿಸಿರಬೇಕು ಮತ್ತು ತಾಲೂಕು ಅಥವಾ ಜಿಲ್ಲಾ ಮಟ್ಟದಲ್ಲಿ ಅಗ್ರಸ್ಥಾನವನ್ನು (ಟಾಪರ್) ಪಡೆದಿರಬೇಕು."
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "Top-up scheme: Students are eligible even if eligible under other scholarship schemes",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ಟಾಪ್-ಅಪ್ ಯೋಜನೆ: ವಿದ್ಯಾರ್ಥಿಗಳು ಇತರೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆಗಳ ಅಡಿಯಲ್ಲಿ ಅರ್ಹರಾಗಿದ್ದರೂ ಸಹ ಅರ್ಹರು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=564&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-564",
+  "academic_year": "2026-27",
+  "deadline": null,
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

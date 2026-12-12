@@ -1,0 +1,62 @@
+{
+  "name": "Girls Fee Reimbursement",
+  "summary": "Fee reimbursement for female students pursuing general UG and PG degrees in government colleges.",
+  "summary_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಸಾಮಾನ್ಯ ಪದವಿ ಮತ್ತು ಸ್ನಾತಕೋತ್ತರ ಪದವಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "gender",
+      "op": "eq",
+      "value": "female",
+      "source_text": "Girls Fee Reimbursment"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "ug",
+        "pg"
+      ],
+      "source_text": "UG and PG general degree courses"
+    },
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "general",
+      "source_text": "general degree courses"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government colleges"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government seat in Government college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "receives_other_scholarship",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Not eligible under the scheme if eligible under other welfare department schemes"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "The college must not be a university main campus or a constituent college.",
+      "description_kn": "ಕಾಲೇಜು ವಿಶ್ವವಿದ್ಯಾಲಯದ ಮುಖ್ಯ ಆವರಣ ಅಥವಾ ಘಟಕ ಕಾಲೇಜು ಆಗಿರಬಾರದು.",
+      "source_text": "excluding main campus and constituent colleges"
+    }
+  ]
+}

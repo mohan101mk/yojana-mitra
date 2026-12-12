@@ -1,0 +1,126 @@
+{
+  "id": "ssp-post-98-sandeepani-shishya-vetana",
+  "name": "Sandeepani Shishya Vetana",
+  "name_kn": "ಸಂದೀಪಾಣಿ ಶಿಷ್ಯ ವೇತನ",
+  "description_kn": "ಸಂದೀಪಾಣಿ ಶಿಷ್ಯ ವೇತನ",
+  "level": "state",
+  "study_level": "post_matric",
+  "department": "Karnataka State Brahmin Development Board",
+  "department_kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಬ್ರಾಹ್ಮಣ ಅಭಿವೃದ್ಧಿ ಮಂಡಳಿ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Post-matric scholarship for Brahmin students in Karnataka with family annual income below Rs. 8 lakhs.",
+  "summary_kn": "ರೂ. 8 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಾರ್ಷಿಕ ಆದಾಯ ಹೊಂದಿರುವ ಕರ್ನಾಟಕದ ಬ್ರಾಹ್ಮಣ ಸಮುದಾಯದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪೋಸ್ಟ್ ಮೆಟ್ರಿಕ್ ಶಿಷ್ಯವೇತನ.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ಶಿಷ್ಯವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "puc_1",
+        "puc_2",
+        "iti",
+        "diploma",
+        "ug",
+        "pg",
+        "phd"
+      ],
+      "source_text": "Listed on SSP under Postmatric (Class 11 and above)"
+    },
+    {
+      "field": "community",
+      "op": "eq",
+      "value": "brahmin",
+      "source_text": "Caste: Brahmin"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lt",
+      "value": 800000,
+      "source_text": "Family annual income: EWS Certificate with below Rs. 8 lakhs income"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "College Seat Type: All excluding Management quota and ComedK"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Promoted to current year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must possess an Economically Weaker Section (EWS) Certificate.",
+      "description_kn": "EWS (ಆರ್ಥಿಕವಾಗಿ ಹಿಂದುಳಿದ ವರ್ಗ) ಪ್ರಮಾಣಪತ್ರವನ್ನು ಹೊಂದಿರಬೇಕು.",
+      "source_text": "Family annual income: EWS Certificate with below Rs. 8 lakhs income",
+      "blocking": true
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste",
+      "description_en": "Brahmin",
+      "name_kn": "ಜಾತಿ",
+      "description_kn": "ಬ್ರಾಹ್ಮಣ"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "EWS Certificate with below Rs. 8 lakhs income",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "EWS ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ರೂ. 8 ಲಕ್ಷಕ್ಕಿಂತ ಕಮ್ಮಿ ಆದಾಯ"
+    },
+    {
+      "name_en": "Course Type",
+      "description_en": "All",
+      "name_kn": "ಕೋರ್ಸ್ ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Type",
+      "description_en": "All",
+      "name_kn": "ಕಾಲೇಜು ವಿಧ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "College Seat Type",
+      "description_en": "All excluding Management quota and ComedK",
+      "name_kn": "ಕಾಲೇಜು ಸೀಟ್ ವಿಧ",
+      "description_kn": "ಮೇನೇಜ್ಮೆಂಟ್ ಮತ್ತು ComedK ಮೂಲಕ ಪ್ರವೇಶಾತಿ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Promoted to current year",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ನೀಡಲಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=98&lang=en-US&MetricType=2",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "2-98",
+  "academic_year": "2026-27",
+  "deadline": "2026-12-31",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

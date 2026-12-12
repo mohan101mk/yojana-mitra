@@ -116,7 +116,8 @@
     {
       "description": "Only up to 2 male children per family are eligible for this scheme (no limit for female children).",
       "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಗರಿಷ್ಠ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳಿಗೆ ಮಾತ್ರ ಈ ಸೌಲಭ್ಯ ಅನ್ವಯಿಸುತ್ತದೆ (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಯಾವುದೇ ಮಿತಿಯಿಲ್ಲ).",
-      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)"
+      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)",
+      "blocking": false
     }
   ],
   "documents": [

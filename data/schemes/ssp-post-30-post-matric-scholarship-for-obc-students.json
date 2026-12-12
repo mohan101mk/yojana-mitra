@@ -104,7 +104,8 @@
     {
       "description": "Only up to 2 boy children per family are eligible (no limit for girl children).",
       "description_kn": "ಪ್ರತಿ ಕುಟುಂಬದ ಗರಿಷ್ಠ ಇಬ್ಬರು ಗಂಡು ಮಕ್ಕಳಿಗೆ ಮಾತ್ರ ಈ ವಿದ್ಯಾರ್ಥಿವೇತನ ಲಭ್ಯವಿರುತ್ತದೆ (ಹೆಣ್ಣು ಮಕ್ಕಳಿಗೆ ಯಾವುದೇ ಮಿತಿಯಿಲ್ಲ).",
-      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)"
+      "source_text": "Only 2 boy children per family are eligible (no limit on girl child)",
+      "blocking": false
     }
   ],
   "documents": [

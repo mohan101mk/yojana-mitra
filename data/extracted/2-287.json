@@ -1,0 +1,54 @@
+{
+  "name": "Vidyasiri Scheme for Minorities",
+  "summary": "Stipend/financial support for post-matric minority students who applied for minority hostels but were not allotted a seat.",
+  "summary_kn": "ಹಾಸ್ಟೆಲ್ ಸೀಟು ಸಿಗದ ಪೋಸ್ಟ್ ಮೆಟ್ರಿಕ್ ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾಸಿರಿ ಯೋಜನೆ ಧನಸಹಾಯ.",
+  "benefit": "Stipend for students not allotted hostel seat",
+  "benefit_kn": "ಹಾಸ್ಟೆಲ್ ಸೀಟು ಸಿಗದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾಸಿರಿ ಶೈಕ್ಷಣಿಕ ಧನಸಹಾಯ",
+  "criteria": [
+    {
+      "field": "religion",
+      "op": "in",
+      "value": [
+        "muslim",
+        "christian",
+        "sikh",
+        "buddhist",
+        "jain",
+        "parsi"
+      ],
+      "source_text": "Minority students"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "<= Rs. 2.5 lakhs"
+    },
+    {
+      "field": "is_evening_or_distance_course",
+      "op": "is_false",
+      "value": null,
+      "source_text": "All except students admitted to KSOU"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "in_government_hostel",
+      "op": "is_false",
+      "value": null,
+      "source_text": "Applied for hostel seat in minority hostel but not allotted a hostel seat"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have applied for a hostel seat in a minority hostel and not been allotted a seat.",
+      "description_kn": "ಅಲ್ಪಸಂಖ್ಯಾತರ ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ಹಾಸ್ಟೆಲ್ ಸೀಟಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಹಾಸ್ಟೆಲ್ ಸೀಟು ಸಿಗದೇ ಇರುವ ವಿದ್ಯಾರ್ಥಿಯಾಗಿರಬೇಕು.",
+      "source_text": "Applied for hostel seat in minority hostel but not allotted a hostel seat"
+    }
+  ]
+}

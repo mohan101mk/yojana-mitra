@@ -1,0 +1,23 @@
+{
+  "name": "Scholarship for Disable students",
+  "summary": "Provides fee reimbursement for post-matric students with disabilities who have been promoted to the present year and possess a valid UDID number.",
+  "summary_kn": "ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ಮತ್ತು ಮಾನ್ಯವಾದ UDID ಸಂಖ್ಯೆಯನ್ನು ಹೊಂದಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ ನೀಡಲಾಗುತ್ತದೆ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must have a valid UDID number.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಮಾನ್ಯವಾದ UDID ಸಂಖ್ಯೆಯನ್ನು ಹೊಂದಿರಬೇಕು",
+      "source_text": "Student must have valid UDID number"
+    }
+  ]
+}

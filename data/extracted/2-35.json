@@ -1,0 +1,47 @@
+{
+  "name": "Postmatric scholarships for Defense students",
+  "summary": "Fee reimbursement for children of commissioned defense officers pursuing Polytechnic Diploma, BE, BTech, or BArch courses.",
+  "summary_kn": "ರಕ್ಷಣಾ ಪಡೆಯಲ್ಲಿ ನಿಯೋಜಿತ ಅಧಿಕಾರಿಯಾಗಿರುವ ಪೋಷಕರ ಡಿಪ್ಲೋಮಾ, BE, BTech, BArch ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ಮಕ್ಕಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "diploma",
+        "ug"
+      ],
+      "source_text": "Diploma in Polytechnic, BE, BTech, BArch"
+    },
+    {
+      "field": "admission_quota",
+      "op": "not_in",
+      "value": [
+        "management",
+        "comedk"
+      ],
+      "source_text": "All excluding Management quota and ComedK"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    },
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "defence",
+      "source_text": "Commissioned officers in defense"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student must upload parent's defense certificate",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯು ಪೋಷಕರ ರಕ್ಷಣಾ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕು",
+      "source_text": "Student must upload parent's defense certificate"
+    }
+  ]
+}

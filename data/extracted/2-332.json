@@ -1,0 +1,90 @@
+{
+  "name": "Sanchi Honnamma Scholarship",
+  "summary": "A scholarship for girl students who have completed PUC and are enrolled in the first year of a general degree course in government colleges.",
+  "summary_kn": "ಸರ್ಕಾರಿ ಕಾಲೇಜುಗಳಲ್ಲಿ ಪ್ರಥಮ ವರ್ಷದ ಸಾಮಾನ್ಯ ಪದವಿ ಕೋರ್ಸ್‌ಗಳಿಗೆ ಪ್ರವೇಶ ಪಡೆದ ಮತ್ತು ಪಿಯುಸಿಯಲ್ಲಿ ನಿಗದಿತ ಅಂಕಗಳನ್ನು ಗಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗಾಗಿ ಈ ವಿದ್ಯಾರ್ಥಿವೇತನವಿದೆ.",
+  "benefit": "Scholarship",
+  "benefit_kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "gender",
+      "op": "eq",
+      "value": "female",
+      "source_text": "Only girl students are eligible"
+    },
+    {
+      "field": "education_level",
+      "op": "eq",
+      "value": "ug",
+      "source_text": "Admitted to 1st year UG general degree courses"
+    },
+    {
+      "field": "course_stream",
+      "op": "eq",
+      "value": "general",
+      "source_text": "Admitted to 1st year UG general degree courses"
+    },
+    {
+      "field": "application_type",
+      "op": "eq",
+      "value": "fresh",
+      "source_text": "Admitted to 1st year UG general degree courses"
+    },
+    {
+      "field": "institution_type",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government colleges"
+    },
+    {
+      "field": "admission_quota",
+      "op": "eq",
+      "value": "government",
+      "source_text": "Government seat in Government college"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promoted to present year"
+    }
+  ],
+  "alternatives": [
+    [
+      {
+        "field": "karnataka_category",
+        "op": "in",
+        "value": [
+          "sc",
+          "st",
+          "cat_1"
+        ],
+        "source_text": "Completed PUC with 60% marks by SC/ ST/ Category 1 students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 60,
+        "source_text": "Completed PUC with 60% marks by SC/ ST/ Category 1 students"
+      }
+    ],
+    [
+      {
+        "field": "karnataka_category",
+        "op": "not_in",
+        "value": [
+          "sc",
+          "st",
+          "cat_1"
+        ],
+        "source_text": "75% by other students"
+      },
+      {
+        "field": "marks_percentage",
+        "op": "gte",
+        "value": 75,
+        "source_text": "75% by other students"
+      }
+    ]
+  ],
+  "fuzzy_criteria": []
+}

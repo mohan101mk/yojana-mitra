@@ -1,0 +1,40 @@
+{
+  "name": "Pre-Matric Scholarship for children of parents in unclean occupations",
+  "summary": "This scholarship is for students in classes 1 to 10 whose parents are engaged in unclean occupations, regardless of their caste or family income.",
+  "summary_kn": "ಅನೈರ್ಮಲ್ಯ ವೃತ್ತಿಯಲ್ಲಿ ತೊಡಗಿರುವ ಪೋಷಕರ 1 ರಿಂದ 10 ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ಮಕ್ಕಳಿಗೆ ಜಾತಿ ಅಥವಾ ಆದಾಯದ ಮಿತಿ ಇಲ್ಲದೆ ನೀಡಲಾಗುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_1",
+        "class_2",
+        "class_3",
+        "class_4",
+        "class_5",
+        "class_6",
+        "class_7",
+        "class_8",
+        "class_9",
+        "class_10"
+      ],
+      "source_text": "Class 1-10 students"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    },
+    {
+      "field": "parent_occupation",
+      "op": "eq",
+      "value": "unclean_occupation",
+      "source_text": "Parent’s unclean occupation certificate"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": []
+}

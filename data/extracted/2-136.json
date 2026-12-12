@@ -1,0 +1,17 @@
+{
+  "name": "Reimbursement for Disabled Students for Higher and Technical Education",
+  "summary": "Provides fee reimbursement for disabled students pursuing higher and technical education.",
+  "summary_kn": "ಉನ್ನತ ಮತ್ತು ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ಪಡೆಯುತ್ತಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿಯನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+  "benefit": "Fee reimbursement",
+  "benefit_kn": "ಶುಲ್ಕ ಮರುಪಾವತಿ",
+  "criteria": [
+    {
+      "field": "has_disability",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Disable students"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": []
+}

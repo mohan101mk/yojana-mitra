@@ -1,0 +1,44 @@
+{
+  "name": "Pre-Matric Scholarship for SC Students (Classes 1-8)",
+  "summary": "Scholarship for Scheduled Caste students in classes 1 to 8 with a family income up to 6 lakhs who have been promoted to the current year.",
+  "summary_kn": "6 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ಆದಾಯವಿರುವ, 1 ರಿಂದ 8 ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ಮತ್ತು ಪ್ರಸ್ತುತ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ ಪಡೆದ ಪರಿಶಿಷ್ಟ ಜಾತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "sc",
+      "source_text": "Schedule Caste"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 600000,
+      "source_text": "<=6 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_1",
+        "class_2",
+        "class_3",
+        "class_4",
+        "class_5",
+        "class_6",
+        "class_7",
+        "class_8"
+      ],
+      "source_text": "Students of Class 1-8"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": []
+}
