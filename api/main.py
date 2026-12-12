@@ -27,7 +27,7 @@ from core.events import Event, EventBus
 from core.llm import LLM, LLMError, Tier, from_env
 from engine.catalog import SEARCH_GROUPS, default_catalog, group_of
 from engine.orchestrator import Orchestrator, Session
-from engine.questions import QUESTIONS
+from engine.questions import FIELD_LABELS, QUESTIONS
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB_DIR = ROOT / "web"
@@ -141,6 +141,7 @@ def meta() -> dict:
     return {
         "groups": SEARCH_GROUPS,
         "questions": {k: q.model_dump() for k, q in QUESTIONS.items()},
+        "field_labels": {k: {"en": en, "kn": kn} for k, (en, kn) in FIELD_LABELS.items()},
         "schemes": len(default_catalog().schemes),
         "llm": os.getenv("YM_DISABLE_LLM") != "1" and bool(os.getenv("GEMINI_API_KEY") or os.getenv("LLM_PROVIDER") == "ollama"),
     }
@@ -151,9 +152,12 @@ def health() -> dict:
     return {"ok": True, "schemes": len(default_catalog().schemes)}
 
 
-if WEB_DIR.exists():
-    app.mount("/assets", StaticFiles(directory=WEB_DIR / "assets"), name="assets") if (WEB_DIR / "assets").exists() else None
+if (WEB_DIR / "assets").is_dir():
+    app.mount("/assets", StaticFiles(directory=WEB_DIR / "assets"), name="assets")
 
-    @app.get("/")
-    def index() -> FileResponse:
-        return FileResponse(WEB_DIR / "index.html")
+
+@app.get("/", include_in_schema=False)
+def index() -> FileResponse:
+    if not (WEB_DIR / "index.html").exists():
+        raise HTTPException(404, "web/index.html is missing")
+    return FileResponse(WEB_DIR / "index.html", headers={"Cache-Control": "no-cache"})

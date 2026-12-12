@@ -72,7 +72,7 @@ class SchemeCard(BaseModel):
     source_url: str
     status: str
     rules: list[RuleLine]
-    conditions: list[dict[str, str | None]]
+    conditions: list[dict[str, str | bool | None]]
     missing: list[str]
     verified_by_human: bool
 
@@ -129,7 +129,7 @@ def card(s: Scheme, v: SchemeVerdict, today: date) -> SchemeCard:
         benefit=s.benefit, benefit_kn=s.benefit_kn, department=s.department, department_kn=s.department_kn,
         group=group_of(s), deadline=s.deadline, days_left=(s.deadline - today).days if s.deadline else None,
         apply_url=s.apply_url, source_url=s.source_urls[0], status=v.status.value, rules=_rules_for(v),
-        conditions=[{"en": c.description, "kn": c.description_kn} for c in v.conditions_to_confirm],
+        conditions=[{"en": c.description, "kn": c.description_kn, "blocking": c.blocking} for c in v.conditions_to_confirm],
         missing=sorted(v.missing_fields), verified_by_human=s.verified_by_human,
     )
 
@@ -219,12 +219,16 @@ class Orchestrator:
         verdicts = list(await asyncio.gather(*(checker(s) for s in candidates)))
 
         # 5. Condition judge (one batched LLM call) ------------------------
-        eligible_ids = {v.scheme_id for v in verdicts if v.status == EligibilityStatus.ELIGIBLE}
-        with_fuzzy = [self.catalog.by_id[i] for i in eligible_ids if self.catalog.by_id[i].fuzzy_criteria]
+        # Judge schemes that pass every field rule: eligible ones, and needs_info
+        # ones held back only by a condition the student must confirm.
+        judgeable = {v.scheme_id for v in verdicts
+                     if v.status == EligibilityStatus.ELIGIBLE
+                     or (v.status == EligibilityStatus.NEEDS_INFO and not v.missing_fields)}
+        with_fuzzy = [self.catalog.by_id[i] for i in sorted(judgeable) if self.catalog.by_id[i].fuzzy_criteria]
         if with_fuzzy:
             with bus.agent_span("condition-judge", parent="orchestrator", conditions=sum(len(s.fuzzy_criteria) for s in with_fuzzy)) as o:
                 judged = {}
-                if self.llm is not None:
+                if self.llm is not None and session.user_messages:  # nothing typed: nothing to judge from
                     try:
                         judged = await judge_conditions(self.llm, with_fuzzy, session.user_messages)
                     except LLMError as exc:
@@ -250,16 +254,21 @@ class Orchestrator:
             o.update(order=[r.scheme_id for r in ranked][:10])
         order = {r.scheme_id: i for i, r in enumerate(ranked)}
 
-        # 8. Documents --------------------------------------------------------
+        # 8. Documents: for schemes that fit or nearly fit ----------------------
         with bus.agent_span("documents", parent="orchestrator") as o:
-            docs = collect_documents(eligible_schemes)
+            docs = collect_documents(eligible_schemes + [self.catalog.by_id[v.scheme_id] for v in by_status[EligibilityStatus.NEEDS_INFO]])
             o.update(documents=[d.code for d, _ in docs])
 
         vmap = {v.scheme_id: v for v in verdicts}
         eligible_cards = sorted((card(self.catalog.by_id[i], vmap[i], today) for i in order), key=lambda c: order[c.id])
         almost_cards = sorted(
             (card(self.catalog.by_id[v.scheme_id], v, today) for v in by_status[EligibilityStatus.NEEDS_INFO]),
-            key=lambda c: (len(c.missing), c.id),
+            # fewest answers away first; a condition only the student can confirm counts double
+            # still open first; then fewest answers away (a condition only the
+            # student can confirm counts double); then known deadlines
+            key=lambda c: (c.days_left is not None and c.days_left < 0,
+                           len(c.missing) + 2 * sum(1 for x in c.conditions if x.get("blocking")),
+                           c.days_left is None, c.id),
         )
 
         # 9. Writer + verifier ----------------------------------------------

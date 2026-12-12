@@ -65,13 +65,15 @@ def template_reply(f: WriterFacts) -> str:
         return ("ನಾನು ಕರ್ನಾಟಕದ ಸರ್ಕಾರಿ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳ ಬಗ್ಗೆ ಮಾತ್ರ ಸಹಾಯ ಮಾಡುತ್ತೇನೆ. ವಿದ್ಯಾರ್ಥಿಯ ಬಗ್ಗೆ ಹೇಳಿ, ಸೂಕ್ತ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕುತ್ತೇನೆ."
                 if kn else "I can only help with Karnataka government scholarships. Tell me about the student and I'll find schemes that fit.")
     parts = []
-    if f.eligible:
-        parts.append(f"ಅಧಿಕೃತ ನಿಯಮಗಳ ಪ್ರಕಾರ ನೀವು {len(f.eligible)} ಯೋಜನೆಗಳಿಗೆ ಅರ್ಹರಾಗಿರುವಂತೆ ಕಾಣುತ್ತದೆ." if kn
-                     else f"Based on the official rules, you appear to qualify for {len(f.eligible)} scheme{'s' if len(f.eligible) != 1 else ''}.")
-    if f.almost:
-        parts.append(f"ಇನ್ನೂ {len(f.almost)} ಯೋಜನೆಗಳಿಗೆ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಮಾಹಿತಿ ಬೇಕು." if kn
-                     else f"{len(f.almost)} more could fit once I know a little more.")
-    if not f.eligible and not f.almost:
+    n_yes = f.eligible_count or len(f.eligible)
+    n_maybe = f.almost_count or len(f.almost)
+    if n_yes:
+        parts.append(f"ಅಧಿಕೃತ ನಿಯಮಗಳ ಪ್ರಕಾರ ನೀವು {n_yes} ಯೋಜನೆಗಳಿಗೆ ಅರ್ಹರಾಗಿರುವಂತೆ ಕಾಣುತ್ತದೆ." if kn
+                     else f"Based on the official rules, you appear to qualify for {n_yes} scheme{'s' if n_yes != 1 else ''}.")
+    if n_maybe:
+        parts.append(f"ಇನ್ನೂ {n_maybe} ಯೋಜನೆಗಳಿಗೆ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಮಾಹಿತಿ ಬೇಕು." if kn
+                     else f"{n_maybe} more could fit once I know a little more.")
+    if not n_yes and not n_maybe:
         parts.append("ಈ ಮಾಹಿತಿಯ ಪ್ರಕಾರ ಯಾವುದೇ ಯೋಜನೆ ಹೊಂದುತ್ತಿಲ್ಲ." if kn
                      else "With what you've told me, none of the schemes fit yet.")
     if f.questions:

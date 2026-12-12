@@ -146,3 +146,30 @@ def test_api_rejects_unknown_session_and_empty_turn(client):
     assert client.post("/api/turn", json={"session_id": "nope", "message": "hi"}).status_code == 404
     sid = client.post("/api/session", json={}).json()["session_id"]
     assert client.post("/api/turn", json={"session_id": sid}).status_code == 400
+
+
+def test_blocking_condition_judged_from_users_words():
+    from core.schemas import FuzzyCriterion
+    data = json.loads(FIXTURE.read_text())
+    data["department"] = "Backward Classes Welfare Department"
+    data["fuzzy_criteria"] = [{"description": "Child of HIV-affected parents", "source_text": "x", "blocking": True}]
+    cat = Catalog([Scheme.model_validate(data)])
+    profile = {"state_of_domicile": "karnataka", "education_level": "ug", "karnataka_category": "cat_1",
+               "annual_family_income": {"low": 120000, "high": 120000}}
+
+    class Confirms(ScriptedProvider):
+        async def complete(self, prompt, *, system, json_mode):
+            if "check scholarship conditions" in (system or ""):
+                self.calls.append("judge")
+                key = prompt.split("Conditions (key: condition):\n")[1].split(":")[0]
+                return LLMResponse(text=json.dumps({"judgements": [{"key": key, "status": "pass"}]}), model=self.model)
+            return await super().complete(prompt, system=system, json_mode=json_mode)
+
+    # buttons only: nothing to judge from, so it stays needs_info and no model call is made
+    held, _ = run(Orchestrator(cat, llm=None), Session(), answers={"education_level": "ug", "karnataka_category": "cat_1"})
+    assert not held.eligible
+
+    provider = Confirms({"profile_update": profile, "intent": "need", "language": "en"})
+    result, _ = run(Orchestrator(cat, LLM(provider)), Session(), message="BCom, Cat 1, 1.2 lakh, my father has HIV")
+    assert [c.id for c in result.eligible] == ["test-post-matric-example"]
+    assert "judge" in provider.calls

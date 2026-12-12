@@ -29,7 +29,7 @@ Decided unattended (the owner was away and asked for the whole build): the decis
 
 THESIS: Kasuti is counted thread: every stitch is placed on the weave, and the back of the cloth matches the front. This screen owns that discipline: every verdict is placed on a counted grid and traceable to its official rule. It refuses the category default, a white chatbot with purple bubbles beside a government-blue portal.
 
-OWN-WORLD: The Ilkal saree supplies the palette. The shell is deep indigo body cloth: a header and the agent strip. The work ground is cool undyed cotton: a pale blue-grey from one indigo ramp, the only neutrals. Thread colours do the state jobs: parrot green means you qualify, turmeric means we need to know, kumkum red means not eligible, and the pomegranate pallu red is the one action colour. One face, Anek Kannada, sets Kannada and Latin at matched weights. Everything snaps to an 8px count.
+OWN-WORLD: The Ilkal saree supplies the palette. The shell is deep indigo body cloth: a header and the agent strip. The work ground is cool undyed cotton: a pale blue-grey from one indigo ramp, the only neutrals. Thread colours do the state jobs: parrot green means you qualify, turmeric means we need to know, kumkum red means not eligible. Primary actions take the shell indigo, so red never reads as an action. One face, Anek Kannada, sets Kannada and Latin at matched weights. Everything snaps to an 8px count.
 
 STORY: The visitor says who the student is, in either language or by tapping answers, and sees schemes sorted into qualify, almost and no. Each scheme shows the quoted rule behind each tick, what is still unknown, the deadline and the documents. Then they leave for the official SSP portal.
 

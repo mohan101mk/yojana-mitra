@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yojana Mitra · Karnataka scholarship finder (unofficial)</title>
+<meta name="description" content="An unofficial, open-source guide to Karnataka State Scholarship Portal schemes. It finds the scholarships a student can claim and shows the official rule behind every answer.">
+<meta name="theme-color" content="#20234f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2320234f'/%3E%3Cg fill='%23f0b83a'%3E%3Crect x='14' y='4' width='4' height='4'/%3E%3Crect x='9' y='9' width='4' height='4'/%3E%3Crect x='19' y='9' width='4' height='4'/%3E%3Crect x='4' y='14' width='4' height='4'/%3E%3Crect x='24' y='14' width='4' height='4'/%3E%3Crect x='9' y='19' width='4' height='4'/%3E%3Crect x='19' y='19' width='4' height='4'/%3E%3Crect x='14' y='24' width='4' height='4'/%3E%3C/g%3E%3Cg fill='%23e0523a'%3E%3Crect x='14' y='9' width='4' height='4'/%3E%3Crect x='9' y='14' width='4' height='4'/%3E%3Crect x='19' y='14' width='4' height='4'/%3E%3Crect x='14' y='19' width='4' height='4'/%3E%3C/g%3E%3Crect x='14' y='14' width='4' height='4' fill='%2353b35a'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/anek-kannada-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/app.css?v=5">
+<script src="/assets/app.js?v=5" defer></script>
+</head>
+<body>
+<a class="skip" href="#composer-input" data-t="skip">Skip to the message box</a>
+
+<header class="bar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><g class="t-turmeric"><rect x="8.3" y="0.3" width="3.4" height="3.4"/><rect x="4.3" y="4.3" width="3.4" height="3.4"/><rect x="12.3" y="4.3" width="3.4" height="3.4"/><rect x="0.3" y="8.3" width="3.4" height="3.4"/><rect x="16.3" y="8.3" width="3.4" height="3.4"/><rect x="4.3" y="12.3" width="3.4" height="3.4"/><rect x="12.3" y="12.3" width="3.4" height="3.4"/><rect x="8.3" y="16.3" width="3.4" height="3.4"/></g><g class="t-kumkum"><rect x="8.3" y="4.3" width="3.4" height="3.4"/><rect x="4.3" y="8.3" width="3.4" height="3.4"/><rect x="12.3" y="8.3" width="3.4" height="3.4"/><rect x="8.3" y="12.3" width="3.4" height="3.4"/></g><g class="t-green"><rect x="8.3" y="8.3" width="3.4" height="3.4"/></g></svg>
+    <p class="brand-text">
+      <span class="brand-kn" lang="kn">ಯೋಜನಾ ಮಿತ್ರ</span>
+      <span class="brand-en"><span lang="en">Yojana Mitra</span><span class="brand-flag"> · <span data-t="unofficialShort">Unofficial</span></span></span>
+    </p>
+  </div>
+  <p class="tag"><span class="tag-long" data-t="unofficial">Unofficial guide · not a government website</span><span class="tag-short" data-t="unofficialShort">Unofficial</span></p>
+  <div class="bar-actions">
+    <div class="lang" role="group" aria-label="Language / ಭಾಷೆ">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="kn" lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+    </div>
+    <button type="button" class="btn-quiet" id="restart"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.75 8a5.25 5.25 0 1 0 1.6-3.77M2.5 2.5v3h3"/></svg><span data-t="startOver">Start over</span></button>
+  </div>
+</header>
+
+<nav class="switch" aria-label="View">
+  <button type="button" data-pane="chat" aria-pressed="true" data-t="chat">Chat</button>
+  <button type="button" data-pane="results" aria-pressed="false"><span data-t="results">Results</span> <span class="count" id="switch-count"></span></button>
+</nav>
+
+<main class="panes" id="panes" data-pane="chat">
+  <section class="chat" aria-labelledby="chat-h">
+    <h1 id="chat-h" class="visually-hidden" data-t="chatHeading">Find a scholarship</h1>
+    <div class="log" id="log" aria-label="Conversation"></div>
+    <form class="composer" id="composer" autocomplete="off">
+      <label for="composer-input" class="visually-hidden" data-t="composerLabel">Your message</label>
+      <textarea id="composer-input" rows="1" maxlength="2000" data-tp="placeholder" enterkeyhint="send"></textarea>
+      <button type="submit" class="btn-primary" id="send">
+        <span data-t="send">Send</span>
+        <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg>
+      </button>
+    </form>
+  </section>
+
+  <section class="results" aria-labelledby="results-h">
+    <h2 id="results-h" class="visually-hidden" data-t="results">Results</h2>
+    <div class="tabs" role="tablist" aria-labelledby="results-h">
+      <button type="button" role="tab" id="tab-schemes" aria-controls="panel-schemes" aria-selected="true"><span data-t="tabSchemes">Schemes</span> <span class="n" id="n-schemes"></span></button>
+      <button type="button" role="tab" id="tab-documents" aria-controls="panel-documents" aria-selected="false" tabindex="-1"><span data-t="tabDocuments">Documents</span> <span class="n" id="n-documents"></span></button>
+      <button type="button" role="tab" id="tab-details" aria-controls="panel-details" aria-selected="false" tabindex="-1"><span data-t="tabDetails">Your details</span> <span class="n" id="n-details"></span></button>
+    </div>
+    <div class="panel" id="panel-schemes" role="tabpanel" aria-labelledby="tab-schemes" tabindex="0"></div>
+    <div class="panel" id="panel-documents" role="tabpanel" aria-labelledby="tab-documents" tabindex="0" hidden></div>
+    <div class="panel" id="panel-details" role="tabpanel" aria-labelledby="tab-details" tabindex="0" hidden></div>
+  </section>
+</main>
+
+<div id="announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+<noscript><p class="noscript">Yojana Mitra needs JavaScript to run. ಯೋಜನಾ ಮಿತ್ರಕ್ಕೆ JavaScript ಬೇಕು.</p></noscript>
+</body>
+</html>
