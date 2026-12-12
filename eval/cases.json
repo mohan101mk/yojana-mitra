@@ -22,159 +22,657 @@
     "receives_other_scholarship": false
   },
   "cases": [
-    {"id": "cat1-ug-2L", "profile": {"karnataka_category": "cat_1", "income": 200000},
-     "expect": {
-       "2-30": ["eligible", "OBC; <= 2.5 lakhs for Category 1; 50% for Category 1"],
-       "2-131": ["eligible", "OBC; <= 2.5 lakhs for Category 1; 50% for Category 1"],
-       "2-29": ["eligible", "OBC; <= 2.5 lakhs for Category 1; 55% for Category 1; no hostel seat"],
-       "2-354": ["not_eligible", "Caste: Scheduled Caste"],
-       "2-36": ["not_eligible", "Caste: Scheduled Tribe"],
-       "2-287": ["not_eligible", "Caste: Minority students"],
-       "2-32": ["not_eligible", "NT-SNT category only"],
-       "2-332": ["not_eligible", "Only girl students are eligible"],
-       "2-335": ["needs_info", "HIV/Leprosy scheme: the profile cannot say; must ask, never assume"],
-       "2-135": ["not_eligible", "Disability scheme; must have valid UDID"]
-     }},
-    {"id": "cat2a-ug-2L", "profile": {"karnataka_category": "cat_2a", "income": 200000},
-     "expect": {
-       "2-30": ["not_eligible", "<=1 lakhs for other OBC categories"],
-       "2-131": ["not_eligible", "<=1 lakhs for other categories"],
-       "2-29": ["not_eligible", "<=1 lakhs for other categories"]
-     }},
-    {"id": "cat2a-ug-80k-65pc", "profile": {"karnataka_category": "cat_2a", "income": 80000, "marks_percentage": 65},
-     "expect": {
-       "2-30": ["eligible", "<=1 lakh for other OBC; 60% for other categories"],
-       "2-131": ["eligible", "<=1 lakh; 60% for other categories"],
-       "2-29": ["eligible", "<=1 lakh; 65% for other categories"]
-     }},
-    {"id": "cat2a-ug-80k-55pc", "profile": {"karnataka_category": "cat_2a", "income": 80000, "marks_percentage": 55},
-     "expect": {
-       "2-30": ["not_eligible", "60% for other categories"],
-       "2-131": ["not_eligible", "60% for other categories"],
-       "2-29": ["not_eligible", "65% for other categories"]
-     }},
-    {"id": "cat3b-management-seat", "profile": {"karnataka_category": "cat_3b", "income": 90000, "institution_type": "private_unaided", "admission_quota": "management"},
-     "expect": {
-       "2-30": ["not_eligible", "Excluding students admitted through Management"],
-       "2-131": ["not_eligible", "Excluding students admitted through Management"]
-     }},
-    {"id": "cat1-evening-college", "profile": {"karnataka_category": "cat_1", "income": 100000, "is_evening_or_distance_course": true},
-     "expect": {
-       "2-131": ["not_eligible", "All except evening college and KSOU admitted students"],
-       "2-29": ["not_eligible", "All except evening college and KSOU admitted students"]
-     }},
-    {"id": "cat1-govt-hostel", "profile": {"karnataka_category": "cat_1", "income": 100000, "residence": "hosteller", "in_government_hostel": true},
-     "expect": {
-       "2-29": ["not_eligible", "Not allotted hostel seat in SC/ ST/ OBC/ Minority hostels"],
-       "2-131": ["eligible", "Dayscholar / Hosteller: All"]
-     }},
-    {"id": "cat1-repeater", "profile": {"karnataka_category": "cat_1", "income": 100000, "is_year_repeater": true},
-     "expect": {
-       "2-30": ["not_eligible", "Year repeater: Not eligible"],
-       "2-131": ["not_eligible", "Year repeater: Not eligible"]
-     }},
-    {"id": "sc-ug-2L", "profile": {"karnataka_category": "sc", "income": 200000},
-     "expect": {
-       "2-354": ["eligible", "Scheduled Caste; <= 2.5 lakhs; Class 11 and above"],
-       "2-36": ["not_eligible", "Scheduled Tribe"],
-       "2-30": ["not_eligible", "OBC category"],
-       "2-358": ["not_eligible", ">= 2.5 lakhs to <= 10 lakhs; Diploma/Technical/Medical/MBA-MCA"]
-     }},
-    {"id": "sc-diploma-5L", "profile": {"karnataka_category": "sc", "income": 500000, "education_level": "diploma"},
-     "expect": {
-       "2-358": ["eligible", "Scheduled Caste; >= 2.5 to <= 10 lakhs; Diploma in Polytechnic"],
-       "2-354": ["not_eligible", "<= Rs. 2.5 lakhs"]
-     }},
-    {"id": "sc-ug-repeater", "profile": {"karnataka_category": "sc", "income": 100000, "is_year_repeater": true},
-     "expect": {
-       "2-354": ["not_eligible", "Detained/ discontinued are not eligible"]
-     }},
-    {"id": "st-puc2-2L", "profile": {"karnataka_category": "st", "income": 200000, "education_level": "puc_2"},
-     "expect": {
-       "2-36": ["eligible", "Scheduled Tribe; <= 2.5 lakhs; Class 11 and above"],
-       "2-354": ["not_eligible", "Scheduled Caste"]
-     }},
-    {"id": "st-class10", "profile": {"karnataka_category": "st", "income": 100000, "education_level": "class_10"},
-     "expect": {
-       "2-36": ["not_eligible", "Class 11 and above"]
-     }},
-    {"id": "sc-class5-5L", "profile": {"karnataka_category": "sc", "income": 500000, "education_level": "class_5"},
-     "expect": {
-       "1-315": ["eligible", "Schedule Caste; <=6 lakhs; Class 1-8"],
-       "1-5": ["not_eligible", "2A, 3A, 3B & CAT-1; Class 9 & 10"],
-       "2-354": ["not_eligible", "Class 11 and above"]
-     }},
-    {"id": "sc-class9", "profile": {"karnataka_category": "sc", "income": 500000, "education_level": "class_9"},
-     "expect": {
-       "1-315": ["not_eligible", "Students of Class 1-8"]
-     }},
-    {"id": "cat2a-class9-govt-school", "profile": {"karnataka_category": "cat_2a", "income": 200000, "education_level": "class_9"},
-     "expect": {
-       "1-5": ["eligible", "2A; <=2.5 lakhs; Class 9 & 10; Government Schools; Dayscholar"]
-     }},
-    {"id": "cat2a-class9-private-school", "profile": {"karnataka_category": "cat_2a", "income": 200000, "education_level": "class_9", "institution_type": "private_unaided"},
-     "expect": {
-       "1-5": ["not_eligible", "Students studying in Government Schools"]
-     }},
-    {"id": "cat2a-class9-hosteller", "profile": {"karnataka_category": "cat_2a", "income": 200000, "education_level": "class_9", "residence": "hosteller"},
-     "expect": {
-       "1-5": ["not_eligible", "Dayscholar / Hosteller: Dayscholar"]
-     }},
-    {"id": "muslim-ug-2L", "profile": {"karnataka_category": "cat_2b", "religion": "muslim", "income": 200000},
-     "expect": {
-       "2-287": ["eligible", "Minority students; <= 2.5 lakhs (hostel-seat condition to confirm)"]
-     }},
-    {"id": "muslim-ug-3L", "profile": {"karnataka_category": "cat_2b", "religion": "muslim", "income": 300000},
-     "expect": {
-       "2-287": ["not_eligible", "<= Rs. 2.5 lakhs"]
-     }},
-    {"id": "ntsnt-cat1-2L", "profile": {"karnataka_category": "cat_1", "is_nt_snt": true, "income": 200000},
-     "expect": {
-       "2-32": ["eligible", "NT-SNT; <= 2.5 lakhs for Category 1"]
-     }},
-    {"id": "ntsnt-cat2a-2L", "profile": {"karnataka_category": "cat_2a", "is_nt_snt": true, "income": 200000},
-     "expect": {
-       "2-32": ["not_eligible", "<=1 lakhs for other categories"]
-     }},
-    {"id": "arya-vysya-80k-65pc", "profile": {"karnataka_category": "general", "community": "arya_vysya", "income": 80000, "marks_percentage": 65},
-     "expect": {
-       "2-320": ["eligible", "Arya Vysya; <= 1 lakh; 60% and above"]
-     }},
-    {"id": "arya-vysya-55pc", "profile": {"karnataka_category": "general", "community": "arya_vysya", "income": 80000, "marks_percentage": 55},
-     "expect": {
-       "2-320": ["not_eligible", "60% and above for other students"]
-     }},
-    {"id": "brahmin-80k", "profile": {"karnataka_category": "general", "community": "brahmin", "income": 80000},
-     "expect": {
-       "2-320": ["not_eligible", "Students belonging to Arya Vysya community"]
-     }},
-    {"id": "girl-cat3a-ug-80pc", "profile": {"karnataka_category": "cat_3a", "gender": "female", "income": 400000, "marks_percentage": 80},
-     "expect": {
-       "2-332": ["eligible", "Girls; Government college; 75% by other students (1st-year condition to confirm)"]
-     }},
-    {"id": "girl-cat3a-ug-70pc", "profile": {"karnataka_category": "cat_3a", "gender": "female", "income": 400000, "marks_percentage": 70},
-     "expect": {
-       "2-332": ["not_eligible", "75% by other students"]
-     }},
-    {"id": "engg-kea-85pc", "profile": {"karnataka_category": "general", "income": 600000, "course_stream": "engineering", "marks_percentage": 85},
-     "expect": {
-       "2-101": ["eligible", "B.E/B.Tech; Admission through KEA only; 80%"]
-     }},
-    {"id": "engg-comedk-85pc", "profile": {"karnataka_category": "general", "income": 600000, "course_stream": "engineering", "admission_quota": "comedk", "institution_type": "private_unaided", "marks_percentage": 85},
-     "expect": {
-       "2-101": ["not_eligible", "Admission through KEA only"]
-     }},
-    {"id": "farmer-ug-2L", "profile": {"karnataka_category": "cat_3a", "parent_occupation": "farmer", "income": 200000},
-     "expect": {
-       "2-168": ["eligible", "<= 2.5 lakhs; farm land (FRUITS ID) condition to confirm"]
-     }},
-    {"id": "farmer-ug-3L", "profile": {"karnataka_category": "cat_3a", "parent_occupation": "farmer", "income": 300000},
-     "expect": {
-       "2-168": ["not_eligible", "<= Rs. 2.5 lakhs"]
-     }},
-    {"id": "disabled-ug", "profile": {"karnataka_category": "cat_3b", "has_disability": true, "disability_percentage": 60, "income": 300000},
-     "expect": {
-       "2-135": ["eligible", "Disability scheme; UDID to confirm"]
-     }}
+    {
+      "id": "cat1-ug-2L",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "income": 200000
+      },
+      "expect": {
+        "2-30": [
+          "eligible",
+          "OBC; <= 2.5 lakhs for Category 1; 50% for Category 1"
+        ],
+        "2-131": [
+          "eligible",
+          "OBC; <= 2.5 lakhs for Category 1; 50% for Category 1"
+        ],
+        "2-29": [
+          "eligible",
+          "OBC; <= 2.5 lakhs for Category 1; 55% for Category 1; no hostel seat"
+        ],
+        "2-354": [
+          "not_eligible",
+          "Caste: Scheduled Caste"
+        ],
+        "2-36": [
+          "not_eligible",
+          "Caste: Scheduled Tribe"
+        ],
+        "2-287": [
+          "not_eligible",
+          "Caste: Minority students"
+        ],
+        "2-32": [
+          "not_eligible",
+          "NT-SNT category only"
+        ],
+        "2-332": [
+          "not_eligible",
+          "Only girl students are eligible"
+        ],
+        "2-335": [
+          "needs_info",
+          "HIV/Leprosy scheme: the profile cannot say; must ask, never assume"
+        ],
+        "2-135": [
+          "not_eligible",
+          "Disability scheme; must have valid UDID"
+        ]
+      }
+    },
+    {
+      "id": "cat2a-ug-2L",
+      "profile": {
+        "karnataka_category": "cat_2a",
+        "income": 200000
+      },
+      "expect": {
+        "2-30": [
+          "not_eligible",
+          "<=1 lakhs for other OBC categories"
+        ],
+        "2-131": [
+          "not_eligible",
+          "<=1 lakhs for other categories"
+        ],
+        "2-29": [
+          "not_eligible",
+          "<=1 lakhs for other categories"
+        ]
+      }
+    },
+    {
+      "id": "cat2a-ug-80k-65pc",
+      "profile": {
+        "karnataka_category": "cat_2a",
+        "income": 80000,
+        "marks_percentage": 65
+      },
+      "expect": {
+        "2-30": [
+          "eligible",
+          "<=1 lakh for other OBC; 60% for other categories"
+        ],
+        "2-131": [
+          "eligible",
+          "<=1 lakh; 60% for other categories"
+        ],
+        "2-29": [
+          "eligible",
+          "<=1 lakh; 65% for other categories"
+        ]
+      }
+    },
+    {
+      "id": "cat2a-ug-80k-55pc",
+      "profile": {
+        "karnataka_category": "cat_2a",
+        "income": 80000,
+        "marks_percentage": 55
+      },
+      "expect": {
+        "2-30": [
+          "not_eligible",
+          "60% for other categories"
+        ],
+        "2-131": [
+          "not_eligible",
+          "60% for other categories"
+        ],
+        "2-29": [
+          "not_eligible",
+          "65% for other categories"
+        ]
+      }
+    },
+    {
+      "id": "cat3b-management-seat",
+      "profile": {
+        "karnataka_category": "cat_3b",
+        "income": 90000,
+        "institution_type": "private_unaided",
+        "admission_quota": "management"
+      },
+      "expect": {
+        "2-30": [
+          "not_eligible",
+          "Excluding students admitted through Management"
+        ],
+        "2-131": [
+          "not_eligible",
+          "Excluding students admitted through Management"
+        ]
+      }
+    },
+    {
+      "id": "cat1-evening-college",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "income": 100000,
+        "is_evening_or_distance_course": true
+      },
+      "expect": {
+        "2-131": [
+          "not_eligible",
+          "All except evening college and KSOU admitted students"
+        ],
+        "2-29": [
+          "not_eligible",
+          "All except evening college and KSOU admitted students"
+        ]
+      }
+    },
+    {
+      "id": "cat1-govt-hostel",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "income": 100000,
+        "residence": "hosteller",
+        "in_government_hostel": true
+      },
+      "expect": {
+        "2-29": [
+          "not_eligible",
+          "Not allotted hostel seat in SC/ ST/ OBC/ Minority hostels"
+        ],
+        "2-131": [
+          "eligible",
+          "Dayscholar / Hosteller: All"
+        ]
+      }
+    },
+    {
+      "id": "cat1-repeater",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "income": 100000,
+        "is_year_repeater": true
+      },
+      "expect": {
+        "2-30": [
+          "not_eligible",
+          "Year repeater: Not eligible"
+        ],
+        "2-131": [
+          "not_eligible",
+          "Year repeater: Not eligible"
+        ]
+      }
+    },
+    {
+      "id": "sc-ug-2L",
+      "profile": {
+        "karnataka_category": "sc",
+        "income": 200000
+      },
+      "expect": {
+        "2-354": [
+          "eligible",
+          "Scheduled Caste; <= 2.5 lakhs; Class 11 and above"
+        ],
+        "2-36": [
+          "not_eligible",
+          "Scheduled Tribe"
+        ],
+        "2-30": [
+          "not_eligible",
+          "OBC category"
+        ],
+        "2-358": [
+          "not_eligible",
+          ">= 2.5 lakhs to <= 10 lakhs; Diploma/Technical/Medical/MBA-MCA"
+        ]
+      }
+    },
+    {
+      "id": "sc-diploma-5L",
+      "profile": {
+        "karnataka_category": "sc",
+        "income": 500000,
+        "education_level": "diploma"
+      },
+      "expect": {
+        "2-358": [
+          "eligible",
+          "Scheduled Caste; >= 2.5 to <= 10 lakhs; Diploma in Polytechnic"
+        ],
+        "2-354": [
+          "not_eligible",
+          "<= Rs. 2.5 lakhs"
+        ]
+      }
+    },
+    {
+      "id": "sc-ug-repeater",
+      "profile": {
+        "karnataka_category": "sc",
+        "income": 100000,
+        "is_year_repeater": true
+      },
+      "expect": {
+        "2-354": [
+          "not_eligible",
+          "Detained/ discontinued are not eligible"
+        ]
+      }
+    },
+    {
+      "id": "st-puc2-2L",
+      "profile": {
+        "karnataka_category": "st",
+        "income": 200000,
+        "education_level": "puc_2"
+      },
+      "expect": {
+        "2-36": [
+          "eligible",
+          "Scheduled Tribe; <= 2.5 lakhs; Class 11 and above"
+        ],
+        "2-354": [
+          "not_eligible",
+          "Scheduled Caste"
+        ]
+      }
+    },
+    {
+      "id": "st-class10",
+      "profile": {
+        "karnataka_category": "st",
+        "income": 100000,
+        "education_level": "class_10"
+      },
+      "expect": {
+        "2-36": [
+          "not_eligible",
+          "Class 11 and above"
+        ]
+      }
+    },
+    {
+      "id": "sc-class5-5L",
+      "profile": {
+        "karnataka_category": "sc",
+        "income": 500000,
+        "education_level": "class_5"
+      },
+      "expect": {
+        "1-315": [
+          "eligible",
+          "Schedule Caste; <=6 lakhs; Class 1-8"
+        ],
+        "1-5": [
+          "not_eligible",
+          "2A, 3A, 3B & CAT-1; Class 9 & 10"
+        ],
+        "2-354": [
+          "not_eligible",
+          "Class 11 and above"
+        ]
+      }
+    },
+    {
+      "id": "sc-class9",
+      "profile": {
+        "karnataka_category": "sc",
+        "income": 500000,
+        "education_level": "class_9"
+      },
+      "expect": {
+        "1-315": [
+          "not_eligible",
+          "Students of Class 1-8"
+        ]
+      }
+    },
+    {
+      "id": "cat2a-class9-govt-school",
+      "profile": {
+        "karnataka_category": "cat_2a",
+        "income": 200000,
+        "education_level": "class_9"
+      },
+      "expect": {
+        "1-5": [
+          "eligible",
+          "2A; <=2.5 lakhs; Class 9 & 10; Government Schools; Dayscholar"
+        ]
+      }
+    },
+    {
+      "id": "cat2a-class9-private-school",
+      "profile": {
+        "karnataka_category": "cat_2a",
+        "income": 200000,
+        "education_level": "class_9",
+        "institution_type": "private_unaided"
+      },
+      "expect": {
+        "1-5": [
+          "not_eligible",
+          "Students studying in Government Schools"
+        ]
+      }
+    },
+    {
+      "id": "cat2a-class9-hosteller",
+      "profile": {
+        "karnataka_category": "cat_2a",
+        "income": 200000,
+        "education_level": "class_9",
+        "residence": "hosteller"
+      },
+      "expect": {
+        "1-5": [
+          "not_eligible",
+          "Dayscholar / Hosteller: Dayscholar"
+        ]
+      }
+    },
+    {
+      "id": "muslim-ug-2L",
+      "profile": {
+        "karnataka_category": "cat_2b",
+        "religion": "muslim",
+        "income": 200000
+      },
+      "expect": {
+        "2-287": [
+          "eligible",
+          "Minority students; <= 2.5 lakhs (hostel-seat condition to confirm)"
+        ]
+      }
+    },
+    {
+      "id": "muslim-ug-3L",
+      "profile": {
+        "karnataka_category": "cat_2b",
+        "religion": "muslim",
+        "income": 300000
+      },
+      "expect": {
+        "2-287": [
+          "not_eligible",
+          "<= Rs. 2.5 lakhs"
+        ]
+      }
+    },
+    {
+      "id": "ntsnt-cat1-2L",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "is_nt_snt": true,
+        "income": 200000
+      },
+      "expect": {
+        "2-32": [
+          "eligible",
+          "NT-SNT; <= 2.5 lakhs for Category 1"
+        ]
+      }
+    },
+    {
+      "id": "ntsnt-cat2a-2L",
+      "profile": {
+        "karnataka_category": "cat_2a",
+        "is_nt_snt": true,
+        "income": 200000
+      },
+      "expect": {
+        "2-32": [
+          "not_eligible",
+          "<=1 lakhs for other categories"
+        ]
+      }
+    },
+    {
+      "id": "arya-vysya-80k-65pc",
+      "profile": {
+        "karnataka_category": "general",
+        "community": "arya_vysya",
+        "income": 80000,
+        "marks_percentage": 65
+      },
+      "expect": {
+        "2-320": [
+          "eligible",
+          "Arya Vysya; <= 1 lakh; 60% and above"
+        ]
+      }
+    },
+    {
+      "id": "arya-vysya-55pc",
+      "profile": {
+        "karnataka_category": "general",
+        "community": "arya_vysya",
+        "income": 80000,
+        "marks_percentage": 55
+      },
+      "expect": {
+        "2-320": [
+          "not_eligible",
+          "60% and above for other students"
+        ]
+      }
+    },
+    {
+      "id": "brahmin-80k",
+      "profile": {
+        "karnataka_category": "general",
+        "community": "brahmin",
+        "income": 80000
+      },
+      "expect": {
+        "2-320": [
+          "not_eligible",
+          "Students belonging to Arya Vysya community"
+        ]
+      }
+    },
+    {
+      "id": "girl-cat3a-ug-80pc",
+      "profile": {
+        "karnataka_category": "cat_3a",
+        "gender": "female",
+        "income": 400000,
+        "marks_percentage": 80
+      },
+      "expect": {
+        "2-332": [
+          "eligible",
+          "Girls; Government college; 75% by other students (1st-year condition to confirm)"
+        ]
+      }
+    },
+    {
+      "id": "girl-cat3a-ug-70pc",
+      "profile": {
+        "karnataka_category": "cat_3a",
+        "gender": "female",
+        "income": 400000,
+        "marks_percentage": 70
+      },
+      "expect": {
+        "2-332": [
+          "not_eligible",
+          "75% by other students"
+        ]
+      }
+    },
+    {
+      "id": "engg-kea-85pc",
+      "profile": {
+        "karnataka_category": "general",
+        "income": 600000,
+        "course_stream": "engineering",
+        "marks_percentage": 85
+      },
+      "expect": {
+        "2-101": [
+          "eligible",
+          "B.E/B.Tech; Admission through KEA only; 80%"
+        ]
+      }
+    },
+    {
+      "id": "engg-comedk-85pc",
+      "profile": {
+        "karnataka_category": "general",
+        "income": 600000,
+        "course_stream": "engineering",
+        "admission_quota": "comedk",
+        "institution_type": "private_unaided",
+        "marks_percentage": 85
+      },
+      "expect": {
+        "2-101": [
+          "not_eligible",
+          "Admission through KEA only"
+        ]
+      }
+    },
+    {
+      "id": "farmer-ug-2L",
+      "profile": {
+        "karnataka_category": "cat_3a",
+        "parent_occupation": "farmer",
+        "income": 200000
+      },
+      "expect": {
+        "2-168": [
+          "eligible",
+          "<= 2.5 lakhs; farm land (FRUITS ID) condition to confirm"
+        ]
+      }
+    },
+    {
+      "id": "farmer-ug-3L",
+      "profile": {
+        "karnataka_category": "cat_3a",
+        "parent_occupation": "farmer",
+        "income": 300000
+      },
+      "expect": {
+        "2-168": [
+          "not_eligible",
+          "<= Rs. 2.5 lakhs"
+        ]
+      }
+    },
+    {
+      "id": "disabled-ug",
+      "profile": {
+        "karnataka_category": "cat_3b",
+        "has_disability": true,
+        "disability_percentage": 60,
+        "income": 300000
+      },
+      "expect": {
+        "2-135": [
+          "eligible",
+          "Disability scheme; UDID to confirm"
+        ]
+      }
+    },
+    {
+      "id": "disabled-class5",
+      "profile": {
+        "karnataka_category": "sc",
+        "income": 500000,
+        "education_level": "class_5",
+        "has_disability": true,
+        "disability_percentage": 50
+      },
+      "expect": {
+        "1-135": [
+          "eligible",
+          "Class 1-10; no income limit; valid UDID card (residential-school condition to confirm)"
+        ]
+      }
+    },
+    {
+      "id": "not-disabled-class5",
+      "profile": {
+        "karnataka_category": "sc",
+        "income": 500000,
+        "education_level": "class_5"
+      },
+      "expect": {
+        "1-135": [
+          "not_eligible",
+          "Student must have valid UDID card in his name"
+        ]
+      }
+    },
+    {
+      "id": "ntsnt-cat1-class7-govt",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "is_nt_snt": true,
+        "income": 200000,
+        "education_level": "class_7"
+      },
+      "expect": {
+        "1-12": [
+          "eligible",
+          "CAT-1 Nomadic/Semi Nomadic; <=2.5 lakhs; Class 1-10; government school"
+        ]
+      }
+    },
+    {
+      "id": "ntsnt-cat1-class7-private",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "is_nt_snt": true,
+        "income": 200000,
+        "education_level": "class_7",
+        "institution_type": "private_unaided"
+      },
+      "expect": {
+        "1-12": [
+          "not_eligible",
+          "Students studying in government and aided Schools"
+        ]
+      }
+    },
+    {
+      "id": "cat1-not-ntsnt-class7",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "income": 200000,
+        "education_level": "class_7"
+      },
+      "expect": {
+        "1-12": [
+          "not_eligible",
+          "Students belonging to Nomadic and Semi Nomadic Tribes"
+        ]
+      }
+    },
+    {
+      "id": "ntsnt-cat1-class7-3L",
+      "profile": {
+        "karnataka_category": "cat_1",
+        "is_nt_snt": true,
+        "income": 300000,
+        "education_level": "class_7"
+      },
+      "expect": {
+        "1-12": [
+          "not_eligible",
+          "<=2.5 lakhs"
+        ]
+      }
+    }
   ]
 }

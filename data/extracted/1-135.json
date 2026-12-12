@@ -1,0 +1,53 @@
+{
+  "name": "Pre-Matric Scholarship for differently-abled students (Class 1-10)",
+  "summary": "A scholarship for differently-abled students in classes 1 to 10 with no caste or income restrictions, provided they are not in residential schools.",
+  "summary_kn": "1 ರಿಂದ 10 ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ವಿಕಲಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ (ವಸತಿ ಶಾಲೆಗಳನ್ನು ಹೊರತುಪಡಿಸಿ) ಜಾತಿ ಮತ್ತು ಆದಾಯದ ಮಿತಿಯಿಲ್ಲದೆ ನೀಡಲಾಗುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_1",
+        "class_2",
+        "class_3",
+        "class_4",
+        "class_5",
+        "class_6",
+        "class_7",
+        "class_8",
+        "class_9",
+        "class_10"
+      ],
+      "source_text": "Class 1-10 students"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    },
+    {
+      "field": "has_disability",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Student must have valid UDID card in his name"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Student should not be studying in a Residential School.",
+      "description_kn": "ವಸತಿ ಶಾಲೆಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ",
+      "source_text": "Except students studying in Residential Schools",
+      "blocking": false
+    },
+    {
+      "description": "Student must have a valid UDID card in their name.",
+      "description_kn": "ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರಲ್ಲಿ ಮಾನ್ಯವಿರುವ UDID ಕಾರ್ಡ್ ಹೊಂದಿರಬೇಕು",
+      "source_text": "Student must have valid UDID card in his name",
+      "blocking": false
+    }
+  ]
+}

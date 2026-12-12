@@ -1,0 +1,68 @@
+{
+  "name": "Pre-Matric Scholarship for NT/SNT Students (Classes 1 to 10)",
+  "summary": "Pre-matric scholarship for Category-1 Nomadic and Semi-Nomadic Tribe students studying in classes 1 to 10 in government or aided schools with annual family income up to 2.5 lakhs.",
+  "summary_kn": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ 2.5 ಲಕ್ಷ ರೂ. ಒಳಗಿರುವ, ಸರ್ಕಾರಿ ಅಥವಾ ಅನುದಾನಿತ ಶಾಲೆಗಳಲ್ಲಿ 1 ರಿಂದ 10 ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ಪ್ರವರ್ಗ-1 ರ ಅಲೆಮಾರಿ/ಅರೆ ಅಲೆಮಾರಿ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "cat_1",
+      "source_text": "CAT-1 (Students belonging to Nomadic and Semi Nomadic Tribes)"
+    },
+    {
+      "field": "is_nt_snt",
+      "op": "is_true",
+      "value": null,
+      "source_text": "CAT-1 (Students belonging to Nomadic and Semi Nomadic Tribes)"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "<=2.5 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_1",
+        "class_2",
+        "class_3",
+        "class_4",
+        "class_5",
+        "class_6",
+        "class_7",
+        "class_8",
+        "class_9",
+        "class_10"
+      ],
+      "source_text": "Class 1-10th"
+    },
+    {
+      "field": "institution_type",
+      "op": "in",
+      "value": [
+        "government",
+        "aided"
+      ],
+      "source_text": "Students studying in government and aided Schools"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have obtained A+, A, B+, B, C+, or C grade in the previous year.",
+      "description_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶ್ರೇಣಿ: A+, A, B+, B, C+ & C ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು",
+      "source_text": "Students who obtained A+, A, B+, B, C+ & C grades",
+      "blocking": false
+    }
+  ]
+}

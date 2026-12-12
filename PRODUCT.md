@@ -55,7 +55,7 @@ claimed.
 
 ## Capabilities and Constraints
 
-- Covers 44 SSP schemes (pre-matric and post-matric) across departments; 8 more are listed on SSP but not yet extracted, and 2 publish no eligibility table.
+- Covers 46 SSP schemes (pre-matric and post-matric) across departments; 6 more are listed on SSP but not yet extracted, and 2 publish no eligibility table.
 - Bilingual: English and Kannada (ಕನ್ನಡ), switchable at any time.
 - Answers can be typed in free text or given with answer buttons.
 - No accounts and no personal identifiers: the profile stores no names, phone numbers

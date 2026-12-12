@@ -94,15 +94,13 @@ eligibility table, in English and Kannada, into `data/raw/ssp/`. Then
 model, validates them, and writes `data/schemes/*.json`. A report is written
 to `data/extraction_report.json`.
 
-**44 of the 54 schemes listed on SSP are covered.**
+**46 of the 54 schemes listed on SSP are covered.**
 
 - **2 publish no eligibility table:**
   - Scholarship for Children of Taxi Drivers
   - Kittur Rani Chennamma Puraskara
-- **8 pre-matric schemes failed because the free model quota ran out:**
+- **6 pre-matric schemes failed because the free model quota ran out:**
   - Junior Technical Schools fee reimbursement
-  - NT/SNT pre-matric
-  - Differently-abled pre-matric
   - Construction workers' children (pre-matric)
   - Sainik School allowance
   - Minority pre-matric (classes 1–8)
@@ -112,13 +110,13 @@ to `data/extraction_report.json`.
 When the quota resets (daily), extract the missing schemes:
 
 ```bash
-.venv/bin/python -m ingest.extract --only 1-102 1-12 1-135 1-187 1-352 1-402 1-555 1-571
+.venv/bin/python -m ingest.extract --only 1-102 1-187 1-352 1-402 1-555 1-571
 .venv/bin/python -m eval.run_eval
 ```
 
 ## Eval
 
-`eval/cases.json` holds 32 students with 58 labels across 17 schemes. Each
+`eval/cases.json` holds 38 students with 64 labels across 19 schemes. Each
 label quotes the official SSP eligibility row it comes from, not the
 extracted rules, so the eval checks the extraction and the checker together.
 `python -m eval.run_eval` reports:
@@ -127,8 +125,8 @@ extracted rules, so the eval checks the extraction and the checker together.
 |---|---|
 | Wrong "you qualify" | **0** |
 | Wrongly ruled out | **0** |
-| Exact | 58 / 58 |
-| Missing-fact flips: remove one fact at a time; a missing fact must never flip an answer to the wrong side | 0 / 1,198 |
+| Exact | 64 / 64 |
+| Missing-fact flips: remove one fact at a time; a missing fact must never flip an answer to the wrong side | 0 / 1,325 |
 
 The eval also runs as a test (`tests/test_eval.py`). When one rule was broken
 on purpose (the income limit removed from one scheme), it caught 3 wrong
@@ -139,7 +137,7 @@ on purpose (the income limit removed from one scheme), it caught 3 wrong
 - Claude wrote the labels and no person has checked them yet.
 - The profiles are complete, so the questions the system asks are not
   measured.
-- It covers 17 of the 44 schemes.
+- It covers 19 of the 46 schemes.
 - It exercises the rule path only. Free-text intake and the condition judge
   call the model and are not scored here.
 

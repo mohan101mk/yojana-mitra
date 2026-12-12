@@ -1,0 +1,159 @@
+{
+  "id": "ssp-pre-12-pre-matric-scholarship-for-nt-snt",
+  "name": "Pre-Matric Scholarship for NT/SNT Students (Classes 1 to 10)",
+  "name_kn": "2.5 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ 1 ರಿಂದ 10 ರವರೆಗಿನ ತರಗತಿಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ಪ್ರವರ್ಗ-1ಕ್ಕೆ ಸೇರಿದ ಅಲೆಮಾರಿ/ಅರೆ ಅಲೆಮಾರಿ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "description_kn": "2.5 ಲಕ್ಷಕ್ಕೂ ಕಡಿಮೆ ಕುಟುಂಬದ ಆದಾಯವಿರುವ 1 ರಿಂದ 10 ರವರೆಗಿನ ತರಗತಿಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ಪ್ರವರ್ಗ-1ಕ್ಕೆ ಸೇರಿದ ಅಲೆಮಾರಿ/ಅರೆ ಅಲೆಮಾರಿ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "level": "state",
+  "study_level": "pre_matric",
+  "department": "Backward Classes Welfare Department",
+  "department_kn": "ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+  "states": [
+    "karnataka"
+  ],
+  "category": "scholarship",
+  "summary": "Pre-matric scholarship for Category-1 Nomadic and Semi-Nomadic Tribe students studying in classes 1 to 10 in government or aided schools with annual family income up to 2.5 lakhs.",
+  "summary_kn": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ 2.5 ಲಕ್ಷ ರೂ. ಒಳಗಿರುವ, ಸರ್ಕಾರಿ ಅಥವಾ ಅನುದಾನಿತ ಶಾಲೆಗಳಲ್ಲಿ 1 ರಿಂದ 10 ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ಪ್ರವರ್ಗ-1 ರ ಅಲೆಮಾರಿ/ಅರೆ ಅಲೆಮಾರಿ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+  "benefit": "Pre-Matric Scholarship",
+  "benefit_kn": "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+  "benefit_amount_max_inr": null,
+  "criteria": [
+    {
+      "field": "karnataka_category",
+      "op": "eq",
+      "value": "cat_1",
+      "source_text": "CAT-1 (Students belonging to Nomadic and Semi Nomadic Tribes)"
+    },
+    {
+      "field": "is_nt_snt",
+      "op": "is_true",
+      "value": null,
+      "source_text": "CAT-1 (Students belonging to Nomadic and Semi Nomadic Tribes)"
+    },
+    {
+      "field": "annual_family_income",
+      "op": "lte",
+      "value": 250000,
+      "source_text": "<=2.5 lakhs"
+    },
+    {
+      "field": "education_level",
+      "op": "in",
+      "value": [
+        "class_1",
+        "class_2",
+        "class_3",
+        "class_4",
+        "class_5",
+        "class_6",
+        "class_7",
+        "class_8",
+        "class_9",
+        "class_10"
+      ],
+      "source_text": "Class 1-10th"
+    },
+    {
+      "field": "institution_type",
+      "op": "in",
+      "value": [
+        "government",
+        "aided"
+      ],
+      "source_text": "Students studying in government and aided Schools"
+    },
+    {
+      "field": "passed_previous_year",
+      "op": "is_true",
+      "value": null,
+      "source_text": "Promotion status: Yes"
+    }
+  ],
+  "alternatives": [],
+  "fuzzy_criteria": [
+    {
+      "description": "Must have obtained A+, A, B+, B, C+, or C grade in the previous year.",
+      "description_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶ್ರೇಣಿ: A+, A, B+, B, C+ & C ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು",
+      "source_text": "Students who obtained A+, A, B+, B, C+ & C grades",
+      "blocking": false
+    }
+  ],
+  "documents": [
+    "aadhaar",
+    "aadhaar_seeded_bank_account",
+    "sats_id",
+    "caste_certificate",
+    "income_certificate"
+  ],
+  "source_rows": [
+    {
+      "name_en": "Caste/Category",
+      "description_en": "CAT-1 (Students belonging to Nomadic and Semi Nomadic Tribes)",
+      "name_kn": "ಜಾತಿ/ವರ್ಗ",
+      "description_kn": "ಪ್ರವರ್ಗ-1 (ಅಲೆಮಾರಿ ಮತ್ತು ಅರೆ ಅಲೆಮಾರಿ ಪಂಗಡಕ್ಕೆ ಸೇರಿದ ವಿದ್ಯಾರ್ಥಿಗಳು)"
+    },
+    {
+      "name_en": "Family annual income",
+      "description_en": "<=2.5 lakhs",
+      "name_kn": "ಪರಿವಾರದ ವಾರ್ಷಿಕ ಆದಾಯ",
+      "description_kn": "<=2.5 ಲಕ್ಷಗಳು "
+    },
+    {
+      "name_en": "Class",
+      "description_en": "Class 1-10th",
+      "name_kn": "ತರಗತಿ",
+      "description_kn": "1-10ನೇ ತರಗತಿ"
+    },
+    {
+      "name_en": "Grade of previous year",
+      "description_en": "Students who obtained A+, A, B+, B, C+ & C grades",
+      "name_kn": "ಹಿಂದಿನ ವರ್ಷದ ಶ್ರೇಣಿ",
+      "description_kn": "A+, A, B+, B, C+ & C ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು"
+    },
+    {
+      "name_en": "School Type",
+      "description_en": "Students studying in government and aided Schools",
+      "name_kn": "ಶಾಲೆಯ ಪ್ರಕಾರ",
+      "description_kn": "ಸರ್ಕಾರಿ ಮತ್ತು ಅನುದಾನಿತ ಶಾಲೆಗಳಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಮಾತ್ರ"
+    },
+    {
+      "name_en": "Promotion status",
+      "description_en": "Yes",
+      "name_kn": "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಬಡ್ತಿ",
+      "description_kn": "ಹೌದು"
+    },
+    {
+      "name_en": "Dayscholar / Hosteller",
+      "description_en": "All",
+      "name_kn": "ಡೇಸ್ಕಾಲರ್ / ಹಾಸ್ಟೆಲರ್",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Fresher/ Renewal",
+      "description_en": "All",
+      "name_kn": "ಹೊಸ/ ನವೀಕರಣ ಅರ್ಜಿ",
+      "description_kn": "ಎಲ್ಲಾ"
+    },
+    {
+      "name_en": "Any other condition",
+      "description_en": "NA",
+      "name_kn": "ಇತರೆ ಅರ್ಹತಾ ಷರತ್ತುಗಳು",
+      "description_kn": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ"
+    },
+    {
+      "name_en": "Entry of OTR Number",
+      "description_en": "Yes",
+      "name_kn": "OTR ಸಂಖ್ಯೆಯ ನಮೂದನೆ",
+      "description_kn": "ಹೌದು"
+    }
+  ],
+  "apply_url": "https://ssp.karnataka.gov.in/",
+  "source_urls": [
+    "https://ssp.karnataka.gov.in/SchemeEligibility.ashx?scheme_id=12&lang=en-US&MetricType=1",
+    "https://ssp.karnataka.gov.in/"
+  ],
+  "ssp_scheme_id": "1-12",
+  "academic_year": "2026-27",
+  "deadline": "2026-09-30",
+  "last_verified": "2026-12-12",
+  "verified_by_human": false
+}

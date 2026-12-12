@@ -1,12 +1,6 @@
 {
   "1-102": [
-    "FAILED: every configured model has used up its quota; try again later"
-  ],
-  "1-12": [
-    "FAILED: gemini-3.6-flash quota used up; retry in 58163s"
-  ],
-  "1-135": [
-    "FAILED: every configured model has used up its quota; try again later"
+    "FAILED: gemini-3.6-flash quota used up; retry in 56183s"
   ],
   "1-187": [
     "FAILED: every configured model has used up its quota; try again later"
@@ -15,27 +9,12 @@
     "FAILED: every configured model has used up its quota; try again later"
   ],
   "1-402": [
-    "FAILED: every configured model has used up its quota; try again later"
+    "FAILED: gemini-3.6-flash quota used up; retry in 56183s"
   ],
   "1-555": [
     "FAILED: every configured model has used up its quota; try again later"
   ],
   "1-571": [
     "FAILED: every configured model has used up its quota; try again later"
-  ],
-  "2-135": [
-    "no rule on ['disability_percentage', 'has_disability'] though named for that group; added has_disability is_true None"
-  ],
-  "2-168": [
-    "no rule on ['parent_occupation'] though named for that group; added parent_occupation in ['farmer', 'agricultural_labourer']"
-  ],
-  "2-286": [
-    "no eligibility table on SSP; skipped"
-  ],
-  "2-333": [
-    "quote not in source, kept as a condition to confirm: 'excluding ... KSOU'"
-  ],
-  "2-334": [
-    "no eligibility table on SSP; skipped"
   ]
 }
