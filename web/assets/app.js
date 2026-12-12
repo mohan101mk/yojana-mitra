@@ -18,7 +18,8 @@ const I18N = {
     results: "Results",
     chatHeading: "Find a scholarship",
     composerLabel: "Your message",
-    placeholder: "e.g. 2nd PUC, Category 2A, income ₹1.5 lakh",
+    placeholder: "e.g. 2nd PUC, Cat 2A, ₹1.5 lakh",
+    placeholderOff: "Use the answer buttons above",
     send: "Send",
     checking: "Checking…",
     tabSchemes: "Schemes",
@@ -99,7 +100,8 @@ const I18N = {
     results: "ಫಲಿತಾಂಶ",
     chatHeading: "ವಿದ್ಯಾರ್ಥಿವೇತನ ಹುಡುಕಿ",
     composerLabel: "ನಿಮ್ಮ ಸಂದೇಶ",
-    placeholder: "ಉದಾ: ದ್ವಿತೀಯ ಪಿಯುಸಿ, ಪ್ರವರ್ಗ 2ಎ, ಆದಾಯ ₹1.5 ಲಕ್ಷ",
+    placeholder: "ಉದಾ: ಪಿಯುಸಿ 2, 2ಎ, ₹1.5 ಲಕ್ಷ",
+    placeholderOff: "ಮೇಲಿನ ಉತ್ತರ ಬಳಸಿ",
     send: "ಕಳುಹಿಸಿ",
     checking: "ಪರಿಶೀಲಿಸುತ್ತಿದೆ…",
     tabSchemes: "ಯೋಜನೆಗಳು",
@@ -584,6 +586,8 @@ class Loom {
     };
     s.classList.add("relabel");
     s._paint();
+    // the run is over: fold to the one-line summary so the answer leads
+    setTimeout(() => this.setOpen(false), reducedMotion.matches ? 0 : 600);
   }
 
   setOpen(open) {
@@ -627,10 +631,20 @@ async function readSSE(res, onEvent) {
   }
 }
 
+const typingOff = () => !!(S.meta && !S.meta.llm);
+function applyTypingOff() {
+  const input = $("#composer-input");
+  if (!input) return;
+  input.disabled = typingOff();
+  input.dataset.tp = typingOff() ? "placeholderOff" : "placeholder";
+  input.placeholder = t(input.dataset.tp);
+  $("#send").disabled = S.running || typingOff();
+}
+
 function setBusy(busy) {
   S.running = busy;
   const btn = $("#send");
-  btn.disabled = busy;
+  btn.disabled = busy || typingOff();
   btn.querySelector("[data-t]").dataset.t = busy ? "checking" : "send";
   btn.querySelector("[data-t]").textContent = t(busy ? "checking" : "send");
   $("#panes").setAttribute("aria-busy", String(busy));
@@ -697,8 +711,12 @@ async function send({ message, answers, echo }) {
 
 function renderTurn(bot, r) {
   const reply = h("div", { class: "reply" });
-  for (const para of String(r.reply || "").split(/\n{2,}/)) {
-    if (para.trim()) reply.append(h("p", { lang: r.language === "kn" ? "kn" : "en" }, para.trim()));
+  if (r.reply_en && r.reply_kn) {
+    reply.append(bi(r.reply_en, r.reply_kn, "p"));  // fixed text: follows the language switch
+  } else {
+    for (const para of String(r.reply || "").split(/\n{2,}/)) {
+      if (para.trim()) reply.append(h("p", { lang: r.language === "kn" ? "kn" : "en" }, para.trim()));
+    }
   }
   bot.append(reply);
 
@@ -797,7 +815,8 @@ function schemeCard(card) {
         icon(r.status === "pass" ? "check" : r.status === "fail" ? "cross" : "unknown"),
         h("span", null, h("q", null, r.text), why)));
     }
-    el.append(h("div", null, T("rulesH", null, "p", { class: "rules-h" }), ul));
+    el.append(h("div", null, T("rulesH", null, "p", { class: "rules-h" }),
+      card.verified_by_human ? null : h("p", { class: "unverified" }, icon("info"), T("unverified")), ul));
   }
 
   if (card.conditions.length) {
@@ -816,7 +835,7 @@ function schemeCard(card) {
   el.append(h("footer", { class: "scheme-foot" },
     h("a", { class: "btn-line", href: card.apply_url, target: "_blank", rel: "noopener noreferrer" }, T("apply"), icon("ext")),
     h("a", { class: "src", href: card.source_url, target: "_blank", rel: "noopener noreferrer" }, T("source"))));
-  if (!card.verified_by_human) el.append(h("p", { class: "unverified" }, icon("info"), T("unverified")));
+  if (!card.verified_by_human && !card.rules.length) el.append(h("p", { class: "unverified" }, icon("info"), T("unverified")));
   return el;
 }
 
@@ -1012,6 +1031,7 @@ async function boot() {
       fetch("/api/schemes").then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
     ]);
     S.meta = meta;
+    applyTypingOff();
     S.schemes = schemes;
     S.byId = new Map(schemes.map((s) => [s.id, s]));
     await startSession();

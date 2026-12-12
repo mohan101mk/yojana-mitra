@@ -22,7 +22,7 @@ from pydantic import BaseModel
 from agents.fuzzy_judge import judge_conditions
 from agents.intake import Intent, IntakeResult, run_intake
 from agents.workers import check_scheme, clarify, collect_documents, implied_answers, rank, search_group
-from agents.writer import WriterFacts, write_reply
+from agents.writer import template_reply, WriterFacts, write_reply
 from core.events import EventBus, EventType
 from core.llm import LLM, LLMError
 from core.schemas import CriterionStatus, EligibilityStatus, Profile, Scheme, SchemeVerdict
@@ -93,6 +93,10 @@ class TurnResult(BaseModel):
     language: str
     reply: str
     reply_from_template: bool
+    # Template replies are fixed text, so both languages are sent and the UI
+    # can follow the language switch. Model-written replies have one language.
+    reply_en: str | None = None
+    reply_kn: str | None = None
     intent: str
     questions: list[Question]
     eligible: list[SchemeCard]
@@ -305,6 +309,8 @@ class Orchestrator:
             language=session.language,
             reply=reply,
             reply_from_template=used_template,
+            reply_en=template_reply(facts.model_copy(update={"language": "en"})) if used_template else None,
+            reply_kn=template_reply(facts.model_copy(update={"language": "kn"})) if used_template else None,
             intent=intake.intent.value,
             questions=clar.questions,
             eligible=eligible_cards,

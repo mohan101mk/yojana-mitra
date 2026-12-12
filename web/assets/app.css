@@ -393,11 +393,11 @@ a:hover { color: var(--ink-950); text-decoration-thickness: 2px; }
 .sampler-row { display: grid; grid-template-columns: minmax(0, 13em) minmax(0, 1fr); gap: 12px; align-items: center; }
 .sampler-row .g { font-size: var(--t-sm); color: var(--ink-700); }
 .sampler .cells { gap: 4px; }
-.sampler .cell { width: 16px; height: 16px; border-color: var(--ink-300); transform: none; opacity: 1; border-radius: 2px; }
+.sampler .cell { width: 16px; height: 16px; border-color: var(--ink-500); transform: none; opacity: 1; border-radius: 2px; }
 .sampler .cell[data-v="eligible"] { background: var(--green); border-color: var(--green); }
 .sampler .cell[data-v="needs_info"] { background: var(--turmeric); border-color: var(--turmeric); }
 .sampler .cell[data-v="not_eligible"] { background: var(--kumkum); border-color: var(--kumkum); }
-.sampler .cell[data-v="ruled_out"] { background: repeating-linear-gradient(135deg, var(--ink-300) 0 1.5px, transparent 1.5px 4px); }
+.sampler .cell[data-v="ruled_out"] { background: repeating-linear-gradient(135deg, var(--ink-500) 0 1.5px, transparent 1.5px 4px); }
 .sampler .cell:hover, .sampler .cell:focus-visible { outline: 2px solid var(--ink-900); outline-offset: 1px; }
 .sampler .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; padding-top: 10px; margin-top: 2px; border-top: 1px solid var(--ink-200); font-size: var(--t-xs); color: var(--ink-700); }
 .sampler .legend span { display: inline-flex; align-items: center; gap: 6px; }
@@ -452,7 +452,7 @@ a:hover { color: var(--ink-950); text-decoration-thickness: 2px; }
 
 .scheme-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .scheme-foot .src { font-size: var(--t-sm); }
-.unverified { display: flex; gap: 8px; align-items: flex-start; font-size: var(--t-xs); color: var(--ink-600); line-height: 1.45; }
+.unverified { display: flex; gap: 8px; align-items: flex-start; margin: 4px 0 6px; font-size: var(--t-sm); color: var(--ink-700); line-height: 1.45; }
 .unverified .icon { width: 14px; height: 14px; margin-top: 1px; }
 
 details.group > summary { list-style: none; cursor: pointer; }
@@ -525,11 +525,11 @@ details.group[open] > summary .chev { transform: rotate(180deg); }
   .lang button { padding: 0 10px; }
   .btn-quiet { padding: 0 10px; }
   .loom { padding: 4px 10px 12px; }
-  .loom-legend { grid-column: 1 / 4; font-size: 11px; }
+  .loom-legend { grid-column: 1 / 4; font-size: var(--t-xs); }
   .lrow { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; padding: 4px 12px 4px 0; }
   .lrow .name { grid-column: 1 / -1; }
   .lrow > .st.h { top: auto; bottom: 8px; }
-  .node .label, .node .detail { font-size: 11px; }
+  .node .label, .node .detail { font-size: var(--t-xs); }
   .sampler-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .scheme { padding: 16px; }
   .scheme-head { grid-template-columns: minmax(0, 1fr); gap: 8px; }
@@ -542,3 +542,22 @@ details.group[open] > summary .chev { transform: rotate(180deg); }
   .btn-quiet { padding: 0; width: 36px; justify-content: center; }
   .btn-quiet span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
+
+/* Kannada: conjuncts and vowel signs need more size and leading than Latin */
+:lang(kn) .loom, :lang(kn) .node .label, :lang(kn) .node .detail, :lang(kn) .loom-legend,
+:lang(kn) .work-toggle .stats, :lang(kn) .sampler .legend, :lang(kn) .lrow .name {
+  font-size: 0.8125rem; line-height: 1.5;
+}
+:lang(kn) .rules-h, :lang(kn) .conds-h, :lang(kn) .rule .why, :lang(kn) .deadline,
+:lang(kn) .doc .meta, :lang(kn) .nolist .alt, :lang(kn) .unverified {
+  font-size: var(--t-sm); line-height: 1.55;
+}
+:lang(kn) .ask legend, :lang(kn) .chip, :lang(kn) .scheme h4, :lang(kn) .greet-title { line-height: 1.5; }
+
+@media (max-width: 560px) {
+  .tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 0 4px; overflow: visible; }
+  .tabs [role="tab"] { padding: 0 6px; justify-content: center; text-align: center; }
+  .sampler .cells { gap: 6px; }
+  .sampler .cell { width: 20px; height: 20px; }
+}
+.brand-en { white-space: nowrap; }
