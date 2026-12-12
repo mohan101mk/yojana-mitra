@@ -161,6 +161,28 @@ QUESTIONS["standard_checks"] = Question(
     ],
 )
 
+# Study levels, for questions whose answers depend on where the student is.
+SCHOOL_LEVELS = {f"class_{i}" for i in range(1, 11)}
+PRE_DEGREE_LEVELS = {"puc_1", "puc_2", "iti", "diploma"}
+
+# PU colleges, ITIs and polytechnics admit on merit or on a paid management
+# seat; KCET, COMEDK and NRI quotas only exist for degree courses.
+_SEAT_SIMPLE = _q("admission_quota", "Is it a regular seat or a paid management seat?", "ಇದು ಸಾಮಾನ್ಯ ಸೀಟೇ ಅಥವಾ ಹಣ ಪಾವತಿಸಿದ ಆಡಳಿತ ಮಂಡಳಿ ಸೀಟೇ?", [
+    {"value": "government", "label": "Regular / merit seat", "label_kn": "ಸಾಮಾನ್ಯ / ಮೆರಿಟ್ ಸೀಟು"},
+    {"value": "management", "label": "Management (paid) seat", "label_kn": "ಆಡಳಿತ ಮಂಡಳಿ (ಹಣ ಪಾವತಿ) ಸೀಟು"},
+])
+
+
+def question_for(field: str, profile: Profile) -> Question:
+    """The question for a field, worded for where this student studies."""
+    if field == "admission_quota":
+        level = profile.education_level.value if profile.education_level else None
+        stream = profile.course_stream.value if profile.course_stream else None
+        if level in PRE_DEGREE_LEVELS or (level in {"ug", "pg"} and stream == "general"):
+            return _SEAT_SIMPLE
+    return QUESTIONS[field]
+
+
 # When two fields unlock the same number of schemes, ask in this order.
 BASE_PRIORITY = [
     "education_level", "standard_checks", "karnataka_category", "annual_family_income", "gender", "course_stream",
@@ -201,7 +223,7 @@ FIELD_LABELS: dict[str, tuple[str, str]] = {
 }
 
 
-def _value_label(field: str, value: Any, kn: bool) -> str:
+def _value_label(field: str, value: Any, kn: bool, profile: Profile | None = None) -> str:
     if field == "annual_family_income":
         low, high = value["low"], value["high"]
         key = f"{low}-{high if high is not None else ''}"
@@ -214,7 +236,7 @@ def _value_label(field: str, value: Any, kn: bool) -> str:
         return fmt(high) if low == high else f"{fmt(low)} – {fmt(high)}"
     if isinstance(value, bool):
         return ("ಹೌದು" if value else "ಇಲ್ಲ") if kn else ("Yes" if value else "No")
-    q = QUESTIONS.get(field)
+    q = question_for(field, profile) if profile is not None and field in QUESTIONS else QUESTIONS.get(field)
     if q:
         for o in q.options:
             if o["value"] == value:
@@ -233,7 +255,7 @@ def describe_profile(profile: Profile, language: str = "en") -> list[dict[str, s
         if field == "social_category":
             continue
         label = FIELD_LABELS.get(field, (field, field))[1 if kn else 0]
-        rows.append({"field": field, "label": label, "value": _value_label(field, value, kn)})
+        rows.append({"field": field, "label": label, "value": _value_label(field, value, kn, profile)})
     return rows
 
 

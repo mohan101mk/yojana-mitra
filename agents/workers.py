@@ -25,7 +25,15 @@ from core.schemas import (
     SchemeVerdict,
 )
 from engine.catalog import Catalog, focus_tags
-from engine.questions import BASE_PRIORITY, QUESTIONS, STANDARD_CHECK_FIELDS, Question
+from engine.questions import (
+    BASE_PRIORITY,
+    PRE_DEGREE_LEVELS,
+    QUESTIONS,
+    SCHOOL_LEVELS,
+    STANDARD_CHECK_FIELDS,
+    Question,
+    question_for,
+)
 from engine.rules import check, evaluate
 
 
@@ -61,6 +69,13 @@ def clarify(verdicts: list[SchemeVerdict], profile: Profile, max_questions: int 
         counts["has_disability"] += counts.pop("disability_percentage")
     if profile.residence is not None and profile.residence.value == "day_scholar":
         counts.pop("in_government_hostel", None)
+    # Seat type: never for school students; for PUC/ITI/diploma ask the
+    # school or college type first, since a government college settles it.
+    level = profile.education_level.value if profile.education_level else None
+    if level in SCHOOL_LEVELS:
+        counts.pop("admission_quota", None)
+    elif level in PRE_DEGREE_LEVELS and profile.institution_type is None and "admission_quota" in counts:
+        counts["institution_type"] += counts.pop("admission_quota")
     if "standard_checks" not in asked:
         combined = sum(counts.pop(f, 0) for f in STANDARD_CHECK_FIELDS)
         if combined:
@@ -71,7 +86,7 @@ def clarify(verdicts: list[SchemeVerdict], profile: Profile, max_questions: int 
         return (f in asked, -counts[f], base)
 
     fields = sorted(counts, key=order)[:max_questions]
-    return Clarification(questions=[QUESTIONS[f] for f in fields], unlocks={f: counts[f] for f in fields})
+    return Clarification(questions=[question_for(f, profile) for f in fields], unlocks={f: counts[f] for f in fields})
 
 
 def implied_answers(profile: Profile) -> Profile:
@@ -81,6 +96,12 @@ def implied_answers(profile: Profile) -> Profile:
         updates["in_government_hostel"] = False
     if profile.has_disability is False and profile.disability_percentage is None:
         updates["disability_percentage"] = 0
+    # Government schools, PU colleges, ITIs and polytechnics have no paid
+    # management or COMEDK/NRI quota: every seat there is a regular seat.
+    level = profile.education_level.value if profile.education_level else None
+    if (profile.admission_quota is None and profile.institution_type is not None
+            and profile.institution_type.value == "government" and level in SCHOOL_LEVELS | PRE_DEGREE_LEVELS):
+        updates["admission_quota"] = "government"
     return profile.merged(Profile(**updates)) if updates else profile
 
 
